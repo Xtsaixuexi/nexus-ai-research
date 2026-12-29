@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>访谈原话 · 双语长图</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182927;--teal:#006859;--line:#d9ded8;--soft:#5a6865;--paper:#f7f7f2;--gap:clamp(18px,2.4vw,46px);--frame:calc(100vh - 158px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+button,input,a{color:inherit;font:inherit}button,a{cursor:pointer;touch-action:manipulation}
+a{text-decoration:none}button{border:0;background:none;padding:0}button:hover,a:hover{color:var(--teal)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #188a78;outline-offset:2px}
+[hidden]{display:none!important}svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header,main,footer{width:min(95%,1540px);margin:auto}
+header,.brand,nav,.search,.csv,.row,.pager,.pager button,.actions a,.actions,.aux,.zoom{display:flex;align-items:center}
+header{gap:20px;min-height:80px;border-bottom:1px solid var(--line);white-space:nowrap}
+.brand{font-weight:700;font-size:21px;letter-spacing:.04em;gap:10px;margin-right:auto}
+.brand svg{width:30px;height:30px;color:var(--teal)}nav{gap:3px}
+nav button{padding:7px 12px;border-radius:18px;font-size:14px}
+nav button[aria-pressed=true]{background:var(--ink);color:white}
+.search{height:36px;border:1px solid #cbd2cd;border-radius:7px;padding:0 10px;gap:6px;background:#fff;color:var(--soft)}
+input{width:clamp(120px,12vw,220px);border:0;background:none;color:var(--ink);font-size:14px;min-width:0}
+.csv,.aux{font-size:13px;gap:7px;color:var(--teal)}
+main{display:grid;grid-template-columns:minmax(192px,1fr) min(43vw,calc(var(--frame)*.75)) minmax(290px,1.45fr);gap:var(--gap);align-items:start;padding:24px 0;justify-content:center}
+aside{grid-area:1/1;min-width:0}figure{grid-area:1/2;margin:0;min-width:0}article{grid-area:1/3;overflow-wrap:anywhere;align-self:center;max-width:490px}
+.row,.pager{justify-content:space-between}.row{color:var(--soft);font-size:13px;padding:1px 6px 12px}
+.mono,time{font:13px/1.45 Consolas,monospace;letter-spacing:.035em}
+#list{max-height:calc(var(--frame) + 17px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b9c7bd transparent;padding-right:6px}
+#list button{display:grid;grid-template-columns:32px 1fr;text-align:left;gap:2px 6px;width:100%;padding:12px 9px;border-bottom:1px solid var(--line);align-items:baseline}
+#list button[aria-current=true]{background:#dcebe3;color:#00584b;border-radius:6px;border-color:transparent}
+#list span{font-size:12px;color:var(--soft)}#list b{font-size:14px;font-weight:600}#list small{grid-column:2;color:var(--soft);font-size:12px}
+.picture{display:block;position:relative;cursor:zoom-in;border-radius:7px;overflow:hidden;background:#182422;box-shadow:0 4px 16px #162b2314}
+img{display:block;width:100%;height:auto;aspect-ratio:3/4;color:#fff}
+.zoom{position:absolute;right:9px;top:12%;opacity:0;transition:opacity .15s;color:white;background:#121a1bb0;padding:8px;border-radius:50%}
+.pager{padding-top:11px;font-size:14px}.pager button{gap:8px;padding:5px 0}.pager button:disabled{opacity:.35;cursor:default}
+.pager .mono{color:var(--soft)}
+.tag{color:var(--teal);font-size:14px;letter-spacing:.05em;font-weight:600}
+h1{font-size:clamp(25px,2.08vw,38px);line-height:1.35;margin:10px 0 20px;letter-spacing:-.02em;text-wrap:balance}
+.person{font-size:18px;font-weight:650;line-height:1.4}
+.show{color:var(--soft);margin-top:4px;font-size:14px}
+.quote{padding:19px 0;margin:19px 0;border-block:1px solid var(--line)}
+p{margin:0}#en{font:clamp(18px,1.48vw,25px)/1.38 Georgia,"Times New Roman",serif;text-wrap:pretty}
+#zh{margin-top:12px;font-size:16px;line-height:1.75}
+.prompt{margin-bottom:24px;font-size:16px;line-height:1.75}
+.prompt b{display:block;color:var(--teal);font-size:13px;letter-spacing:.09em;margin-bottom:4px}
+.actions{gap:10px;flex-wrap:wrap}.actions a{font-size:14px;font-weight:600;border-radius:6px;border:1px solid #b5c4bc;min-height:42px;padding:8px 13px;gap:7px}
+.actions a:first-child{color:white;background:var(--teal);border-color:var(--teal)}.actions a:hover{box-shadow:0 2px 8px #1232}
+.aux{margin-top:15px;gap:20px}.aux a:hover,.aux button:hover,.csv:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line);font-size:13px;line-height:1.75;color:var(--soft);padding:15px 0 24px}
+#empty{padding:12vh 20px;text-align:center}#empty button{margin-top:18px;color:var(--teal);text-decoration:underline}
+@media(min-width:1021px) and (max-height:780px){
+article{max-height:calc(var(--frame) + 48px);overflow:auto;scrollbar-width:thin;padding:2px 6px 5px 2px}
+h1{margin:5px 0 12px;font-size:24px}.quote{margin:12px 0;padding:12px 0}.prompt{margin-bottom:16px}#zh{margin-top:7px}
+}
+@media(max-width:1120px){
+header{gap:10px}.brand{font-size:18px;gap:6px}nav button{padding:7px 9px}
+}
+@media(max-width:1020px){
+header{flex-wrap:wrap;padding:14px 0 8px}nav{order:5;width:100%;overflow:auto;padding:3px 0}
+input{width:26vw}main{grid-template-columns:min(48vw,57vh) 1fr;gap:24px;max-width:930px}
+aside{grid-area:2/1/3/3}figure{grid-area:1/1}article{grid-area:1/2}
+#list{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;max-height:none;padding:0}
+}
+@media(max-width:680px){
+header,main,footer{width:92%}header{gap:10px 8px}.brand{font-size:18px}.brand svg{width:24px}
+.search{order:4;width:100%}input{width:100%;font-size:16px}nav{gap:0}nav button{font-size:13px;padding:6px 9px;flex:auto}
+main{display:flex;flex-direction:column;padding:15px 0;align-items:center;gap:20px}
+figure{width:min(100%,52vh);width:min(100%,52svh)}article,aside{width:100%;max-width:none}aside{order:3;border-top:1px solid var(--line);padding-top:18px}
+#list{display:block}.pager{padding-top:6px}h1{margin:5px 0 13px}.quote{margin:14px 0;padding:14px 0}
+}
+.picture:hover .zoom,.picture:focus-visible .zoom{opacity:1}
+.related{border-top:1px solid var(--line);padding:13px 0 3px;margin-top:15px;font-size:14px;color:var(--teal)}.related summary{cursor:pointer;font-weight:600}.related p{margin:9px 0;line-height:1.7;color:var(--ink)}.related a{display:inline-flex;line-height:1.55;text-decoration:underline;text-underline-offset:4px}
+@media(min-width:1021px){article{max-height:calc(var(--frame) + 48px);overflow:auto;scrollbar-width:thin;padding-right:7px}}
+</style>
+<header>
+ <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="3" width="28" height="26" rx="4"/><path d="M2 21h28M2 25h28M13 8v8l7-4z" fill="currentColor"/></svg>访谈原话</div>
+ <nav id="topics" aria-label="按主题筛选"></nav>
+ <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="q" aria-label="搜索" placeholder="人物、标题或原话"></label>
+ <a class="csv" href="访谈原话与视频.csv" download>视频索引 CSV <span>↓</span></a>
+</header>
+<main id="main">
+ <figure>
+  <a id="image" class="picture" target="_blank" rel="noopener" title="新窗口查看高清原图"><img id="photo" width="1080" height="1440" alt=""><span class="zoom"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a>
+  <div class="pager"><button id="prev" title="键盘 ←"><span>←</span>上一张</button><span class="mono" id="count"></span><button id="next" title="键盘 →">下一张<span>→</span></button></div>
+ </figure>
+ <article id="details" aria-live="polite">
+  <div id="tag" class="tag"></div><h1 id="headline"></h1>
+  <div class="person" id="person"></div><div class="show" id="meta"></div>
+  <div class="quote"><p lang="en" id="en"></p><p id="zh"></p></div>
+  <div class="prompt"><b>再想一步</b><p id="question"></p></div>
+  <div class="actions">
+   <a id="link" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></svg>原片 <time id="time"></time></a>
+   <a id="save" download><svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>保存 PNG</a>
+  </div>
+  <div class="aux"><a id="source" target="_blank" rel="noopener noreferrer">查看文字稿 ↗</a><button id="copy">复制本页定位</button></div>
+ <details class="related"><summary id="related-text"></summary><p id="contrast"></p><a id="sibling"></a></details>
+ </article>
+ <aside><div class="row"><span>选读目录</span><span id="total"></span></div><div id="list"></div></aside>
+</main>
+<section id="empty" hidden><p>没有找到匹配的原话</p><button id="reset">清除筛选</button></section>
+<footer>英文按节目文字稿或字幕连续摘录，个别口头重复依文字稿省略，中文为译文。图外标题和问题由编辑撰写。<a href="访谈对读.csv" download style="text-decoration:underline">17 组对读</a>按主题选配，不代表嘉宾互相引用。画面选自原话所在时段，字幕与口型可能不逐字同步。原片链接预留约三秒，方便回听上下文。</footer>
+<script type="application/json" id="data">[{"key":"G02","topic":"看向未来","headline":"通用智能诞生之后，用来做什么","person":"Demis Hassabis","show":"TED · How AI is unlocking the secrets of nature and the universe","date":"2024-04-29","link":"https://www.youtube.com/watch?v=0_M_syPuFos&t=1449s","source":"https://www.ted.com/talks/demis_hassabis_how_ai_is_unlocking_the_secrets_of_nature_and_the_universe?view=transcript","src":"双语访谈叠屏/G02-DemisHassabis.png","en":"Once AGI is built, what I’d like to use it for is to try and use it to understand the fundamental nature of reality.","zh":"一旦通用人工智能诞生，我想用它做的，是试着去理解现实世界的本质。","time":"00:24:12","question":"假如有了一个能提出假设的 AI，你会让它先挑战哪条科学定律？怎样检验它的答案？","kind":"访谈"},{"key":"P01","topic":"看向未来","headline":"亲密关系也需要优化吗","person":"Esther Perel","show":"TED Intersections · Why the future is human ... plus AI","date":"2026-10-06","link":"https://www.youtube.com/watch?v=oyRxhiAC9u8&t=972s","source":"https://www.ted.com/talks/sal_khan_and_esther_perel_why_the_future_is_human_plus_ai?view=transcript","src":"双语访谈叠屏/P01-EstherPerel.png","en":"I think that we, at this moment, are optimizing intimacy into something that is manageable, measurable and disposable.","zh":"我觉得此时此刻，我们正把亲密关系“优化”成一种可以管理、可以衡量，也可以随手丢弃的东西。","time":"00:16:15","question":"如果一个 AI 伙伴总能顺着你的心意说话，你会更懂得怎样与真实的人相处吗？","kind":"访谈"},{"key":"G01","topic":"看向未来","headline":"工作不再是生存的前提","person":"Akram Awad","show":"TED · Will AI make humans useless?","date":"2025-12-29","link":"https://www.youtube.com/watch?v=kND0iGErBk8&t=609s","source":"https://www.ted.com/talks/akram_awad_will_ai_make_humans_useless?view=transcript","src":"双语访谈叠屏/G01-AkramAwad.png","en":"But rather, what do we choose to become when we no longer have to work just to survive?","zh":"更该问的是，我们会选择成为什么样的人，当我们不再需要为了生存而工作时？","time":"00:10:12","question":"如果不必为生计工作，今天做的事情里，有哪一件你还愿意坚持十年？","kind":"演讲"},{"key":"P02","topic":"看向未来","headline":"如果工作消失，会一起失去什么","person":"Gina Raimondo","show":"TED · A plan to stop AI from automating our decline","date":"2026-04-17","link":"https://www.youtube.com/watch?v=9g6t1ql67ic&t=216s","source":"https://www.ted.com/talks/gina_raimondo_a_plan_to_stop_ai_from_automating_our_decline?view=transcript","src":"双语访谈叠屏/P02-GinaRaimondo.png","en":"Every one of you know, a job is more than a paycheck. It’s dignity, it’s purpose, it’s pride. Without purposeful work, a society unravels.","zh":"大家都知道，一份工作带来的远不止薪水。它给人尊严，给人目标，也给人自豪感。人若没有一份有意义的工作，社会就会分崩离析。","time":"00:03:39","question":"如果一份工作被自动化，补上一份收入之后，还有哪些需求没有着落？","kind":"演讲"},{"key":"G06","topic":"看向未来","headline":"空间智能将走进谁的生活","person":"Fei-Fei Li","show":"TED · With spatial intelligence, AI will understand the real world","date":"2024-05-16","link":"https://www.youtube.com/watch?v=y8NtMZ7VGmU&t=851s","source":"https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world?view=transcript","src":"双语访谈叠屏/G06-FeiFeiLi.png","en":"It requires all of us to take thoughtful steps and develop technologies that always put humans in the center.","zh":"这需要我们每一个人都慎重地迈出每一步，去开发那些始终把人放在中心的技术。","time":"00:14:14","question":"一个能理解真实空间的系统，怎样才算真的让行动不便的人拥有了更多自主权？","kind":"演讲"},{"key":"X02","topic":"看向未来","headline":"我们到底理解了多少智能","person":"Elon Musk","show":"Lex Fridman Podcast #400","date":"2023-11-09","link":"https://www.youtube.com/watch?v=JN3KPFbWCy8&t=2567s","source":"https://lexfridman.com/elon-musk-4-transcript/","src":"双语访谈叠屏/X02-ElonMusk.png","en":"I think we need to understand intelligence, understand consciousness. I mean there are some fundamental questions of what is thought, what is emotion?","zh":"我认为，我们需要理解智能，理解意识。我的意思是，有些问题很根本。什么是思想？什么是情感？","time":"00:42:50","question":"如果机器能准确辨认一个人的情绪，这能证明它自己也有感受吗？","kind":"访谈"},{"key":"P03","topic":"看向未来","headline":"人的价值在哪里","person":"Vinciane Beauchene","show":"TED · Will AI take your job in the next 10 years? Wrong question","date":"2026-03-22","link":"https://www.youtube.com/watch?v=lX2V8p-hByE&t=390s","source":"https://www.ted.com/talks/vinciane_beauchene_will_ai_take_your_job_in_the_next_10_years_wrong_question?view=transcript","src":"双语访谈叠屏/P03-VincianeBeauchene.png","en":"And we need to stop asking what AI can’t do and focus on where humans make a difference and why.","zh":"我们该停止追问人工智能做不到什么，把注意力转向人能在哪些地方带来改变，以及其中的原因。","time":"00:06:33","question":"在你熟悉的行业里，哪一个环节因为有具体的人承担责任，结果才会不同？","kind":"演讲"},{"key":"G07","topic":"看向未来","headline":"教育能让人看清自己的方向吗","person":"Sal Khan","show":"TED · How AI could save (not destroy) education","date":"2023-05-01","link":"https://www.youtube.com/watch?v=hJP5GqnTrNo&t=914s","source":"https://www.ted.com/talks/sal_khan_how_ai_could_save_not_destroy_education?view=transcript","src":"双语访谈叠屏/G07-SalKhan.png","en":"Perhaps the most poetic use case is if AI, artificial intelligence, can be used to enhance HI, human intelligence, human potential and human purpose.","zh":"也许最有诗意的用法，就是借助人工智能，去增进人的智慧，也就是所谓的 HI，去激发人的潜能，让人更清楚自己为何努力。","time":"00:15:17","question":"如果学生能随时得到解答，学校还应该让他们练习哪些最难的事？","kind":"演讲"},{"key":"G03","topic":"看向未来","headline":"AI 创造的财富会流向哪里","person":"Andrew Ng","show":"TED · How AI could empower any business","date":"2022-10-13","link":"https://www.youtube.com/watch?v=reUZRyXxUs4&t=627s","source":"https://www.ted.com/talks/andrew_ng_how_ai_could_empower_any_business?view=transcript","src":"双语访谈叠屏/G03-AndrewNg.png","en":"And it’s only by democratizing access to AI that we can ensure that this wealth is spread far and wide across society.","zh":"只有让人人都能用上人工智能，我们才能确保这份财富惠及社会的每一个角落。","time":"00:10:30","question":"一项技术普及到小商户之后，节省下来的成本会留给店主、员工、顾客，还是平台？","kind":"演讲"},{"key":"G05","topic":"看向未来","headline":"人工智能映照了什么","person":"Mustafa Suleyman","show":"TED · What is an AI anyway?","date":"2024-04-22","link":"https://www.youtube.com/watch?v=KKNCiRWd_j0&t=1040s","source":"https://www.ted.com/talks/mustafa_suleyman_what_is_an_ai_anyway?view=transcript","src":"双语访谈叠屏/G05-MustafaSuleyman.png","en":"It’s a reflection of humanity across time, and in this sense, it isn’t a new species at all.","zh":"它映照着人类走过的漫长岁月。从这个意义上说，它根本算不上一个新物种。","time":"00:17:23","question":"如果模型从人类留下的记录中学习，谁的经验最可能从它的世界里消失？","kind":"演讲"},{"key":"G04","topic":"看向未来","headline":"一点概率也值得争取","person":"Yoshua Bengio","show":"TED · The catastrophic risks of AI — and a safer path","date":"2025-05-21","link":"https://www.youtube.com/watch?v=qe9QSCF-d88&t=855s","source":"https://www.ted.com/talks/yoshua_bengio_the_catastrophic_risks_of_ai_and_a_safer_path?view=transcript","src":"双语访谈叠屏/G04-YoshuaBengio.png","en":"If we can shift the probabilities towards a greater safety for our future, we have to try.","zh":"如果我们能改变概率，让未来多一分安全的可能，我们就必须试一试。","time":"00:14:18","question":"如果一项研究只能让重大风险下降一点点，我们如何判断它值不值得做？","kind":"访谈"},{"key":"E07","topic":"看向未来","headline":"为突然变得可行的事做准备","person":"Sholto Douglas","show":"Dwarkesh Podcast","date":"2025-05-22","link":"https://www.youtube.com/watch?v=64lXQP6cs5M&t=8179s","source":"https://www.dwarkesh.com/p/sholto-trenton-2","src":"双语访谈叠屏/E07-SholtoDouglas.png","en":"What problems, and domains suddenly become tractable? That’s the world you want to prepare for.","zh":"哪些难题、哪些领域，忽然有了突破口？你要为这样的世界做好准备。","time":"02:16:22","question":"哪些过去需要整个实验室才能做的项目，现在两个人就可以验证？","kind":"访谈"},{"key":"W05","topic":"看向未来","headline":"人独有的东西会更显眼吗","person":"Sundar Pichai","show":"Lex Fridman Podcast #471","date":"2025-06-05","link":"https://www.youtube.com/watch?v=9V6tWC4CdFQ&t=6532s","source":"https://lexfridman.com/sundar-pichai-transcript/","src":"双语访谈叠屏/W05-SundarPichai.png","en":"And so I hope the values of what makes us uniquely human, empathy, kindness, all that surfaces more is the aspirational hope I have.","zh":"所以我盼望，那些让我们之所以为人的品质，比如同理心和善意，能更多地显现出来。这就是我的心愿。","time":"01:48:55","question":"当一个系统能流利地安慰人时，人的善意还体现在哪些行动里？","kind":"访谈"},{"key":"W04","topic":"值得深思","headline":"有些问题需要更长的时间","person":"Jeff Bezos","show":"Lex Fridman Podcast #405","date":"2023-12-14","link":"https://www.youtube.com/watch?v=DcWqzZ3I2cY&t=7679s","source":"https://lexfridman.com/jeff-bezos-transcript/","src":"双语访谈叠屏/W04-JeffBezos.png","en":"You can literally solve problems if you think long-term, that are impossible to solve if you think short-term.","zh":"有些问题，你的确能解决，只要你把眼光放长远。同样的问题，若只看短期，就根本无解。","time":"02:08:02","question":"你手里有没有一个项目，在三个月的考核期内毫无胜算，给它三年却值得一试？","kind":"访谈"},{"key":"W06","topic":"值得深思","headline":"答案之外，我们还想保留什么","person":"Michael Levin","show":"Lex Fridman Podcast #486","date":"2025-11-30","link":"https://www.youtube.com/watch?v=Qp0rCU49lMs&t=11659s","source":"https://lexfridman.com/michael-levin-2-transcript/","src":"双语访谈叠屏/W06-MichaelLevin.png","en":"But in the long run, the process of discovering it yourself, how much of that are we willing to give up?","zh":"可从长远看，亲自探索和发现的过程，我们究竟愿意放弃其中的多少？","time":"03:14:22","question":"下次用 AI 解题时，哪一步你愿意故意留给自己？","kind":"访谈"},{"key":"W02","topic":"值得深思","headline":"谁赢了，是个好问题吗","person":"Demis Hassabis","show":"Lex Fridman Podcast #475","date":"2025-07-23","link":"https://www.youtube.com/watch?v=-HzgcbRXUK8&t=5756s","source":"https://lexfridman.com/demis-hassabis-2-transcript/","src":"双语访谈叠屏/W02-DemisHassabis.png","en":"I think winning is the wrong way to look at it given how important and consequential what it is we’re building.","zh":"我觉得，用输赢来看这件事，角度就错了。毕竟，我们正在做的事如此重要，影响如此深远。","time":"01:35:59","question":"如果两家实验室放慢发布节奏，换来一套公开可靠的安全评测，谁算赢家？","kind":"访谈"},{"key":"E06","topic":"值得深思","headline":"什么时候才需要智慧","person":"François Chollet","show":"Dwarkesh Podcast","date":"2024-06-11","link":"https://www.youtube.com/watch?v=UakqL6Pj9xo&t=2723s","source":"https://www.dwarkesh.com/p/francois-chollet","src":"双语访谈叠屏/E06-FrancoisChollet.png","en":"You need intelligence the moment you have to deal with change, novelty, and uncertainty.","zh":"你需要动用智慧，就在你不得不面对变化、新事物和不确定性的那一刻。","time":"00:45:26","question":"测一个模型时，怎样分清它是在复现学过的答案，还是在适应前所未见的规则？","kind":"访谈"},{"key":"E08","topic":"值得深思","headline":"意见不合时，谈话能留下什么","person":"Richard Sutton","show":"Dwarkesh Podcast","date":"2025-09-26","link":"https://www.youtube.com/watch?v=21EYKqUsPfg&t=1207s","source":"https://www.dwarkesh.com/p/richard-sutton","src":"双语访谈叠屏/E08-RichardSutton.png","en":"We’re not arguing. We’re trying to share our different ways of thinking with each other.","zh":"我们没在争论。我们只是在试着把各自不同的思路分享给对方。","time":"00:20:10","question":"下一次辩论结束时，你能不能把对方的思路复述到对方点头？","kind":"访谈"},{"key":"W07","topic":"值得深思","headline":"投资与投机之间隔着什么","person":"Bill Ackman","show":"Lex Fridman Podcast #413","date":"2024-02-20","link":"https://www.youtube.com/watch?v=PgGKhsWhUu8&t=285s","source":"https://lexfridman.com/bill-ackman-transcript/","src":"双语访谈叠屏/W07-BillAckman.png","en":"And as a result, many investments are speculations because it’s really very difficult to predict the future.","zh":"正因如此，很多投资其实是投机，因为实在很难预测未来。","time":"00:04:48","question":"你对一家 AI 公司的估值里，哪条假设最难预测，哪条假设一变就会推翻结论？","kind":"访谈"},{"key":"W01","topic":"给自己打气","headline":"不用复制别人的成长轨迹","person":"Terence Tao","show":"Lex Fridman Podcast #472","date":"2025-06-14","link":"https://www.youtube.com/watch?v=HUkBz-cdB-k&t=10200s","source":"https://lexfridman.com/terence-tao-transcript/","src":"双语访谈叠屏/W01-TerenceTao.png","en":"Just because someone doesn’t have my trajectory, it doesn’t mean that they can’t be good mathematicians.","zh":"一个人没走过我走的那条路，并不意味着他就成不了优秀的数学家。","time":"02:50:03","question":"如果暂时不看同行的年龄、论文数和履历，什么证据能告诉你自己正在进步？","kind":"访谈"},{"key":"E02","topic":"给自己打气","headline":"卡住的时间有用吗","person":"Michael Nielsen","show":"Dwarkesh Podcast","date":"2026-04-07","link":"https://www.youtube.com/watch?v=myP8UjAM1pk&t=6987s","source":"https://www.dwarkesh.com/p/michael-nielsen","src":"双语访谈叠屏/E02-MichaelNielsen.png","en":"Funnily enough, spending time stuck is incredibly important. That used to just be annoying.","zh":"说来也怪，卡在难题上的那段时间，竟然至关重要。以前我只觉得这事烦人。","time":"01:56:30","question":"你上次在一个问题上卡了很久，最后改变的是答案，还是你提问的方式？","kind":"访谈"},{"key":"E03","topic":"给自己打气","headline":"实验失败时，靠什么继续","person":"Ilya Sutskever","show":"Dwarkesh Podcast","date":"2025-11-25","link":"https://www.youtube.com/watch?v=aR20FWCCjAs&t=5692s","source":"https://www.dwarkesh.com/p/ilya-sutskever-2","src":"双语访谈叠屏/E03-IlyaSutskever.png","en":"The top-down belief is the thing that sustains you when the experiments contradict you.","zh":"从全局出发形成的信念，会支撑你走下去，哪怕实验结果与你的判断相悖。","time":"01:34:55","question":"什么样的实验结果会让你继续排查代码，什么样的结果会让你放弃假设？","kind":"访谈"},{"key":"E01","topic":"给自己打气","headline":"留意过去做不到的事","person":"Terence Tao","show":"Dwarkesh Podcast","date":"2026-03-20","link":"https://www.youtube.com/watch?v=Q8Fkpi18QXU&t=4943s","source":"https://www.dwarkesh.com/p/terence-tao","src":"双语访谈叠屏/E01-TerenceTao.png","en":"You always have to keep an eye on opportunities for things that you wouldn’t be able to do before.","zh":"你得时刻留意，看看有没有机会，让你去做那些过去做不到的事。","time":"01:22:26","question":"用今天的工具，哪一个曾被你放弃的研究问题值得重新试一次？","kind":"访谈"},{"key":"X01","topic":"给自己打气","headline":"品格是怎样磨出来的","person":"Jensen Huang","show":"Stanford SIEPR Economic Summit","date":"2024-03-07","link":"https://www.youtube.com/watch?v=cEg8cOx7UZk&t=2278s","source":"https://www.sec.gov/Archives/edgar/data/766704/000119312524093934/d795825dars.pdf#page=4","src":"双语访谈叠屏/X01-JensenHuang.png","en":"Greatness comes from character. And character isn’t formed out of smart people. It’s formed out of people who suffered.","zh":"卓越源于品格。品格不是靠聪明就能塑造出来的。它是人在苦难中磨出来的。","time":"00:38:01","question":"Welltower 在年报中引用了这段话。把挫折写成成长经历时，哪些实际改变能支撑这种说法？","kind":"访谈"},{"key":"W03","topic":"给自己打气","headline":"智力之外还有什么","person":"Jensen Huang","show":"Lex Fridman Podcast #494","date":"2026-03-23","link":"https://www.youtube.com/watch?v=vif8NQcjVf0&t=8126s","source":"https://lexfridman.com/jensen-huang-transcript/","src":"双语访谈叠屏/W03-JensenHuang.png","en":"And our life experience, our tolerance for pain, our determination, those are different words than intelligence.","zh":"我们的人生阅历，承受痛苦的能力，还有我们的决心，这些和智力是不同的概念。","time":"02:15:29","question":"过去一年，有哪件事说明你比从前更能承受研究中的不确定性？","kind":"访谈"},{"key":"E04","topic":"给自己打气","headline":"给意外的发现多几次机会","person":"Noam Shazeer","show":"Dwarkesh Podcast","date":"2025-02-12","link":"https://www.youtube.com/watch?v=v0gjI__RyCY&t=2575s","source":"https://www.dwarkesh.com/p/jeff-dean-and-noam-shazeer","src":"双语访谈叠屏/E04-NoamShazeer.png","en":"Mostly these things fail, but if you try 100 things or 1,000 things or a million things, then you might hit on something amazing.","zh":"这些尝试大多会失败。但如果你试上一百种办法，一千种，甚至一百万种，说不定就能做出了不起的发现。","time":"00:42:58","question":"能否把一次昂贵的试验，改成十个一天内就能看出结果的小实验？","kind":"访谈"},{"key":"E05","topic":"给自己打气","headline":"起步时，转向也是一种优势","person":"Mark Zuckerberg","show":"Dwarkesh Podcast","date":"2024-04-18","link":"https://www.youtube.com/watch?v=bc6uFV9CJGg&t=3916s","source":"https://www.dwarkesh.com/p/mark-zuckerberg","src":"双语访谈叠屏/E05-MarkZuckerberg.png","en":"You’re earlier on in your trajectory so it’s easier to pivot and take in new ideas without disrupting other commitments to different things.","zh":"你还在起步阶段，所以更容易转向，也更容易接受新想法，同时又不至于打乱你已经答应要做的其他事。","time":"01:05:19","question":"趁现在转向的成本还低，你想用两周试试哪个一直没敢开始的方向？","kind":"访谈"},{"key":"F01","topic":"商业与选择","headline":"模型会把噪声当成规律吗","person":"Cliff Asness","show":"In the Money with Amber Kanwar","date":"2026-12-08","link":"https://www.youtube.com/watch?v=Dgx20DBYqTs&t=2070s","source":"https://podcasts.whipscribe.com/in-the-money-with-amber-kanwar/will-ai-replace-quant-investors-cliff-asness-weighs-in","src":"金融访谈叠屏/F01-CliffAsness.png","en":"The worry about modern models, about ML in particular, is that you’re overcomplicating it and overfitting the data.","zh":"人们对现代模型的担忧，尤其是对机器学习的担忧，是你把问题搞得太复杂，又过度拟合了数据。","time":"00:34:33","question":"把行情最极端的年份留到最后测试，模型的优势还剩多少？","kind":"访谈"},{"key":"F02","topic":"商业与选择","headline":"模型和应用，谁能留住价值","person":"Satya Nadella","show":"Dwarkesh Podcast","date":"2025-11-12","link":"https://www.youtube.com/watch?v=8-boBsWcr5A&t=1321s","source":"https://www.dwarkesh.com/p/satya-nadella-2","src":"金融访谈叠屏/F02-SatyaNadella.png","en":"Does all the value migrate just to the model? Or does it get split between the scaffolding and the model?","zh":"所有的价值都会流向模型本身吗？还是说，这些价值会由外围系统和模型共同分享？","time":"00:22:04","question":"同一个财务任务，把基础模型换掉和把外围工具拿掉，哪一种对结果的影响更大？","kind":"访谈"},{"key":"F03","topic":"商业与选择","headline":"同一个数字，经得起反复追问吗","person":"Marie Myers","show":"CXOTalk #914","date":"2026-04-06","link":"https://www.youtube.com/watch?v=ihG5aqe9boY&t=484s","source":"https://www.cxotalk.com/episode/hpes-cfo-making-agentic-ai-work-in-finance","src":"金融访谈叠屏/F03-MarieMyers.png","en":"That number needs to be correct irrespective of who asked the model, where in the world.","zh":"那个数字一定得准确。不管是谁向模型提问，也不管他身在世界何处。","time":"00:08:07","question":"同一份财报，换一种语言、换一个地区、换一个提问者，系统还会返回同一个数字吗？","kind":"访谈"},{"key":"F04","topic":"商业与选择","headline":"公司的边界应该划在哪里","person":"Jensen Huang","show":"Dwarkesh Podcast","date":"2026-04-15","link":"https://www.youtube.com/watch?v=Hrbq66XqtCo&t=2653s","source":"https://www.dwarkesh.com/p/jensen-huang","src":"金融访谈叠屏/F04-JensenHuang.png","en":"This is a philosophy of the company, and I think it’s wise. We should do as much as needed, as little as possible.","zh":"这是公司的一条经营理念，我觉得很明智。该做的，我们要做足，能少做的，就尽量少做。","time":"00:44:16","question":"如果别人也能把这件事做好，公司自己下场的理由是什么？","kind":"访谈"},{"key":"F05","topic":"商业与选择","headline":"算力买早两年，代价有多大","person":"Dario Amodei","show":"Dwarkesh Podcast","date":"2026-02-13","link":"https://www.youtube.com/watch?v=n1E9IZfvGMA&t=2918s","source":"https://www.dwarkesh.com/p/dario-amodei-2","src":"金融访谈叠屏/F05-DarioAmodei.png","en":"We know it’s coming, but with the way you buy these data centers, if you’re off by a couple years, that can be ruinous.","zh":"我们知道它会来。可是，按现在这种方式采购数据中心，时间上要是看偏了几年，后果可能是毁灭性的。","time":"00:48:41","question":"技术方向判断对了，客户付费却晚来两年，谁能撑到需求兑现？","kind":"访谈"},{"key":"F06","topic":"商业与选择","headline":"开支和产能为何错位","person":"Dylan Patel","show":"Dwarkesh Podcast","date":"2026-03-13","link":"https://www.youtube.com/watch?v=mDG_Hx3BSUE&t=130s","source":"https://www.dwarkesh.com/p/dylan-patel","src":"金融访谈叠屏/F06-DylanPatel.png","en":"A portion of that CapEx was actually spent the prior year.","zh":"那笔资本开支中，有一部分其实上一年就花出去了。","time":"00:02:13","question":"用当年的现金支出估算当年新增算力，会漏掉哪些在更早时就支付的款项？","kind":"访谈"},{"key":"F07","topic":"商业与选择","headline":"九个月的验证周期还能跟上吗","person":"Kaitlin Elliott","show":"Scale · Human in the Loop #13","date":"2025-09-16","link":"https://www.youtube.com/watch?v=rpVcRSvX1n0&t=649s","source":"https://scale.com/blog/hitl-ep13-ai-evals-in-practice","src":"金融访谈叠屏/F07-KaitlinElliott.png","en":"In today’s world, taking nine months to test and validate it would just be impossible. We’d always be behind.","zh":"放在今天，花上九个月去测试和验证它，根本就不可能。我们会一直落后。","time":"00:10:52","question":"如果验证周期必须缩短，哪些测试可以自动化，哪些错误仍然必须由人把关？","kind":"访谈"}]</script>
+<script>
+const $=id=>document.getElementById(id), rows=JSON.parse($('data').textContent);
+const groups=['全部',...new Set(rows.map(r=>r.topic))], search=$('q'), list=$('list');
+const aliases={"G02": "哈萨比斯 德米斯 谷歌 DeepMind 科学", "W02": "哈萨比斯 德米斯 谷歌 DeepMind 竞赛", "X02": "马斯克 埃隆 特斯拉", "P01": "埃丝特 佩雷尔 埃斯特 爱", "P02": "吉娜 雷蒙多 美国", "P03": "博谢纳 工作", "G06": "李飞飞 空间智能", "G03": "吴恩达", "G04": "约书亚 本吉奥 安全", "W05": "皮查伊 谷歌 桑达尔", "G01": "阿克拉姆 阿瓦德", "G05": "苏莱曼 穆斯塔法 微软", "G07": "可汗 萨尔 可汗学院 教育", "E07": "肖尔托 道格拉斯", "W04": "贝索斯 亚马逊 杰夫", "W06": "列文 莱文 迈克尔", "E06": "肖莱 弗朗索瓦", "E08": "萨顿 理查德 强化学习", "W07": "阿克曼 比尔 投资", "W01": "陶哲轩 数学", "E01": "陶哲轩 数学", "E02": "迈克尔 尼尔森", "E03": "伊利亚 苏茨克维 OpenAI", "X01": "黄仁勋 英伟达 NVIDIA 斯坦福 Welltower", "W03": "黄仁勋 英伟达 NVIDIA", "E04": "沙泽尔 诺姆 谷歌", "E05": "扎克伯格 Meta 脸书", "F01": "阿斯内斯 量化 AQR", "F02": "微软 纳德拉 萨提亚", "F03": "迈尔斯 惠普 HPE 财务", "F04": "黄仁勋 英伟达 NVIDIA", "F05": "阿莫代伊 达里奥 Anthropic", "F06": "迪伦 帕特尔 SemiAnalysis", "F07": "凯特琳 摩根士丹利"};
+const paired={"G02": ["W02", "科学目标与竞赛", "如果通用智能的目标是理解世界，先造出来的团队就一定贡献最大吗？"], "W02": ["G02", "科学目标与竞赛", "如果通用智能的目标是理解世界，先造出来的团队就一定贡献最大吗？"], "P01": ["W05", "善意可以优化吗", "当产品用留存率来衡量陪伴时，它会奖励哪些行为，又会错过哪些善意？"], "W05": ["P01", "善意可以优化吗", "当产品用留存率来衡量陪伴时，它会奖励哪些行为，又会错过哪些善意？"], "G01": ["P02", "工作消失以后", "如果收入有了保障，什么能接替工作带来的尊严、归属与目标？"], "P02": ["G01", "工作消失以后", "如果收入有了保障，什么能接替工作带来的尊严、归属与目标？"], "G06": ["P03", "谁来判断技术有用", "评价一个以人为本的系统，谁最有资格定义它带来的改变？"], "P03": ["G06", "谁来判断技术有用", "评价一个以人为本的系统，谁最有资格定义它带来的改变？"], "G07": ["W06", "学习中的捷径", "AI 节省了求解时间，怎么知道学生是否仍然掌握了独立探索的方法？"], "W06": ["G07", "学习中的捷径", "AI 节省了求解时间，怎么知道学生是否仍然掌握了独立探索的方法？"], "G03": ["F02", "普及与价值分配", "AI 更容易使用时，创造出来的收益会留在模型、应用还是使用者手中？"], "F02": ["G03", "普及与价值分配", "AI 更容易使用时，创造出来的收益会留在模型、应用还是使用者手中？"], "G04": ["W07", "难以预测的未来", "即使预测很难，哪些减少损失的行动依然值得现在就做？"], "W07": ["G04", "难以预测的未来", "即使预测很难，哪些减少损失的行动依然值得现在就做？"], "G05": ["X02", "模型映照了什么", "人类知识的记录足以让模型学会哪些东西，又会漏掉哪些主观体验？"], "X02": ["G05", "模型映照了什么", "人类知识的记录足以让模型学会哪些东西，又会漏掉哪些主观体验？"], "E07": ["E01", "昨天还做不到的事", "如果允许两个人用一个月探索，你会重启哪个曾因资源不足而放下的项目？"], "E01": ["E07", "昨天还做不到的事", "如果允许两个人用一个月探索，你会重启哪个曾因资源不足而放下的项目？"], "W04": ["F05", "长期判断与现金流", "就算长期判断正确，企业的现金还能支撑多久，等得到客户付费吗？"], "F05": ["W04", "长期判断与现金流", "就算长期判断正确，企业的现金还能支撑多久，等得到客户付费吗？"], "E06": ["F03", "变化与可靠性", "一个模型怎样才能对新情况灵活应变，对同一笔账始终算出相同的数？"], "F03": ["E06", "变化与可靠性", "一个模型怎样才能对新情况灵活应变，对同一笔账始终算出相同的数？"], "E08": ["W01", "保留不同的思路", "如果团队成员走过不同的研究道路，开会时如何让这些差异真正显现？"], "W01": ["E08", "保留不同的思路", "如果团队成员走过不同的研究道路，开会时如何让这些差异真正显现？"], "E02": ["E03", "卡住之后", "下一次实验能分清是代码出了问题，还是你坚持的假设有误吗？"], "E03": ["E02", "卡住之后", "下一次实验能分清是代码出了问题，还是你坚持的假设有误吗？"], "W03": ["X01", "黄仁勋两次谈品格", "对比两次发言，他把哪些能力与智力区分开来？怎样观察到这些能力？"], "X01": ["W03", "黄仁勋两次谈品格", "对比两次发言，他把哪些能力与智力区分开来？怎样观察到这些能力？"], "E04": ["F01", "多试几次的代价", "试过一千种办法后，如何证明最后留下的那一种没有碰巧适配测试集？"], "F01": ["E04", "多试几次的代价", "试过一千种办法后，如何证明最后留下的那一种没有碰巧适配测试集？"], "E05": ["F04", "转向与取舍", "新机会越来越多，怎样分清哪些值得亲自做，哪些应该交给伙伴？"], "F04": ["E05", "转向与取舍", "新机会越来越多，怎样分清哪些值得亲自做，哪些应该交给伙伴？"], "F06": ["F07", "建设与验证的时间差", "算力投入和产品验证都有提前量。估算 AI 收入时，如何避免把它们算在同一季度？"], "F07": ["F06", "建设与验证的时间差", "算力投入和产品验证都有提前量。估算 AI 收入时，如何避免把它们算在同一季度？"]};
+let topic='全部',filtered=[],current=null,timer;
+function el(name,text,cls=''){const n=document.createElement(name);n.textContent=text;n.className=cls;return n}
+function go(r){
+ current=r;
+ const i=filtered.indexOf(r);
+ if(!r)return;
+ if(location.hash!=='#'+r.key){
+  try{history.replaceState(null,'','#'+r.key)}catch(_){location.hash=r.key}
+ }
+ for(const key of ['person','headline','en','zh','question','time'])$(key).textContent=r[key];
+ $('tag').textContent=r.key+'　/　'+r.topic;
+ $('meta').textContent=[r.show,r.kind,r.date].filter(Boolean).join(' · ');
+ $('photo').alt=r.person+' · '+r.zh;
+ $('image').href=$('photo').src=$('save').href=r.src;
+ $('save').download=r.src.split('/').pop();
+ for(const key of ['link','source']){$(key).hidden=!r[key];$(key).href=r[key]}
+ $('source').textContent=r.key==='X01'?'查看年报引文 · 第 4 页 ↗':'查看文字稿 ↗';
+ $('count').textContent=String(i+1).padStart(2,'0')+' / '+filtered.length;
+ $('prev').disabled=$('next').disabled=filtered.length<2;
+ const [k,h,q]=paired[r.key],sibling=rows.find(i=>i.key===k);
+ $('related-text').textContent='对读 · '+h+'　/　'+sibling.person;
+ $('contrast').textContent=q;$('sibling').href='#'+k;$('sibling').textContent=sibling.headline+' →';
+ document.querySelector('.related').open=false;
+ $('details').scrollTop=0;
+ $('copy').textContent='复制本页定位';
+ document.title=r.headline+' · '+r.person+' | 访谈原话';
+ for(const b of list.children)b.setAttribute('aria-current',String(b.dataset.id===r.key));
+ const active=list.children[i], box=list.getBoundingClientRect(),item=active.getBoundingClientRect();
+ if(item.top<box.top)list.scrollTop+=item.top-box.top;
+ if(item.bottom>box.bottom)list.scrollTop+=item.bottom-box.bottom;
+}
+function refresh(target){
+ const words=search.value.trim().toLowerCase().split(/\s+/);
+ filtered=rows.filter(r=>(topic==='全部'||topic===r.topic)&&words.every(w=>[r.key,aliases[r.key],r.topic,r.headline,r.person,r.show,r.date,r.kind,r.en,r.zh,r.question].join(' ').toLowerCase().includes(w)));
+ for(const b of $('topics').children)b.setAttribute('aria-pressed',String(b.textContent===topic));
+ $('main').hidden=!filtered.length;$('empty').hidden=!!filtered.length;
+ $('total').textContent=filtered.length+' 张';
+ list.replaceChildren();
+ filtered.forEach(r=>{
+  const b=el('button','');b.dataset.id=r.key;
+  b.append(el('span',r.key,'mono'),el('b',r.headline),el('small',r.person));
+  b.onclick=()=>{go(r);if(matchMedia('(max-width:1020px)').matches)$('image').scrollIntoView({block:'start'})};
+  list.append(b)
+ });
+ go(filtered.includes(target)?target:filtered[0]);
+}
+function jump(){
+ const target=rows.find(r=>'#'+r.key===location.hash)||rows[0];
+ if(filtered.includes(target))go(target);
+ else{topic='全部';search.value='';refresh(target)}
+}
+function step(d){
+ if(filtered.length>1)go(filtered[(filtered.indexOf(current)+d+filtered.length)%filtered.length])
+}
+for(const group of groups){
+ const b=el('button',group);b.onclick=()=>{topic=group;refresh()};$('topics').append(b)
+}
+search.oninput=()=>refresh(current);
+$('reset').onclick=()=>{topic='全部';search.value='';refresh()};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+addEventListener('keydown',e=>{
+ if(e.target===search||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+});
+$('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(location.href);$('copy').textContent='已复制本地链接'}
+ catch(_){prompt('复制本地定位链接',location.href)}
+ clearTimeout(timer);timer=setTimeout(()=>$('copy').textContent='复制本页定位',2000);
+};
+addEventListener('hashchange',()=>{jump();if(matchMedia('(max-width:1020px)').matches)$('image').scrollIntoView({block:'start'})});jump();
+</script>
+</html>
