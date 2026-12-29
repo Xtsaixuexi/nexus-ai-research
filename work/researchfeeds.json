@@ -1,9 +1,0 @@
-[
- {"source":"arXiv · cs.AI","topic":"自动科研","url":"https://arxiv.org/list/cs.AI/recent","endpoint":"https://rss.arxiv.org/rss/cs.AI","type":"arxiv","kind":"论文","limit":12,"why":"只取本分类新公告的预印本，优先找自动科研、记忆、评估和世界模型。日期按公告日。"},
- {"source":"arXiv · cs.CL","topic":"智能体","url":"https://arxiv.org/list/cs.CL/recent","endpoint":"https://rss.arxiv.org/rss/cs.CL","type":"arxiv","kind":"论文","limit":8,"why":"追踪语言模型、语音、提示和智能体研究，排除更新和跨分类转载。日期按公告日。"},
- {"source":"Hugging Face · 每日论文","topic":"研究方法","url":"https://huggingface.co/papers","endpoint":"https://huggingface.co/api/daily_papers","type":"papers","kind":"论文","limit":10,"why":"关注讨论与开源实现。日期为论文发布时间，入选当天未必首次发布。"},
- {"source":"Hugging Face · 趋势模型","topic":"开源模型","url":"https://huggingface.co/models?sort=trending","endpoint":"https://huggingface.co/api/models?sort=trendingScore&limit=100","type":"models","kind":"模型","limit":10,"why":"从热榜筛选主要团队、端侧和语音模型。同一发布方限一项，日期是仓库创建日。"},
- {"source":"Hugging Face · 趋势数据集","topic":"研究方法","url":"https://huggingface.co/datasets?sort=trending","endpoint":"https://huggingface.co/api/datasets?sort=trendingScore&limit=100","type":"datasets","kind":"数据集","limit":8,"why":"找适合验证假设的评测任务。日期取数据集仓库最后修改时间，需要留意授权和切分方式。"},
- {"source":"Hacker News · Agent","topic":"智能体","url":"https://hn.algolia.com/?dateRange=all&page=0&prefix=false&query=agent&sort=byDate&type=story","endpoint":"https://hn.algolia.com/api/v1/search_by_date?tags=story&query=agent&hitsPerPage=100","type":"hn","kind":"社区","limit":8,"why":"挖掘早期原型、重复痛点及反例。只作为待验证线索，点击进入讨论页。"},
- {"source":"量子位 · 中文科技报道","topic":"产业应用","url":"https://www.qbitai.com/","endpoint":"https://www.qbitai.com/feed","type":"rss","kind":"社区","limit":6,"why":"补充中文产业和开源动向，再用团队原文、代码与用户反馈复核。"}
-]

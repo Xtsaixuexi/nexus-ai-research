@@ -37,6 +37,22 @@ python -B -X utf8 outputs/radar/verify.py
 | [work/x13](work/x13/) 与 [work/x14](work/x14/) | 观点帖排版和 X 观察样本制作 |
 | [work/r16](work/r16/) 与 [work/r17](work/r17/) | 研究选题与喜剧版文案、模板和出图脚本 |
 
-work 保留开发过程中的源码及选用输入。历史脚本可能依赖特定版本的快照、外部素材、浏览器或模型，有些会改写输出，请在副本中使用。日常维护以 outputs/radar 为准。模型权重、包依赖、临时抓取缓存、重复压缩包和历次中间目录未纳入版本管理。
+## 重新制作内容
+
+以下命令从仓库根目录运行。出图需要 Node.js、Chrome 和本机中文字体。Windows 下先安装锁定的浏览器依赖。
+
+~~~sh
+npm ci --prefix work
+node work/t10/render.cjs
+python -B -X utf8 work/x13/make.py
+python -B -X utf8 work/x14/build.py
+python -B -X utf8 work/r17/prep.py
+python -B -X utf8 work/r17/merge.py
+node work/r17/render.cjs
+~~~
+
+访谈图生成到 work/v10，观点帖页面在 work/x13/release，X 数据在 work/x14/stage，喜剧版在 work/r17/stage。制作目录与 outputs 分开，请检查后再同步选中的成品。work 只跟踪选用的制作文件，新素材需要使用 git add -f 明确添加。日常研究系统的源码与测试在 outputs/radar。
+
+未包含运行缓存、模型权重、本地包依赖、重复压缩包及淘汰的调试脚本。媒体制作可能另需配音模型、FFmpeg 与相关 Python 依赖。浏览已有作品不需要安装制作工具。
 
 原话与翻译、编辑解读、虚构段子分别标注。公开来源与画面沿用原有权利归属。第三方素材如需对外使用，请先核实许可范围。

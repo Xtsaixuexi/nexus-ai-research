@@ -1,4 +1,0 @@
-const {chromium}=require('playwright-core'),fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
-(async()=>{const b=await chromium.launch({channel:'chrome',headless:true});try{const p=await b.newPage({viewport:{width:1400,height:200}});let lines=process.argv.slice(2).map(key=>{let items=fs.readdirSync(__dirname).filter(f=>f.startsWith(key+'_')&&f.endsWith('.jpg'));items=items.slice(0,4);return '<div style="display:flex;flex-wrap:wrap">'+items.map(f=>'<div><img width="346" src="'+f+'"><div>'+f+'</div></div>').join('')+'</div>'}).join('');fs.writeFileSync(__dirname+'/grid.html','<body style="margin:0;font:14px sans-serif">'+lines+'</body>');await p.goto(pathToFileURL(__dirname+'/grid.html').href);await p.screenshot({fullPage:true,path:__dirname+'/grid.png'})}finally{await b.close()}})()
-
-
