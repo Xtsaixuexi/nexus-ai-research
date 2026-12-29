@@ -1,0 +1,186 @@
+[
+  {
+    "source": "李沐 · YouTube",
+    "topic": "语音与产品",
+    "why": "优先找论文讲解与产品实测，核对 Boson 的技术说明。",
+    "channel": "UC8WCW6C3BWLKSZ5cMzD8Gyw",
+    "url": "https://www.youtube.com/@mu_li/videos",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8WCW6C3BWLKSZ5cMzD8Gyw"
+  },
+  {
+    "source": "AI at Meta · YouTube",
+    "topic": "视觉与工程",
+    "why": "从公开视频追到论文作者和对应版本的项目仓库。",
+    "channel": "UC5qxlwEKM7-5YZudb24l0bg",
+    "url": "https://www.youtube.com/@AIatMeta/videos",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5qxlwEKM7-5YZudb24l0bg"
+  },
+  {
+    "source": "No Priors · YouTube",
+    "topic": "创业与研究",
+    "why": "记录嘉宾和争论点，核对项目原文与商业假设。",
+    "channel": "UCSI7h9hydQ40K5MJHnCrQvw",
+    "url": "https://www.youtube.com/@NoPriorsPodcast/videos",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSI7h9hydQ40K5MJHnCrQvw"
+  },
+  {
+    "source": "Google DeepMind · YouTube",
+    "topic": "自动科研",
+    "why": "优先看研究者如何定义评估方法和实验限制。",
+    "channel": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+    "url": "https://www.youtube.com/@googledeepmind/videos",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+  },
+  {
+    "source": "Dwarkesh Patel · YouTube",
+    "topic": "创业与研究",
+    "why": "短片只作入口，判断前回到完整访谈和文字稿。",
+    "channel": "UCXl4i9dYBrFOabk0xGmbkRA",
+    "url": "https://www.youtube.com/@DwarkeshPatel/videos",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  {
+    "source": "PyTorch · YouTube",
+    "topic": "视觉与工程",
+    "why": "从发布问答获取技术落地和硬件支持线索。",
+    "channel": "UCWXI5YeOsh03QvJ59PMaXFw",
+    "url": "https://www.youtube.com/@PyTorch/videos",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWXI5YeOsh03QvJ59PMaXFw"
+  },
+  {
+    "source": "Andrej Karpathy · YouTube",
+    "topic": "自动科研",
+    "why": "从可复现实验和公开课程提取低成本验证思路。",
+    "channel": "UCXUPKJO5MZQN11PqgIvyuvQ",
+    "url": "https://www.youtube.com/@AndrejKarpathy/videos",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ"
+  },
+  {
+    "source": "OpenAI · YouTube",
+    "topic": "智能体",
+    "why": "用研究员讲解对照系统文档，区分演示与公开功能。",
+    "channel": "UCXZCJLdBC09xxGZ6gcdrc6A",
+    "url": "https://www.youtube.com/@OpenAI/videos",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  {
+    "source": "Anthropic · YouTube",
+    "topic": "智能体",
+    "why": "记录对智能体和模型行为的可检验问题。",
+    "channel": "UCrDwWp7EBBv4NwvScIpBDOA",
+    "url": "https://www.youtube.com/@anthropic-ai/videos",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
+  },
+  {
+    "source": "Boson AI · 研究博客",
+    "topic": "语音与产品",
+    "url": "https://www.boson.ai/blog",
+    "why": "对比实时交互、延迟、评测样本和使用成本。",
+    "format": "boson"
+  },
+  {
+    "source": "Meta · 研究博客",
+    "topic": "视觉与工程",
+    "url": "https://ai.meta.com/blog/",
+    "why": "核查具体应用合作与开源模型之间的关系。",
+    "format": "meta"
+  },
+  {
+    "source": "OpenAI · 官方动态",
+    "topic": "智能体",
+    "url": "https://openai.com/news/",
+    "why": "核查研究结果、产品变动与可用范围。",
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  {
+    "source": "DeepMind · 研究博客",
+    "topic": "自动科研",
+    "url": "https://deepmind.google/blog/",
+    "why": "留意研究任务、评测指标与实验可复现性。",
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  {
+    "source": "Anthropic · 研究",
+    "topic": "智能体",
+    "url": "https://www.anthropic.com/research",
+    "why": "从原文确认数据、评测设置和研究局限。",
+    "format": "anthropic"
+  },
+  {
+    "source": "Anthropic · 工程",
+    "topic": "智能体",
+    "url": "https://www.anthropic.com/engineering",
+    "why": "看研究团队工程设计里的成本、延迟和失败模式。",
+    "format": "anthropic"
+  },
+  {
+    "source": "Hugging Face · 博客",
+    "topic": "开源模型",
+    "url": "https://huggingface.co/blog",
+    "why": "交叉检查模型卡、代码版本和实际资源开销。",
+    "feed": "https://huggingface.co/blog/feed.xml"
+  },
+  {
+    "source": "PyTorch · 技术博客",
+    "topic": "视觉与工程",
+    "url": "https://pytorch.org/blog/",
+    "why": "将新功能和教程与发布记录、硬件条件对照。",
+    "feed": "https://pytorch.org/blog/feed/"
+  },
+  {
+    "source": "Google Research · 研究",
+    "topic": "自动科研",
+    "url": "https://research.google/blog/",
+    "why": "将研究原型与已部署案例分开记录。",
+    "feed": "https://research.google/blog/rss/"
+  },
+  {
+    "source": "Dwarkesh · 文字稿",
+    "topic": "创业与研究",
+    "url": "https://www.dwarkesh.com/",
+    "why": "核对长访谈上下文、嘉宾身份和预测的时间条件。",
+    "feed": "https://www.dwarkesh.com/feed"
+  },
+  {
+    "source": "Meta · 工程",
+    "topic": "工程落地",
+    "url": "https://engineering.fb.com/",
+    "feed": "https://engineering.fb.com/feed/",
+    "why": "从工程视角核查实际系统、部署经验和适用条件。"
+  },
+  {
+    "source": "Meta · 产品动态",
+    "topic": "产业应用",
+    "url": "https://about.fb.com/news/",
+    "feed": "https://about.fb.com/news/feed/",
+    "why": "观察产品何时落地，分清预告、开放试用和正式发布。"
+  },
+  {
+    "source": "NVIDIA · 官方博客",
+    "topic": "产业应用",
+    "url": "https://blogs.nvidia.com/",
+    "feed": "https://blogs.nvidia.com/feed/",
+    "why": "核实算力、生态合作与客户案例，商业数字以可查披露为准。"
+  },
+  {
+    "source": "Berkeley AI Research",
+    "topic": "自动科研",
+    "url": "https://bair.berkeley.edu/blog/",
+    "feed": "https://bair.berkeley.edu/blog/feed.xml",
+    "why": "沿论文、实验室和代码寻找可复现选题与潜在研究方向。"
+  },
+  {
+    "source": "Lilian Weng · 研究笔记",
+    "topic": "智能体",
+    "url": "https://lilianweng.github.io/",
+    "feed": "https://lilianweng.github.io/index.xml",
+    "why": "从研究者的综述和引用文献梳理技术路线与尚未解决的问题。"
+  },
+  {
+    "source": "Interconnects · 研究评论",
+    "topic": "开源模型",
+    "url": "https://www.interconnects.ai/",
+    "feed": "https://www.interconnects.ai/feed",
+    "why": "跟踪开源模型研究者观点，回到原论文、代码或模型卡复核。"
+  }
+]

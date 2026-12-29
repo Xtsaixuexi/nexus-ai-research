@@ -1,0 +1,8 @@
+{
+ "金融研究": "Financial analysis AI agents, investment research, interpreting financial statements, digging into company filings, spreadsheets, checking earnings data for hallucinations.",
+ "算力生意": "Capital spending, cash flow, financing risks, electricity and GPU rental prices, utilization of AI data centers and AI infrastructure investment.",
+ "低算力研究": "I have only one consumer GPU or a laptop. How can I study AI using open weight models like Meta, small models, quantization, local inference and low cost training?",
+ "自动科研": "AI for science, autonomous research, hypothesis testing, machine learning experiments, evaluation benchmarks, measuring progress, testing and reproducing scientific results.",
+ "编程与智能体": "AI programming assistants, coding agent tools for software engineers, test driven development, code review, how to check autonomous agent mistakes.",
+ "人生与未来": "Advice for people starting their career and PhD students, how to pick meaningful research, learning, failure, human judgment, motivation, future of jobs in the AI era."
+}
