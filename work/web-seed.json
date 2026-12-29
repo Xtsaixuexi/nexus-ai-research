@@ -1,0 +1,1296 @@
+{
+ "items": [
+  {
+   "source": "李沐 · YouTube",
+   "kind": "视频",
+   "topic": "语音与产品",
+   "title": "边听边说、边看边想、还有一张脸的全双工模型，讲一讲背后的技术",
+   "url": "https://www.youtube.com/watch?v=pU556FTWRkE",
+   "date": "2026-11-05T23:34:32+00:00",
+   "note": "优先找论文讲解与产品实测，核对 Boson 的技术说明。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "李沐 · YouTube",
+   "kind": "视频",
+   "topic": "语音与产品",
+   "title": "古法做视频里加一点点科技",
+   "url": "https://www.youtube.com/watch?v=SOf9HKsXZp8",
+   "date": "2026-06-29T21:23:43+00:00",
+   "note": "优先找论文讲解与产品实测，核对 Boson 的技术说明。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "李沐 · YouTube",
+   "kind": "视频",
+   "topic": "语音与产品",
+   "title": "Higgs TTS 3: Beyond Reading, Toward Real Speech",
+   "url": "https://www.youtube.com/watch?v=i2PJeaywDew",
+   "date": "2026-06-04T17:26:23+00:00",
+   "note": "优先找论文讲解与产品实测，核对 Boson 的技术说明。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "李沐 · YouTube",
+   "kind": "视频",
+   "topic": "语音与产品",
+   "title": "Higgs Avatar: Real-Time Conversational AI Avatars",
+   "url": "https://www.youtube.com/watch?v=xOnMYhcaa7Y",
+   "date": "2026-05-14T20:39:08+00:00",
+   "note": "优先找论文讲解与产品实测，核对 Boson 的技术说明。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "李沐 · YouTube",
+   "kind": "视频",
+   "topic": "语音与产品",
+   "title": "肝了6个月的AudioLLM，开源了【100亿模型计划】",
+   "url": "https://www.youtube.com/watch?v=0Dv4s2P65YQ",
+   "date": "2025-07-23T00:16:58+00:00",
+   "note": "优先找论文讲解与产品实测，核对 Boson 的技术说明。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "AI at Meta · YouTube",
+   "kind": "视频",
+   "topic": "视觉与工程",
+   "title": "Introducing Muse Wonder & Muse Wonder Full: frontier models for agentic tasks",
+   "url": "https://www.youtube.com/watch?v=4ZwVP0-ylZU",
+   "date": "2026-10-12T16:58:33+00:00",
+   "note": "从公开视频追到论文作者和对应版本的项目仓库。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "AI at Meta · YouTube",
+   "kind": "视频",
+   "topic": "视觉与工程",
+   "title": "Introducing SAM Audio: The First Unified Multimodal Model for Audio Separation | AI at Meta",
+   "url": "https://www.youtube.com/watch?v=gPj_cQL_wvg",
+   "date": "2025-12-16T17:26:54+00:00",
+   "note": "从公开视频追到论文作者和对应版本的项目仓库。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "AI at Meta · YouTube",
+   "kind": "视频",
+   "topic": "视觉与工程",
+   "title": "Introducing SAM 3D: a New Standard for 3D Object & Human Reconstruction from a Single Image",
+   "url": "https://www.youtube.com/watch?v=B7PZuM55ayc",
+   "date": "2025-11-19T16:41:42+00:00",
+   "note": "从公开视频追到论文作者和对应版本的项目仓库。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "No Priors · YouTube",
+   "kind": "视频",
+   "topic": "创业与研究",
+   "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+   "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+   "date": "2026-12-12T02:05:05+00:00",
+   "note": "记录嘉宾和争论点，核对项目原文与商业假设。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "No Priors · YouTube",
+   "kind": "视频",
+   "topic": "创业与研究",
+   "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+   "url": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+   "date": "2026-12-03T11:00:33+00:00",
+   "note": "记录嘉宾和争论点，核对项目原文与商业假设。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "No Priors · YouTube",
+   "kind": "视频",
+   "topic": "创业与研究",
+   "title": "Build Like a Startup",
+   "url": "https://www.youtube.com/watch?v=iuVEsEJwO-E",
+   "date": "2026-11-28T01:00:07+00:00",
+   "note": "记录嘉宾和争论点，核对项目原文与商业假设。",
+   "extra": "YouTube 短片"
+  },
+  {
+   "source": "No Priors · YouTube",
+   "kind": "视频",
+   "topic": "创业与研究",
+   "title": "How AI Gives Countries Geopolitical Leverage",
+   "url": "https://www.youtube.com/watch?v=EwFMmQvaxtg",
+   "date": "2026-11-25T11:00:02+00:00",
+   "note": "记录嘉宾和争论点，核对项目原文与商业假设。",
+   "extra": "YouTube 短片"
+  },
+  {
+   "source": "No Priors · YouTube",
+   "kind": "视频",
+   "topic": "创业与研究",
+   "title": "Patient Safety vs. Risk Appetite in Drug Development",
+   "url": "https://www.youtube.com/watch?v=MGwa6t5jqyg",
+   "date": "2026-11-24T23:16:55+00:00",
+   "note": "记录嘉宾和争论点，核对项目原文与商业假设。",
+   "extra": "YouTube 短片"
+  },
+  {
+   "source": "Google DeepMind · YouTube",
+   "kind": "视频",
+   "topic": "自动科研",
+   "title": "A look back at AI in 2026 with Hannah Fry",
+   "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+   "date": "2026-12-17T18:00:28+00:00",
+   "note": "优先看研究者如何定义评估方法和实验限制。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "Google DeepMind · YouTube",
+   "kind": "视频",
+   "topic": "自动科研",
+   "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+   "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+   "date": "2026-12-17T12:10:42+00:00",
+   "note": "优先看研究者如何定义评估方法和实验限制。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "Google DeepMind · YouTube",
+   "kind": "视频",
+   "topic": "自动科研",
+   "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+   "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+   "date": "2026-12-16T18:15:50+00:00",
+   "note": "优先看研究者如何定义评估方法和实验限制。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "Google DeepMind · YouTube",
+   "kind": "视频",
+   "topic": "自动科研",
+   "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+   "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+   "date": "2026-12-16T12:05:24+00:00",
+   "note": "优先看研究者如何定义评估方法和实验限制。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "Google DeepMind · YouTube",
+   "kind": "视频",
+   "topic": "自动科研",
+   "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+   "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+   "date": "2026-12-16T10:28:33+00:00",
+   "note": "优先看研究者如何定义评估方法和实验限制。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "Dwarkesh Patel · YouTube",
+   "kind": "视频",
+   "topic": "创业与研究",
+   "title": "Mr. Amodei, tear down this wall",
+   "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
+   "date": "2026-12-02T19:25:15+00:00",
+   "note": "短片只作入口，判断前回到完整访谈和文字稿。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "Dwarkesh Patel · YouTube",
+   "kind": "视频",
+   "topic": "创业与研究",
+   "title": "An honest conversation about what's happening in AI",
+   "url": "https://www.youtube.com/watch?v=TbKkN1cesTo",
+   "date": "2026-11-27T18:33:23+00:00",
+   "note": "短片只作入口，判断前回到完整访谈和文字稿。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "Dwarkesh Patel · YouTube",
+   "kind": "视频",
+   "topic": "创业与研究",
+   "title": "The strongest objections to RSI",
+   "url": "https://www.youtube.com/watch?v=Em6tbhj9o6A",
+   "date": "2026-11-24T21:43:11+00:00",
+   "note": "短片只作入口，判断前回到完整访谈和文字稿。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "PyTorch · YouTube",
+   "kind": "视频",
+   "topic": "视觉与工程",
+   "title": "FSDP2 vs DeepSpeed ZeRO, Measured: Where Distributed Training Memory and Throughput... - S. Tanaka",
+   "url": "https://www.youtube.com/watch?v=xteTyvYX4G0",
+   "date": "2026-12-14T00:14:58+00:00",
+   "note": "从发布问答获取技术落地和硬件支持线索。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "PyTorch · YouTube",
+   "kind": "视频",
+   "topic": "视觉与工程",
+   "title": "When the KV Cache Cannot Roll Back: Prefix Reuse on Android - Alpha Romer Coma & Arjhine Ty",
+   "url": "https://www.youtube.com/watch?v=RqDxHjiGmdQ",
+   "date": "2026-12-14T00:14:53+00:00",
+   "note": "从发布问答获取技术落地和硬件支持线索。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "PyTorch · YouTube",
+   "kind": "视频",
+   "topic": "视觉与工程",
+   "title": "TorchTitan for Post-Training: RL, Multimodal, and Small Open Models - Tianyu Liu, Meta",
+   "url": "https://www.youtube.com/watch?v=tkfbQBJ6nSA",
+   "date": "2026-12-14T00:14:48+00:00",
+   "note": "从发布问答获取技术落地和硬件支持线索。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "Andrej Karpathy · YouTube",
+   "kind": "视频",
+   "topic": "自动科研",
+   "title": "How I use LLMs",
+   "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+   "date": "2025-02-27T22:29:56+00:00",
+   "note": "从可复现实验和公开课程提取低成本验证思路。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "Andrej Karpathy · YouTube",
+   "kind": "视频",
+   "topic": "自动科研",
+   "title": "Deep Dive into LLMs like ChatGPT",
+   "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+   "date": "2025-02-05T18:23:47+00:00",
+   "note": "从可复现实验和公开课程提取低成本验证思路。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "Andrej Karpathy · YouTube",
+   "kind": "视频",
+   "topic": "自动科研",
+   "title": "Let's reproduce GPT-2 (124M)",
+   "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
+   "date": "2024-06-09T23:31:35+00:00",
+   "note": "从可复现实验和公开课程提取低成本验证思路。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "OpenAI · YouTube",
+   "kind": "视频",
+   "topic": "智能体",
+   "title": "Introducing Skydive",
+   "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+   "date": "2026-12-20T19:55:19+00:00",
+   "note": "用研究员讲解对照系统文档，区分演示与公开功能。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "OpenAI · YouTube",
+   "kind": "视频",
+   "topic": "智能体",
+   "title": "GPT-6.3 Astra for Developers",
+   "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+   "date": "2026-12-19T17:04:35+00:00",
+   "note": "用研究员讲解对照系统文档，区分演示与公开功能。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "OpenAI · YouTube",
+   "kind": "视频",
+   "topic": "智能体",
+   "title": "What’s new with GPT-6.3 Astra?",
+   "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+   "date": "2026-12-18T23:37:19+00:00",
+   "note": "用研究员讲解对照系统文档，区分演示与公开功能。",
+   "extra": "YouTube · 频道页回退"
+  },
+  {
+   "source": "Anthropic · YouTube",
+   "kind": "视频",
+   "topic": "智能体",
+   "title": "The latest from our biology team",
+   "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+   "date": "2026-12-17T17:24:23+00:00",
+   "note": "记录对智能体和模型行为的可检验问题。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "Anthropic · YouTube",
+   "kind": "视频",
+   "topic": "智能体",
+   "title": "Introducing Claude Conjectures",
+   "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+   "date": "2026-12-17T17:12:59+00:00",
+   "note": "记录对智能体和模型行为的可检验问题。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "Anthropic · YouTube",
+   "kind": "视频",
+   "topic": "智能体",
+   "title": "What could AI help us discover?",
+   "url": "https://www.youtube.com/watch?v=1I5ty4lQl2c",
+   "date": "2026-12-16T15:38:16+00:00",
+   "note": "记录对智能体和模型行为的可检验问题。",
+   "extra": "YouTube 短片"
+  },
+  {
+   "source": "Anthropic · YouTube",
+   "kind": "视频",
+   "topic": "智能体",
+   "title": "What could AI help us discover?",
+   "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+   "date": "2026-12-11T14:44:44+00:00",
+   "note": "记录对智能体和模型行为的可检验问题。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "Anthropic · YouTube",
+   "kind": "视频",
+   "topic": "智能体",
+   "title": "Welcome to Anthropic",
+   "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+   "date": "2026-12-11T14:43:36+00:00",
+   "note": "记录对智能体和模型行为的可检验问题。",
+   "extra": "YouTube"
+  },
+  {
+   "source": "Boson AI · 研究博客",
+   "kind": "博客",
+   "topic": "语音与产品",
+   "title": "Higgs Avatar 2: bring every voice agent to life",
+   "url": "https://www.boson.ai/blog/higgs-avatar-2",
+   "date": "2026-12-17",
+   "note": "对比实时交互、延迟、评测样本和使用成本。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Boson AI · 研究博客",
+   "kind": "博客",
+   "topic": "语音与产品",
+   "title": "Realtime Avatar Bench: lip sync, video and interaction, side by side",
+   "url": "https://www.boson.ai/blog/realtime-avatar-bench",
+   "date": "2026-12-17",
+   "note": "对比实时交互、延迟、评测样本和使用成本。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Boson AI · 研究博客",
+   "kind": "博客",
+   "topic": "语音与产品",
+   "title": "Higgs Realtime 1.5: smarter, faster, cheaper",
+   "url": "https://www.boson.ai/blog/higgs-realtime-1-5",
+   "date": "2026-12-03",
+   "note": "对比实时交互、延迟、评测样本和使用成本。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Boson AI · 研究博客",
+   "kind": "博客",
+   "topic": "语音与产品",
+   "title": "Higgs TTS 3.1, available today: text-to-speech built for voice agents",
+   "url": "https://www.boson.ai/blog/higgs-tts-3-1",
+   "date": "2026-12-02",
+   "note": "对比实时交互、延迟、评测样本和使用成本。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Boson AI · 研究博客",
+   "kind": "博客",
+   "topic": "语音与产品",
+   "title": "Higgs-Multilingual: an open TTS benchmark for zero-shot voice cloning in 110 languages",
+   "url": "https://www.boson.ai/blog/higgs-multilingual",
+   "date": "2026-12-02",
+   "note": "对比实时交互、延迟、评测样本和使用成本。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Meta · 研究博客",
+   "kind": "博客",
+   "topic": "视觉与工程",
+   "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
+   "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+   "date": "2026-07-27",
+   "note": "核查具体应用合作与开源模型之间的关系。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Meta · 研究博客",
+   "kind": "博客",
+   "topic": "视觉与工程",
+   "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
+   "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+   "date": "2026-07-21",
+   "note": "核查具体应用合作与开源模型之间的关系。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Meta · 研究博客",
+   "kind": "博客",
+   "topic": "视觉与工程",
+   "title": "Introducing Muse Image and Muse Video",
+   "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+   "date": "2026-07-07",
+   "note": "核查具体应用合作与开源模型之间的关系。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Meta · 研究博客",
+   "kind": "博客",
+   "topic": "视觉与工程",
+   "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery",
+   "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+   "date": "2026-06-29",
+   "note": "核查具体应用合作与开源模型之间的关系。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "OpenAI · 官方动态",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "date": "2026-12-18T11:30:00+00:00",
+   "note": "核查研究结果、产品变动与可用范围。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "OpenAI · 官方动态",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "date": "2026-12-18T08:00:00+00:00",
+   "note": "核查研究结果、产品变动与可用范围。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "OpenAI · 官方动态",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "date": "2026-12-18T08:00:00+00:00",
+   "note": "核查研究结果、产品变动与可用范围。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "OpenAI · 官方动态",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "date": "2026-12-18T00:00:00+00:00",
+   "note": "核查研究结果、产品变动与可用范围。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "OpenAI · 官方动态",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "date": "2026-12-18T00:00:00+00:00",
+   "note": "核查研究结果、产品变动与可用范围。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "DeepMind · 研究博客",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "date": "2026-12-16T20:03:38+00:00",
+   "note": "留意研究任务、评测指标与实验可复现性。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "DeepMind · 研究博客",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "date": "2026-12-15T18:01:30+00:00",
+   "note": "留意研究任务、评测指标与实验可复现性。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "DeepMind · 研究博客",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "date": "2026-12-15T17:53:30+00:00",
+   "note": "留意研究任务、评测指标与实验可复现性。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "DeepMind · 研究博客",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "date": "2026-12-15T09:55:26+00:00",
+   "note": "留意研究任务、评测指标与实验可复现性。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "DeepMind · 研究博客",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "date": "2026-12-11T14:59:34+00:00",
+   "note": "留意研究任务、评测指标与实验可复现性。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Anthropic · 研究",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Introducing Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-17",
+   "note": "从原文确认数据、评测设置和研究局限。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Anthropic · 研究",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Progress on FlashProve: New features and improved efficiency",
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "date": "2026-12-17",
+   "note": "从原文确认数据、评测设置和研究局限。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Anthropic · 研究",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Evidence from scaling agents at Anthropic",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "date": "2026-12-15",
+   "note": "从原文确认数据、评测设置和研究局限。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Anthropic · 研究",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Anthropic Economic Index report: Undercurrents",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "date": "2026-12-15",
+   "note": "从原文确认数据、评测设置和研究局限。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Anthropic · 研究",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Anthropic Economic Index data release: December 2026",
+   "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+   "date": "2026-12-15",
+   "note": "从原文确认数据、评测设置和研究局限。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Anthropic · 工程",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Migrating our Messages API to Rust",
+   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+   "date": "2026-11-25",
+   "note": "看研究团队工程设计里的成本、延迟和失败模式。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Anthropic · 工程",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Building strong safety evaluations",
+   "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+   "date": "2026-11-13",
+   "note": "看研究团队工程设计里的成本、延迟和失败模式。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Anthropic · 工程",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "The components of agent memory",
+   "url": "https://www.anthropic.com/research/components-of-agent-memory",
+   "date": "2026-11-06",
+   "note": "看研究团队工程设计里的成本、延迟和失败模式。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Anthropic · 工程",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Redesigning source control at Anthropic",
+   "url": "https://www.anthropic.com/research/redesigning-source-control",
+   "date": "2026-10-13",
+   "note": "看研究团队工程设计里的成本、延迟和失败模式。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Anthropic · 工程",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "How we contain Claude across products",
+   "url": "https://www.anthropic.com/research/how-we-contain-claude",
+   "date": "2026-05-25",
+   "note": "看研究团队工程设计里的成本、延迟和失败模式。",
+   "extra": "官网日期"
+  },
+  {
+   "source": "Hugging Face · 博客",
+   "kind": "博客",
+   "topic": "开源模型",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "date": "2026-12-18T05:00:13+00:00",
+   "note": "交叉检查模型卡、代码版本和实际资源开销。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Hugging Face · 博客",
+   "kind": "博客",
+   "topic": "开源模型",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "date": "2026-12-18T00:00:00+00:00",
+   "note": "交叉检查模型卡、代码版本和实际资源开销。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Hugging Face · 博客",
+   "kind": "博客",
+   "topic": "开源模型",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "date": "2026-12-17T19:24:18+00:00",
+   "note": "交叉检查模型卡、代码版本和实际资源开销。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Hugging Face · 博客",
+   "kind": "博客",
+   "topic": "开源模型",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "date": "2026-12-17T17:52:43+00:00",
+   "note": "交叉检查模型卡、代码版本和实际资源开销。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Hugging Face · 博客",
+   "kind": "博客",
+   "topic": "开源模型",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "date": "2026-12-17T00:00:00+00:00",
+   "note": "交叉检查模型卡、代码版本和实际资源开销。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "PyTorch · 技术博客",
+   "kind": "博客",
+   "topic": "视觉与工程",
+   "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+   "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+   "date": "2026-12-18T21:55:35+00:00",
+   "note": "将新功能和教程与发布记录、硬件条件对照。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "PyTorch · 技术博客",
+   "kind": "博客",
+   "topic": "视觉与工程",
+   "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
+   "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+   "date": "2026-12-18T18:57:04+00:00",
+   "note": "将新功能和教程与发布记录、硬件条件对照。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "PyTorch · 技术博客",
+   "kind": "博客",
+   "topic": "视觉与工程",
+   "title": "PyTorch 2.16 Release Blog",
+   "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+   "date": "2026-12-17T17:45:48+00:00",
+   "note": "将新功能和教程与发布记录、硬件条件对照。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "PyTorch · 技术博客",
+   "kind": "博客",
+   "topic": "视觉与工程",
+   "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
+   "url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/",
+   "date": "2026-12-17T12:27:20+00:00",
+   "note": "将新功能和教程与发布记录、硬件条件对照。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "PyTorch · 技术博客",
+   "kind": "博客",
+   "topic": "视觉与工程",
+   "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+   "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+   "date": "2026-12-16T18:50:09+00:00",
+   "note": "将新功能和教程与发布记录、硬件条件对照。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Google Research · 研究",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+   "date": "2026-12-18T22:05:00+00:00",
+   "note": "将研究原型与已部署案例分开记录。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Google Research · 研究",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Mathematical proof discovery with Gemini",
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+   "date": "2026-12-18T19:40:00+00:00",
+   "note": "将研究原型与已部署案例分开记录。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Google Research · 研究",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "date": "2026-12-18T16:53:57+00:00",
+   "note": "将研究原型与已部署案例分开记录。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Google Research · 研究",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Building planetary resilience against disease outbreaks",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "date": "2026-12-16T21:50:44+00:00",
+   "note": "将研究原型与已部署案例分开记录。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Google Research · 研究",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "date": "2026-12-15T20:59:00+00:00",
+   "note": "将研究原型与已部署案例分开记录。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Dwarkesh · 文字稿",
+   "kind": "博客",
+   "topic": "创业与研究",
+   "title": "Anthropic & OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "date": "2026-12-02T19:23:03+00:00",
+   "note": "核对长访谈上下文、嘉宾身份和预测的时间条件。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Dwarkesh · 文字稿",
+   "kind": "博客",
+   "topic": "创业与研究",
+   "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+   "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+   "date": "2026-11-27T18:01:14+00:00",
+   "note": "核对长访谈上下文、嘉宾身份和预测的时间条件。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Dwarkesh · 文字稿",
+   "kind": "博客",
+   "topic": "创业与研究",
+   "title": "Responding to objections to recursive self-improvement",
+   "url": "https://www.dwarkesh.com/p/rsiobjections",
+   "date": "2026-11-24T21:45:30+00:00",
+   "note": "核对长访谈上下文、嘉宾身份和预测的时间条件。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Dwarkesh · 文字稿",
+   "kind": "博客",
+   "topic": "创业与研究",
+   "title": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+   "url": "https://www.dwarkesh.com/p/paul-christiano-2",
+   "date": "2026-11-16T17:46:28+00:00",
+   "note": "核对长访谈上下文、嘉宾身份和预测的时间条件。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Dwarkesh · 文字稿",
+   "kind": "博客",
+   "topic": "创业与研究",
+   "title": "The avalanche that hit math is coming for AI development",
+   "url": "https://www.dwarkesh.com/p/rsi",
+   "date": "2026-11-13T18:37:51+00:00",
+   "note": "核对长访谈上下文、嘉宾身份和预测的时间条件。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Meta · 工程",
+   "kind": "博客",
+   "topic": "工程落地",
+   "title": "A Framework for Anonymizing Unstructured Data",
+   "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+   "date": "2026-12-17T00:30:37+00:00",
+   "note": "从工程视角核查实际系统、部署经验和适用条件。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Meta · 工程",
+   "kind": "博客",
+   "topic": "工程落地",
+   "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+   "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+   "date": "2026-12-14T17:00:41+00:00",
+   "note": "从工程视角核查实际系统、部署经验和适用条件。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Meta · 工程",
+   "kind": "博客",
+   "topic": "工程落地",
+   "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+   "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+   "date": "2026-12-14T16:59:59+00:00",
+   "note": "从工程视角核查实际系统、部署经验和适用条件。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Meta · 工程",
+   "kind": "博客",
+   "topic": "工程落地",
+   "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+   "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+   "date": "2026-12-10T18:00:32+00:00",
+   "note": "从工程视角核查实际系统、部署经验和适用条件。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Meta · 工程",
+   "kind": "博客",
+   "topic": "工程落地",
+   "title": "Battery Life Engineering for AI Glasses",
+   "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+   "date": "2026-12-09T18:45:05+00:00",
+   "note": "从工程视角核查实际系统、部署经验和适用条件。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Meta · 产品动态",
+   "kind": "博客",
+   "topic": "产业应用",
+   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+   "date": "2026-12-18T20:00:47+00:00",
+   "note": "观察产品何时落地，分清预告、开放试用和正式发布。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Meta · 产品动态",
+   "kind": "博客",
+   "topic": "产业应用",
+   "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+   "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+   "date": "2026-12-16T13:30:06+00:00",
+   "note": "观察产品何时落地，分清预告、开放试用和正式发布。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Meta · 产品动态",
+   "kind": "博客",
+   "topic": "产业应用",
+   "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+   "url": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+   "date": "2026-12-16T11:00:12+00:00",
+   "note": "观察产品何时落地，分清预告、开放试用和正式发布。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Meta · 产品动态",
+   "kind": "博客",
+   "topic": "产业应用",
+   "title": "Tell Your Story With New Muse Image and Video Features",
+   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "date": "2026-12-16T10:00:38+00:00",
+   "note": "观察产品何时落地，分清预告、开放试用和正式发布。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Meta · 产品动态",
+   "kind": "博客",
+   "topic": "产业应用",
+   "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+   "date": "2026-12-16T05:24:13+00:00",
+   "note": "观察产品何时落地，分清预告、开放试用和正式发布。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "NVIDIA · 官方博客",
+   "kind": "博客",
+   "topic": "产业应用",
+   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+   "date": "2026-12-17T17:00:35+00:00",
+   "note": "核实算力、生态合作与客户案例，商业数字以可查披露为准。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "NVIDIA · 官方博客",
+   "kind": "博客",
+   "topic": "产业应用",
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "date": "2026-12-14T17:00:57+00:00",
+   "note": "核实算力、生态合作与客户案例，商业数字以可查披露为准。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "NVIDIA · 官方博客",
+   "kind": "博客",
+   "topic": "产业应用",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "date": "2026-12-08T16:12:03+00:00",
+   "note": "核实算力、生态合作与客户案例，商业数字以可查披露为准。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "NVIDIA · 官方博客",
+   "kind": "博客",
+   "topic": "产业应用",
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "date": "2026-12-07T23:05:46+00:00",
+   "note": "核实算力、生态合作与客户案例，商业数字以可查披露为准。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "NVIDIA · 官方博客",
+   "kind": "博客",
+   "topic": "产业应用",
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "date": "2026-12-07T22:09:17+00:00",
+   "note": "核实算力、生态合作与客户案例，商业数字以可查披露为准。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Berkeley AI Research",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "BAIR at CDC 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "date": "2026-12-14T09:00:00+00:00",
+   "note": "沿论文、实验室和代码寻找可复现选题与潜在研究方向。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Berkeley AI Research",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+   "date": "2026-12-14T08:00:00+00:00",
+   "note": "沿论文、实验室和代码寻找可复现选题与潜在研究方向。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Berkeley AI Research",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+   "date": "2026-12-13T09:00:00+00:00",
+   "note": "沿论文、实验室和代码寻找可复现选题与潜在研究方向。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Berkeley AI Research",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "Fantastic ML Discoveries and Where to Find Them",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "date": "2026-12-05T09:00:00+00:00",
+   "note": "沿论文、实验室和代码寻找可复现选题与潜在研究方向。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Berkeley AI Research",
+   "kind": "博客",
+   "topic": "自动科研",
+   "title": "BAIR at NeurIPS 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+   "date": "2026-12-04T09:00:00+00:00",
+   "note": "沿论文、实验室和代码寻找可复现选题与潜在研究方向。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Lilian Weng · 研究笔记",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Harness Engineering for Self-Improvement",
+   "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+   "date": "2026-07-04T00:00:00+00:00",
+   "note": "从研究者的综述和引用文献梳理技术路线与尚未解决的问题。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Lilian Weng · 研究笔记",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Scaling Laws, Carefully",
+   "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+   "date": "2026-06-24T00:00:00+00:00",
+   "note": "从研究者的综述和引用文献梳理技术路线与尚未解决的问题。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Lilian Weng · 研究笔记",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Why We Think",
+   "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+   "date": "2025-05-01T00:00:00+00:00",
+   "note": "从研究者的综述和引用文献梳理技术路线与尚未解决的问题。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Lilian Weng · 研究笔记",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Reward Hacking in Reinforcement Learning",
+   "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+   "date": "2024-11-28T00:00:00+00:00",
+   "note": "从研究者的综述和引用文献梳理技术路线与尚未解决的问题。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Lilian Weng · 研究笔记",
+   "kind": "博客",
+   "topic": "智能体",
+   "title": "Extrinsic Hallucinations in LLMs",
+   "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+   "date": "2024-07-07T00:00:00+00:00",
+   "note": "从研究者的综述和引用文献梳理技术路线与尚未解决的问题。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Interconnects · 研究评论",
+   "kind": "博客",
+   "topic": "开源模型",
+   "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "date": "2026-12-19T14:24:43+00:00",
+   "note": "跟踪开源模型研究者观点，回到原论文、代码或模型卡复核。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Interconnects · 研究评论",
+   "kind": "博客",
+   "topic": "开源模型",
+   "title": "Can you trust Hugging Face downloads as a metric of success?",
+   "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+   "date": "2026-12-15T12:02:51+00:00",
+   "note": "跟踪开源模型研究者观点，回到原论文、代码或模型卡复核。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Interconnects · 研究评论",
+   "kind": "博客",
+   "topic": "开源模型",
+   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+   "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+   "date": "2026-12-14T13:46:03+00:00",
+   "note": "跟踪开源模型研究者观点，回到原论文、代码或模型卡复核。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Interconnects · 研究评论",
+   "kind": "博客",
+   "topic": "开源模型",
+   "title": "Advice for new people in ML",
+   "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+   "date": "2026-12-11T14:29:50+00:00",
+   "note": "跟踪开源模型研究者观点，回到原论文、代码或模型卡复核。",
+   "extra": "官方 RSS"
+  },
+  {
+   "source": "Interconnects · 研究评论",
+   "kind": "博客",
+   "topic": "开源模型",
+   "title": "RSI's human factors",
+   "url": "https://www.interconnects.ai/p/rsis-human-factors",
+   "date": "2026-12-07T22:01:39+00:00",
+   "note": "跟踪开源模型研究者观点，回到原论文、代码或模型卡复核。",
+   "extra": "官方 RSS"
+  }
+ ],
+ "statuses": [
+  {
+   "source": "李沐 · YouTube",
+   "url": "https://www.youtube.com/@mu_li/videos",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "AI at Meta · YouTube",
+   "url": "https://www.youtube.com/@AIatMeta/videos",
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "No Priors · YouTube",
+   "url": "https://www.youtube.com/@NoPriorsPodcast/videos",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Google DeepMind · YouTube",
+   "url": "https://www.youtube.com/@googledeepmind/videos",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Dwarkesh Patel · YouTube",
+   "url": "https://www.youtube.com/@DwarkeshPatel/videos",
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "PyTorch · YouTube",
+   "url": "https://www.youtube.com/@PyTorch/videos",
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Andrej Karpathy · YouTube",
+   "url": "https://www.youtube.com/@AndrejKarpathy/videos",
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "OpenAI · YouTube",
+   "url": "https://www.youtube.com/@OpenAI/videos",
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Anthropic · YouTube",
+   "url": "https://www.youtube.com/@anthropic-ai/videos",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Boson AI · 研究博客",
+   "url": "https://www.boson.ai/blog",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Meta · 研究博客",
+   "url": "https://ai.meta.com/blog/",
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "OpenAI · 官方动态",
+   "url": "https://openai.com/news/",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "DeepMind · 研究博客",
+   "url": "https://deepmind.google/blog/",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Anthropic · 研究",
+   "url": "https://www.anthropic.com/research",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Anthropic · 工程",
+   "url": "https://www.anthropic.com/engineering",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Hugging Face · 博客",
+   "url": "https://huggingface.co/blog",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "PyTorch · 技术博客",
+   "url": "https://pytorch.org/blog/",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Google Research · 研究",
+   "url": "https://research.google/blog/",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Dwarkesh · 文字稿",
+   "url": "https://www.dwarkesh.com/",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Meta · 工程",
+   "url": "https://engineering.fb.com/",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Meta · 产品动态",
+   "url": "https://about.fb.com/news/",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "NVIDIA · 官方博客",
+   "url": "https://blogs.nvidia.com/",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Berkeley AI Research",
+   "url": "https://bair.berkeley.edu/blog/",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Lilian Weng · 研究笔记",
+   "url": "https://lilianweng.github.io/",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Interconnects · 研究评论",
+   "url": "https://www.interconnects.ai/",
+   "count": 5,
+   "error": ""
+  }
+ ]
+}

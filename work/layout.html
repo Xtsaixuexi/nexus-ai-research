@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 研究者与团队 · 公开交流关系图</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f7f5;margin:0;color:#182e35;font:15px/1.65 "Segoe UI","Microsoft Yahei",sans-serif}main{width:min(1170px,94%);margin:auto;padding:36px 0}h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,3.4vw,36px);letter-spacing:-1px;line-height:1.35}h2{font-size:20px}h3{font-size:17px}a{color:#00675f;text-decoration:none}a:hover{text-decoration:underline}button,input,select{color:inherit;font:inherit;border:1px solid #d2ddd9;background:white;padding:6px 13px;border-radius:8px}button,select{cursor:pointer}button:hover,.link:hover{border-color:#007469;background:#eff9f5}button:focus-visible,a:focus-visible{outline:3px solid #da711f;outline-offset:2px}
+.head,.row,.bar,.actions,nav,.navbtn,.chips,.tagline{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.row,.head,.bar{justify-content:space-between}.kicker,.date{color:#426069;font:600 12px/1.6 Consolas,monospace;letter-spacing:.6px}.kicker{color:#007260;margin-bottom:5px}.subtitle{color:#49636a;margin-top:9px}nav{gap:24px;border-bottom:1px solid #d9e2dd;margin:18px 0 20px}nav button{padding:9px 0;background:transparent;border:0;border-radius:0;display:flex;gap:8px;align-items:center;border-bottom:3px solid transparent}nav button[aria-pressed=true]{color:#00685d;font-weight:700;border-color:#007a69}nav span{font:12px Consolas,monospace;color:#52726b}button.chip[aria-pressed=true]{background:#163e41;color:white;border-color:#163e41}.chips{gap:6px}.chip,.link,.flat{font-size:14px;line-height:1.55}.link{display:inline-block;padding:5px 9px;border-radius:6px;background:white;border:1px solid #d1e2df}.link:hover{text-decoration:none}.link:after{content:' ↗';font-size:12px}.yt{color:#a83229}.x{color:#242b3e}
+.board,.records,.sheet{background:white;border:1px solid #dbe4df;margin-top:16px;border-radius:15px;overflow:hidden}
+.board{display:grid;grid-template-columns:1.85fr 1fr}.plot{padding:19px 22px 13px;min-width:0}.map{position:relative;height:370px;margin:10px 0;background:radial-gradient(#dfebe7 .85px,transparent .85px) 0 0 / 17px 17px}
+.legend{font-size:12px;color:#4d6067;display:flex;gap:16px;flex-wrap:wrap}.legend i{display:inline-block;width:23px;border-top:2px solid var(--ink);vertical-align:middle;margin:0 5px 0 0}.node,.edge,.map svg{position:absolute}.map svg{width:100%;height:100%;left:0;top:0}.node,.edge{transform:translate(-50%,-50%);text-align:center}.node{width:24%;font-size:14px;border-radius:10px;border:1px solid #c5d6d3;padding:9px 2px;background:white;line-height:1.32;min-height:50px;display:grid;place-items:center;overflow-wrap:anywhere;font-weight:600}.node.on{border:1px solid #0c7264;box-shadow:0 0 0 2px #d1e9e2;background:#e9f5f1;color:#005247}.edge{font-size:12px;padding:3px 5px;line-height:1.4;border:1px solid #d9e3e1;color:var(--ink);border-radius:6px;z-index:1;white-space:nowrap}.edge[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink);box-shadow:0 0 0 3px #fff}.edge:before{content:'';position:absolute;inset:-7px}
+aside{background:#f1f6f4;padding:24px;border-left:1px solid #dbe4df}aside h2{margin:14px 0 4px;line-height:1.47}.people{color:#246c65;font-size:14px;font-weight:600}.body{margin:12px 0 9px}.idea{color:#40585d;font-size:14px;margin:11px 0 16px}.idea b{color:#8f4c12}.badge{font-size:12px;color:var(--ink);background:var(--bg);border-radius:5px;padding:3px 7px;font-weight:600}.fine{font-size:13px;color:#51656b;margin-top:14px}.note{color:#49656b;margin-top:14px;font-size:14px}.section{padding:19px 0 0}.result{font-size:13px;color:#61716f}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}.card{padding:15px;border-radius:12px;border:1px solid #d9e2de;background:white;display:flex;flex-direction:column;gap:7px}.card p{font-size:14px;flex-grow:1;color:#405b60}.card .actions{gap:6px}.card .link{font-size:13px}.role{font-size:12px;color:#52706b}.tools{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px}.tools input{flex:1;min-width:min(210px,100%)}.tools select{max-width:100%}.record{display:grid;grid-template-columns:134px 1fr;gap:20px;padding:20px}.record+.record{border-top:1px solid #e1e7e5}.record .people{margin:3px 0}.record .date{margin-bottom:6px}.record .tagline{display:block}.empty{padding:18px}footer{margin-top:24px;border-top:1px solid #d6e2dd;padding-top:15px;color:#4f656a;font-size:13px}.hide,[hidden]{display:none!important}
+@media(max-width:960px){.board{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}aside{border-top:1px solid #dbe4df;border-left:0;padding:18px}.map{height:330px}}
+@media(max-width:600px){main{padding:18px 0;width:94%}h2{font-size:17px}body{font-size:14px}nav{gap:16px;margin-top:12px}.cards{grid-template-columns:1fr}.record{display:block;padding:15px}.record .tagline{display:flex;margin-bottom:9px}.record .date{margin:0}.plot{padding:14px 8px}.map{height:315px}.node{font-size:12px;width:25%;min-height:52px}.edge{font-size:11px;padding:4px 2px}.legend{gap:8px}.chip{padding:7px 9px;font-size:13px}.head .date{display:none}.legend i{width:16px}.map .node{word-break:normal}.map .edge{min-width:28px}.plot h2,.plot .fine{padding:0 5px}.bar{gap:11px}.subtitle{font-size:13px}}
+</style></head>
+<body><main>
+<header><div class="head"><div class="kicker">AI RESEARCH NETWORK　/　公开资料选编</div><span class="date">2026.12.21</span></div>
+<h1>AI 研究者与团队的公开交流</h1>
+<p class="subtitle">从李沐与 Meta 出发，沿着访谈、署名和开源讨论，查到原始资料与可验证的问题。</p></header>
+<nav aria-label="页面"></nav>
+<section id="graph"><div class="chips" id="choices"></div>
+<div class="board"><div class="plot"><h2 id="heading"></h2><div class="map" aria-label="人物、团队及项目关系图"></div><div class="legend"><span><i style="--ink:#007f70"></i>直接交流</span><span><i style="--ink:#5666ae"></i>署名或关联</span><span><i style="--ink:#a45c13;border-top-style:dashed"></i>内容或应用</span></div><p class="fine">点选连线上的词查看资料。连线表示有记录的关系，不代表私人交往。</p></div>
+<aside aria-live="polite"></aside></div>
+<div class="section"><h2>沿这条线继续看</h2><div class="cards" id="more"></div></div></section>
+<section id="list" hidden><div class="tools"><input placeholder="搜索人物、团队或主题" aria-label="搜索关注清单" id="find"><select id="type" aria-label="账号类型"><option value="">全部类型</option><option>个人</option><option>团队</option><option>访谈</option></select><select id="platform" aria-label="平台"><option value="">所有平台</option><option>YouTube</option><option>X</option></select><button onclick="download(0)" class="flat">导出清单 CSV</button></div>
+<div class="row"><span class="result" id="count"></span><span class="result">先看标有「首选」的六个来源，再按主题拓展。</span></div>
+<div class="cards" id="feeds"></div><p class="note">X 链接打开公开主页。可在回复区查找直接讨论，再回到被引用的研究记录。登录要求由平台决定。</p></section>
+<section id="log" hidden><div class="tools"><input placeholder="搜索人名、论文或技术问题" aria-label="搜索交流记录" id="text"><select id="topic" aria-label="主题"><option value="">所有主题</option></select><select id="category" aria-label="记录类型"><option value="">所有关系</option><option>直接交流</option><option>公开解读</option><option>共同署名</option><option>共同创办</option><option>团队发布</option><option>X 帖线索</option></select><button onclick="download(1)" class="flat">导出记录 CSV</button></div><div class="result" id="countlog"></div><div class="records" id="events"></div></section>
+<footer><strong>资料范围　·　2026.12.21</strong>　静态选编，未订阅任何账号。视频以公开标题、说明、章节和配套原文为依据，未逐段听写。X 帖由项目仓库或同期索引定位，未逐帖读取正文与回复。团队发布只代表其公开陈述。图中身份以事件当时为准。导出包含当前筛选结果。</footer></main>
+<script>
+/*DATA*/
+const $=s=>document.querySelector(s),all=Object.values(events).sort((a,b)=>b.date.localeCompare(a.date))
+let view=0,mi=0,sel='read',showFeeds=[],shown=[];
+function link(t,u){return '<a href="'+u.replaceAll('&','&amp;')+'" target="_blank" rel="noopener noreferrer" class="link '+(u.includes('youtube.com')?'yt':u.includes('x.com/')?'x':'')+'">'+t+'</a>'}
+function tint(t){return t==='直接交流'?['#006f61','#e1f3eb']:t.startsWith('共同')?['#495c9c','#e9ecfb']:['#925016','#fff0d9']}
+function stamp(r){const a=tint(r.type);return '<div class="tagline"><div class="date">'+r.date+'</div><span class="badge" style="--ink:'+a[0]+';--bg:'+a[1]+'">'+r.type+'</span></div>'}
+function content(r){return '<h2>'+r.title+'</h2><p class="people">'+r.people+'</p><p class="body">'+r.body+'</p><div class="idea"><b>可以继续研究　</b>'+r.idea+'</div><div class="actions">'+r.links.map(l=>link(...l)).join('')+'</div>'}
+function nav(i){view=i;['graph','list','log'].forEach((id,j)=>{$('#'+id).hidden=i!==j;$('nav').children[j].setAttribute('aria-pressed',i===j)})}
+$('nav').innerHTML=['关系图','关注清单','交流记录'].map((name,i)=>'<button onclick="nav('+i+')">'+name+' <span>'+[maps.length,feeds.length,all.length][i]+'</span></button>').join('')
+$('#choices').innerHTML=maps.map((m,i)=>'<button class="chip" onclick="selectMap('+i+')">'+topics[i]+'</button>').join('')
+function selectMap(i){mi=i;sel=maps[i][1];draw()}
+function choose(i){sel=maps[mi][3][i][3];draw();$('#line'+i).focus({preventScroll:true})}
+function draw(){
+ const [title,first,nodes,edges]=maps[mi]
+ Array.from($('#choices').children).forEach((e,i)=>e.setAttribute('aria-pressed',i===mi))
+ $('#heading').textContent=title
+ let line='',chips='',active=new Set()
+ const xx=k=>13+37*(k%3),yy=k=>11+39*Math.floor(k/3)
+ edges.forEach(([a,b,label,id],n)=>{
+ const on=id===sel,r=events[id],color=tint(['代码','采用','发布','迭代','支持','应用','开源','精读','讨论'].includes(label)?'团队发布':['问答','访谈','对谈','同场','回应','提问'].includes(label)?'直接交流':'共同署名')[0]
+ if(on){active.add(a);active.add(b)}
+ line+='<line x1="'+xx(a)+'%" x2="'+xx(b)+'%" y1="'+yy(a)+'%" y2="'+yy(b)+'%" stroke="'+color+'" stroke-width="'+(on?2.8:1.6)+'" opacity="'+(on?1:.65)+'" '+(color==='#925016'?'stroke-dasharray="5 4"':'')+'/>'
+ chips+='<button class="edge" style="--ink:'+color+';left:'+((xx(a)+xx(b))/2)+'%;top:'+((yy(a)+yy(b))/2)+'%" id="line'+n+'" aria-pressed="'+on+'" onclick="choose('+n+')" aria-label="'+nodes[a]+' · '+label+' · '+nodes[b]+'">'+label+'</button>'})
+ $('.map').innerHTML='<svg aria-hidden="true">'+line+'</svg>'+nodes.map((x,i)=>x?'<div class="node '+(active.has(i)?'on':'')+'" style="left:'+xx(i)+'%;top:'+yy(i)+'%">'+x+'</div>':'').join('')+chips
+ const r=events[sel];$('aside').innerHTML=stamp(r)+content(r)
+ let extra=[['zuck','d2l','aston','read','bos'],['career','issue','tts31','tts','bos'],['kar','np','ae','math'],['qa','world','vision','interp']][mi].filter(t=>t!==sel).slice(0,3)
+ $('#more').innerHTML=extra.map(id=>{let p=events[id];return '<article class="card">'+stamp(p)+'<h3>'+p.title+'</h3><p>'+p.people+'</p><div>'+link(...p.links[0])+'</div></article>'}).join('')
+}
+function yt(h){return 'https://www.youtube.com/@'+h}
+function directory(){
+ const s=$('#find').value.trim().toLowerCase(),kind=$('#type').value,platform=$('#platform').value
+ showFeeds=feeds.filter(f=>(!kind||kind===f[1])&&(!platform||f[platform==='X'?3:2])&&(f.slice(0,5).join(' ')+topics[f[6]]).toLowerCase().includes(s))
+ $('#count').textContent='显示 '+showFeeds.length+' / '+feeds.length+' 个来源'
+ $('#feeds').innerHTML=showFeeds.map(f=>'<article class="card"><div class="role">'+(feeds.indexOf(f)<6?'首选　·　':'')+f[1]+'　/　'+topics[f[6]]+'</div><h3>'+f[0]+'</h3><p>'+f[4]+'</p><div class="actions">'+(f[2]?link('YouTube',yt(f[2])):'')+(f[3]?link((f[3]==='mli65'?'待核实 · X @':'X · @')+f[3],X(f[3]))+(f[3]==='mli65'?link('第三方索引','https://ai4s.fyi/people?org=voyage-labs'):link('X 回复',X(f[3])+'/with_replies')):'')+link('核对来源',f[5])+'</div></article>').join('')||'<p class="empty">没有匹配的来源，可调整筛选条件。</p>'
+}
+$('#topic').innerHTML+=topics.map((t,i)=>'<option value="'+i+'">'+t+'</option>').join('')
+function log(){
+ const s=$('#text').value.trim().toLowerCase(),t=$('#topic').value,k=$('#category').value
+ shown=all.filter(r=>(!t||Number(t)===r.topic)&&(!k||r.type===k||(k==='X 帖线索'&&r.links.some(v=>v[1].startsWith('https://x.com/'))))&&JSON.stringify(r).toLowerCase().includes(s))
+ $('#countlog').textContent='共 '+shown.length+' 条记录，按首个事件或发布日期倒序排列。每条附原始资料及一个延伸问题。'
+ $('#events').innerHTML=shown.map(r=>'<article class="record">'+stamp(r)+'<div>'+content(r)+'</div></article>').join('')||'<p class="empty">没有匹配的记录，可调整筛选条件。</p>'
+}
+function download(logs){
+ const rows=logs?[['日期','类别','主题','问题','参与者','内容','延伸方向','资料及链接','核验说明'],...shown.map(r=>[r.date,r.type,topics[r.topic],r.title,r.people,r.body,r.idea,r.links.map(pair=>pair.join(' ')).join(' | '),'按视频简介、章节或原文核实。X 帖由索引或仓库定位，未核实全文及回复。'])]:[['名称','类别','建议','主题','YouTube','X','关注重点','核对来源','X 回复或候选账号线索'],...showFeeds.map(f=>[f[0],f[1],feeds.indexOf(f)<6?'首选':'拓展',topics[f[6]],f[2]?yt(f[2]):'',f[3]?X(f[3]):'',f[4],f[5],f[3]==='mli65'?'https://ai4s.fyi/people?org=voyage-labs':(f[3]?X(f[3])+'/with_replies':'')])]
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',rows.map(row=>row.map(c=>'"'+c.replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv;charset=utf-8;'}));a.download=logs?'公开交流记录.csv':'AI关注清单.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+for(let name of ['find','type','platform'])$('#'+name).oninput=directory
+for(let name of ['text','topic','category'])$('#'+name).oninput=log
+nav(0);draw();directory();log()
+</script></body></html>
+

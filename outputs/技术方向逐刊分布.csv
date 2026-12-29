@@ -1,0 +1,401 @@
+﻿主方向,年份,期刊代码,期刊,题名命中,纳入数,刊内命中率 %,至少一篇,至少两篇
+小模型的单位成本,2022,NMI,Nature Machine Intelligence,0,147,0.0,0,0
+小模型的单位成本,2023,NMI,Nature Machine Intelligence,1,161,0.621118,1,0
+小模型的单位成本,2024,NMI,Nature Machine Intelligence,0,165,0.0,0,0
+小模型的单位成本,2025,NMI,Nature Machine Intelligence,2,191,1.04712,1,1
+小模型的单位成本,2026,NMI,Nature Machine Intelligence,0,178,0.0,0,0
+小模型的单位成本,2022,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,7,640,1.09375,1,1
+小模型的单位成本,2023,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,15,839,1.787843,1,1
+小模型的单位成本,2024,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,11,737,1.492537,1,1
+小模型的单位成本,2025,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,22,774,2.842377,1,1
+小模型的单位成本,2026,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,28,1274,2.197802,1,1
+小模型的单位成本,2022,AIJ,Artificial Intelligence,0,112,0.0,0,0
+小模型的单位成本,2023,AIJ,Artificial Intelligence,0,141,0.0,0,0
+小模型的单位成本,2024,AIJ,Artificial Intelligence,0,111,0.0,0,0
+小模型的单位成本,2025,AIJ,Artificial Intelligence,0,104,0.0,0,0
+小模型的单位成本,2026,AIJ,Artificial Intelligence,0,101,0.0,0,0
+小模型的单位成本,2022,TACL,Transactions of the Association for Computational Linguistics,0,84,0.0,0,0
+小模型的单位成本,2023,TACL,Transactions of the Association for Computational Linguistics,0,99,0.0,0,0
+小模型的单位成本,2024,TACL,Transactions of the Association for Computational Linguistics,2,96,2.083333,1,1
+小模型的单位成本,2025,TACL,Transactions of the Association for Computational Linguistics,3,80,3.75,1,1
+小模型的单位成本,2026,TACL,Transactions of the Association for Computational Linguistics,1,132,0.757576,1,0
+小模型的单位成本,2022,IJCV,International Journal of Computer Vision,0,188,0.0,0,0
+小模型的单位成本,2023,IJCV,International Journal of Computer Vision,3,216,1.388889,1,1
+小模型的单位成本,2024,IJCV,International Journal of Computer Vision,6,339,1.769912,1,1
+小模型的单位成本,2025,IJCV,International Journal of Computer Vision,3,268,1.119403,1,1
+小模型的单位成本,2026,IJCV,International Journal of Computer Vision,9,520,1.730769,1,1
+小模型的单位成本,2022,SciRob,Science Robotics,0,90,0.0,0,0
+小模型的单位成本,2023,SciRob,Science Robotics,0,95,0.0,0,0
+小模型的单位成本,2024,SciRob,Science Robotics,0,134,0.0,0,0
+小模型的单位成本,2025,SciRob,Science Robotics,0,130,0.0,0,0
+小模型的单位成本,2026,SciRob,Science Robotics,0,116,0.0,0,0
+小模型的单位成本,2022,NatCS,Nature Computational Science,1,170,0.588235,1,0
+小模型的单位成本,2023,NatCS,Nature Computational Science,0,162,0.0,0,0
+小模型的单位成本,2024,NatCS,Nature Computational Science,0,135,0.0,0,0
+小模型的单位成本,2025,NatCS,Nature Computational Science,1,150,0.666667,1,0
+小模型的单位成本,2026,NatCS,Nature Computational Science,1,142,0.704225,1,0
+小模型的单位成本,2022,JAIR,Journal of Artificial Intelligence Research,0,118,0.0,0,0
+小模型的单位成本,2023,JAIR,Journal of Artificial Intelligence Research,1,100,1.0,1,0
+小模型的单位成本,2024,JAIR,Journal of Artificial Intelligence Research,1,105,0.952381,1,0
+小模型的单位成本,2025,JAIR,Journal of Artificial Intelligence Research,0,132,0.0,0,0
+小模型的单位成本,2026,JAIR,Journal of Artificial Intelligence Research,1,134,0.746269,1,0
+小模型的单位成本,2022,TRO,IEEE Transactions on Robotics,0,235,0.0,0,0
+小模型的单位成本,2023,TRO,IEEE Transactions on Robotics,0,283,0.0,0,0
+小模型的单位成本,2024,TRO,IEEE Transactions on Robotics,0,270,0.0,0,0
+小模型的单位成本,2025,TRO,IEEE Transactions on Robotics,0,366,0.0,0,0
+小模型的单位成本,2026,TRO,IEEE Transactions on Robotics,1,267,0.374532,1,0
+小模型的单位成本,2022,JMLR,Journal of Machine Learning Research,1,353,0.283286,1,0
+小模型的单位成本,2023,JMLR,Journal of Machine Learning Research,2,400,0.5,1,1
+小模型的单位成本,2024,JMLR,Journal of Machine Learning Research,3,421,0.712589,1,1
+小模型的单位成本,2025,JMLR,Journal of Machine Learning Research,0,309,0.0,0,0
+小模型的单位成本,2026,JMLR,Journal of Machine Learning Research,2,285,0.701754,1,1
+实时交互的可靠性,2022,NMI,Nature Machine Intelligence,1,147,0.680272,1,0
+实时交互的可靠性,2023,NMI,Nature Machine Intelligence,1,161,0.621118,1,0
+实时交互的可靠性,2024,NMI,Nature Machine Intelligence,1,165,0.606061,1,0
+实时交互的可靠性,2025,NMI,Nature Machine Intelligence,0,191,0.0,0,0
+实时交互的可靠性,2026,NMI,Nature Machine Intelligence,2,178,1.123596,1,1
+实时交互的可靠性,2022,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,1,640,0.15625,1,0
+实时交互的可靠性,2023,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,1,839,0.11919,1,0
+实时交互的可靠性,2024,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,6,737,0.814111,1,1
+实时交互的可靠性,2025,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,1,774,0.129199,1,0
+实时交互的可靠性,2026,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,5,1274,0.392465,1,1
+实时交互的可靠性,2022,AIJ,Artificial Intelligence,0,112,0.0,0,0
+实时交互的可靠性,2023,AIJ,Artificial Intelligence,0,141,0.0,0,0
+实时交互的可靠性,2024,AIJ,Artificial Intelligence,0,111,0.0,0,0
+实时交互的可靠性,2025,AIJ,Artificial Intelligence,1,104,0.961538,1,0
+实时交互的可靠性,2026,AIJ,Artificial Intelligence,1,101,0.990099,1,0
+实时交互的可靠性,2022,TACL,Transactions of the Association for Computational Linguistics,0,84,0.0,0,0
+实时交互的可靠性,2023,TACL,Transactions of the Association for Computational Linguistics,3,99,3.030303,1,1
+实时交互的可靠性,2024,TACL,Transactions of the Association for Computational Linguistics,0,96,0.0,0,0
+实时交互的可靠性,2025,TACL,Transactions of the Association for Computational Linguistics,0,80,0.0,0,0
+实时交互的可靠性,2026,TACL,Transactions of the Association for Computational Linguistics,0,132,0.0,0,0
+实时交互的可靠性,2022,IJCV,International Journal of Computer Vision,0,188,0.0,0,0
+实时交互的可靠性,2023,IJCV,International Journal of Computer Vision,0,216,0.0,0,0
+实时交互的可靠性,2024,IJCV,International Journal of Computer Vision,0,339,0.0,0,0
+实时交互的可靠性,2025,IJCV,International Journal of Computer Vision,0,268,0.0,0,0
+实时交互的可靠性,2026,IJCV,International Journal of Computer Vision,1,520,0.192308,1,0
+实时交互的可靠性,2022,SciRob,Science Robotics,0,90,0.0,0,0
+实时交互的可靠性,2023,SciRob,Science Robotics,0,95,0.0,0,0
+实时交互的可靠性,2024,SciRob,Science Robotics,0,134,0.0,0,0
+实时交互的可靠性,2025,SciRob,Science Robotics,0,130,0.0,0,0
+实时交互的可靠性,2026,SciRob,Science Robotics,0,116,0.0,0,0
+实时交互的可靠性,2022,NatCS,Nature Computational Science,0,170,0.0,0,0
+实时交互的可靠性,2023,NatCS,Nature Computational Science,0,162,0.0,0,0
+实时交互的可靠性,2024,NatCS,Nature Computational Science,0,135,0.0,0,0
+实时交互的可靠性,2025,NatCS,Nature Computational Science,0,150,0.0,0,0
+实时交互的可靠性,2026,NatCS,Nature Computational Science,0,142,0.0,0,0
+实时交互的可靠性,2022,JAIR,Journal of Artificial Intelligence Research,1,118,0.847458,1,0
+实时交互的可靠性,2023,JAIR,Journal of Artificial Intelligence Research,0,100,0.0,0,0
+实时交互的可靠性,2024,JAIR,Journal of Artificial Intelligence Research,0,105,0.0,0,0
+实时交互的可靠性,2025,JAIR,Journal of Artificial Intelligence Research,0,132,0.0,0,0
+实时交互的可靠性,2026,JAIR,Journal of Artificial Intelligence Research,0,134,0.0,0,0
+实时交互的可靠性,2022,TRO,IEEE Transactions on Robotics,0,235,0.0,0,0
+实时交互的可靠性,2023,TRO,IEEE Transactions on Robotics,0,283,0.0,0,0
+实时交互的可靠性,2024,TRO,IEEE Transactions on Robotics,0,270,0.0,0,0
+实时交互的可靠性,2025,TRO,IEEE Transactions on Robotics,0,366,0.0,0,0
+实时交互的可靠性,2026,TRO,IEEE Transactions on Robotics,0,267,0.0,0,0
+实时交互的可靠性,2022,JMLR,Journal of Machine Learning Research,0,353,0.0,0,0
+实时交互的可靠性,2023,JMLR,Journal of Machine Learning Research,0,400,0.0,0,0
+实时交互的可靠性,2024,JMLR,Journal of Machine Learning Research,0,421,0.0,0,0
+实时交互的可靠性,2025,JMLR,Journal of Machine Learning Research,0,309,0.0,0,0
+实时交互的可靠性,2026,JMLR,Journal of Machine Learning Research,0,285,0.0,0,0
+自动科研的验证瓶颈,2022,NMI,Nature Machine Intelligence,0,147,0.0,0,0
+自动科研的验证瓶颈,2023,NMI,Nature Machine Intelligence,1,161,0.621118,1,0
+自动科研的验证瓶颈,2024,NMI,Nature Machine Intelligence,0,165,0.0,0,0
+自动科研的验证瓶颈,2025,NMI,Nature Machine Intelligence,2,191,1.04712,1,1
+自动科研的验证瓶颈,2026,NMI,Nature Machine Intelligence,0,178,0.0,0,0
+自动科研的验证瓶颈,2022,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,0,640,0.0,0,0
+自动科研的验证瓶颈,2023,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,2,839,0.238379,1,1
+自动科研的验证瓶颈,2024,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,2,737,0.27137,1,1
+自动科研的验证瓶颈,2025,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,4,774,0.516796,1,1
+自动科研的验证瓶颈,2026,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,6,1274,0.470958,1,1
+自动科研的验证瓶颈,2022,AIJ,Artificial Intelligence,0,112,0.0,0,0
+自动科研的验证瓶颈,2023,AIJ,Artificial Intelligence,1,141,0.70922,1,0
+自动科研的验证瓶颈,2024,AIJ,Artificial Intelligence,0,111,0.0,0,0
+自动科研的验证瓶颈,2025,AIJ,Artificial Intelligence,0,104,0.0,0,0
+自动科研的验证瓶颈,2026,AIJ,Artificial Intelligence,0,101,0.0,0,0
+自动科研的验证瓶颈,2022,TACL,Transactions of the Association for Computational Linguistics,1,84,1.190476,1,0
+自动科研的验证瓶颈,2023,TACL,Transactions of the Association for Computational Linguistics,0,99,0.0,0,0
+自动科研的验证瓶颈,2024,TACL,Transactions of the Association for Computational Linguistics,0,96,0.0,0,0
+自动科研的验证瓶颈,2025,TACL,Transactions of the Association for Computational Linguistics,0,80,0.0,0,0
+自动科研的验证瓶颈,2026,TACL,Transactions of the Association for Computational Linguistics,1,132,0.757576,1,0
+自动科研的验证瓶颈,2022,IJCV,International Journal of Computer Vision,0,188,0.0,0,0
+自动科研的验证瓶颈,2023,IJCV,International Journal of Computer Vision,5,216,2.314815,1,1
+自动科研的验证瓶颈,2024,IJCV,International Journal of Computer Vision,2,339,0.589971,1,1
+自动科研的验证瓶颈,2025,IJCV,International Journal of Computer Vision,0,268,0.0,0,0
+自动科研的验证瓶颈,2026,IJCV,International Journal of Computer Vision,0,520,0.0,0,0
+自动科研的验证瓶颈,2022,SciRob,Science Robotics,0,90,0.0,0,0
+自动科研的验证瓶颈,2023,SciRob,Science Robotics,0,95,0.0,0,0
+自动科研的验证瓶颈,2024,SciRob,Science Robotics,1,134,0.746269,1,0
+自动科研的验证瓶颈,2025,SciRob,Science Robotics,0,130,0.0,0,0
+自动科研的验证瓶颈,2026,SciRob,Science Robotics,0,116,0.0,0,0
+自动科研的验证瓶颈,2022,NatCS,Nature Computational Science,1,170,0.588235,1,0
+自动科研的验证瓶颈,2023,NatCS,Nature Computational Science,1,162,0.617284,1,0
+自动科研的验证瓶颈,2024,NatCS,Nature Computational Science,2,135,1.481481,1,1
+自动科研的验证瓶颈,2025,NatCS,Nature Computational Science,2,150,1.333333,1,1
+自动科研的验证瓶颈,2026,NatCS,Nature Computational Science,0,142,0.0,0,0
+自动科研的验证瓶颈,2022,JAIR,Journal of Artificial Intelligence Research,1,118,0.847458,1,0
+自动科研的验证瓶颈,2023,JAIR,Journal of Artificial Intelligence Research,2,100,2.0,1,1
+自动科研的验证瓶颈,2024,JAIR,Journal of Artificial Intelligence Research,1,105,0.952381,1,0
+自动科研的验证瓶颈,2025,JAIR,Journal of Artificial Intelligence Research,1,132,0.757576,1,0
+自动科研的验证瓶颈,2026,JAIR,Journal of Artificial Intelligence Research,0,134,0.0,0,0
+自动科研的验证瓶颈,2022,TRO,IEEE Transactions on Robotics,0,235,0.0,0,0
+自动科研的验证瓶颈,2023,TRO,IEEE Transactions on Robotics,0,283,0.0,0,0
+自动科研的验证瓶颈,2024,TRO,IEEE Transactions on Robotics,0,270,0.0,0,0
+自动科研的验证瓶颈,2025,TRO,IEEE Transactions on Robotics,0,366,0.0,0,0
+自动科研的验证瓶颈,2026,TRO,IEEE Transactions on Robotics,0,267,0.0,0,0
+自动科研的验证瓶颈,2022,JMLR,Journal of Machine Learning Research,1,353,0.283286,1,0
+自动科研的验证瓶颈,2023,JMLR,Journal of Machine Learning Research,1,400,0.25,1,0
+自动科研的验证瓶颈,2024,JMLR,Journal of Machine Learning Research,2,421,0.475059,1,1
+自动科研的验证瓶颈,2025,JMLR,Journal of Machine Learning Research,1,309,0.323625,1,0
+自动科研的验证瓶颈,2026,JMLR,Journal of Machine Learning Research,0,285,0.0,0,0
+智能体的工具和记忆,2022,NMI,Nature Machine Intelligence,2,147,1.360544,1,1
+智能体的工具和记忆,2023,NMI,Nature Machine Intelligence,0,161,0.0,0,0
+智能体的工具和记忆,2024,NMI,Nature Machine Intelligence,1,165,0.606061,1,0
+智能体的工具和记忆,2025,NMI,Nature Machine Intelligence,1,191,0.52356,1,0
+智能体的工具和记忆,2026,NMI,Nature Machine Intelligence,3,178,1.685393,1,1
+智能体的工具和记忆,2022,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,0,640,0.0,0,0
+智能体的工具和记忆,2023,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,0,839,0.0,0,0
+智能体的工具和记忆,2024,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,1,737,0.135685,1,0
+智能体的工具和记忆,2025,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,1,774,0.129199,1,0
+智能体的工具和记忆,2026,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,12,1274,0.941915,1,1
+智能体的工具和记忆,2022,AIJ,Artificial Intelligence,0,112,0.0,0,0
+智能体的工具和记忆,2023,AIJ,Artificial Intelligence,3,141,2.12766,1,1
+智能体的工具和记忆,2024,AIJ,Artificial Intelligence,0,111,0.0,0,0
+智能体的工具和记忆,2025,AIJ,Artificial Intelligence,2,104,1.923077,1,1
+智能体的工具和记忆,2026,AIJ,Artificial Intelligence,3,101,2.970297,1,1
+智能体的工具和记忆,2022,TACL,Transactions of the Association for Computational Linguistics,0,84,0.0,0,0
+智能体的工具和记忆,2023,TACL,Transactions of the Association for Computational Linguistics,2,99,2.020202,1,1
+智能体的工具和记忆,2024,TACL,Transactions of the Association for Computational Linguistics,3,96,3.125,1,1
+智能体的工具和记忆,2025,TACL,Transactions of the Association for Computational Linguistics,2,80,2.5,1,1
+智能体的工具和记忆,2026,TACL,Transactions of the Association for Computational Linguistics,1,132,0.757576,1,0
+智能体的工具和记忆,2022,IJCV,International Journal of Computer Vision,0,188,0.0,0,0
+智能体的工具和记忆,2023,IJCV,International Journal of Computer Vision,0,216,0.0,0,0
+智能体的工具和记忆,2024,IJCV,International Journal of Computer Vision,0,339,0.0,0,0
+智能体的工具和记忆,2025,IJCV,International Journal of Computer Vision,0,268,0.0,0,0
+智能体的工具和记忆,2026,IJCV,International Journal of Computer Vision,2,520,0.384615,1,1
+智能体的工具和记忆,2022,SciRob,Science Robotics,0,90,0.0,0,0
+智能体的工具和记忆,2023,SciRob,Science Robotics,0,95,0.0,0,0
+智能体的工具和记忆,2024,SciRob,Science Robotics,0,134,0.0,0,0
+智能体的工具和记忆,2025,SciRob,Science Robotics,0,130,0.0,0,0
+智能体的工具和记忆,2026,SciRob,Science Robotics,1,116,0.862069,1,0
+智能体的工具和记忆,2022,NatCS,Nature Computational Science,0,170,0.0,0,0
+智能体的工具和记忆,2023,NatCS,Nature Computational Science,0,162,0.0,0,0
+智能体的工具和记忆,2024,NatCS,Nature Computational Science,0,135,0.0,0,0
+智能体的工具和记忆,2025,NatCS,Nature Computational Science,1,150,0.666667,1,0
+智能体的工具和记忆,2026,NatCS,Nature Computational Science,5,142,3.521127,1,1
+智能体的工具和记忆,2022,JAIR,Journal of Artificial Intelligence Research,1,118,0.847458,1,0
+智能体的工具和记忆,2023,JAIR,Journal of Artificial Intelligence Research,1,100,1.0,1,0
+智能体的工具和记忆,2024,JAIR,Journal of Artificial Intelligence Research,0,105,0.0,0,0
+智能体的工具和记忆,2025,JAIR,Journal of Artificial Intelligence Research,3,132,2.272727,1,1
+智能体的工具和记忆,2026,JAIR,Journal of Artificial Intelligence Research,1,134,0.746269,1,0
+智能体的工具和记忆,2022,TRO,IEEE Transactions on Robotics,0,235,0.0,0,0
+智能体的工具和记忆,2023,TRO,IEEE Transactions on Robotics,0,283,0.0,0,0
+智能体的工具和记忆,2024,TRO,IEEE Transactions on Robotics,0,270,0.0,0,0
+智能体的工具和记忆,2025,TRO,IEEE Transactions on Robotics,0,366,0.0,0,0
+智能体的工具和记忆,2026,TRO,IEEE Transactions on Robotics,0,267,0.0,0,0
+智能体的工具和记忆,2022,JMLR,Journal of Machine Learning Research,2,353,0.566572,1,1
+智能体的工具和记忆,2023,JMLR,Journal of Machine Learning Research,6,400,1.5,1,1
+智能体的工具和记忆,2024,JMLR,Journal of Machine Learning Research,4,421,0.950119,1,1
+智能体的工具和记忆,2025,JMLR,Journal of Machine Learning Research,0,309,0.0,0,0
+智能体的工具和记忆,2026,JMLR,Journal of Machine Learning Research,0,285,0.0,0,0
+世界模型与物理规划,2022,NMI,Nature Machine Intelligence,0,147,0.0,0,0
+世界模型与物理规划,2023,NMI,Nature Machine Intelligence,2,161,1.242236,1,1
+世界模型与物理规划,2024,NMI,Nature Machine Intelligence,0,165,0.0,0,0
+世界模型与物理规划,2025,NMI,Nature Machine Intelligence,3,191,1.570681,1,1
+世界模型与物理规划,2026,NMI,Nature Machine Intelligence,5,178,2.808989,1,1
+世界模型与物理规划,2022,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,0,640,0.0,0,0
+世界模型与物理规划,2023,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,6,839,0.715137,1,1
+世界模型与物理规划,2024,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,4,737,0.542741,1,1
+世界模型与物理规划,2025,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,3,774,0.387597,1,1
+世界模型与物理规划,2026,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,11,1274,0.863422,1,1
+世界模型与物理规划,2022,AIJ,Artificial Intelligence,0,112,0.0,0,0
+世界模型与物理规划,2023,AIJ,Artificial Intelligence,4,141,2.836879,1,1
+世界模型与物理规划,2024,AIJ,Artificial Intelligence,1,111,0.900901,1,0
+世界模型与物理规划,2025,AIJ,Artificial Intelligence,0,104,0.0,0,0
+世界模型与物理规划,2026,AIJ,Artificial Intelligence,0,101,0.0,0,0
+世界模型与物理规划,2022,TACL,Transactions of the Association for Computational Linguistics,0,84,0.0,0,0
+世界模型与物理规划,2023,TACL,Transactions of the Association for Computational Linguistics,0,99,0.0,0,0
+世界模型与物理规划,2024,TACL,Transactions of the Association for Computational Linguistics,0,96,0.0,0,0
+世界模型与物理规划,2025,TACL,Transactions of the Association for Computational Linguistics,0,80,0.0,0,0
+世界模型与物理规划,2026,TACL,Transactions of the Association for Computational Linguistics,0,132,0.0,0,0
+世界模型与物理规划,2022,IJCV,International Journal of Computer Vision,0,188,0.0,0,0
+世界模型与物理规划,2023,IJCV,International Journal of Computer Vision,1,216,0.462963,1,0
+世界模型与物理规划,2024,IJCV,International Journal of Computer Vision,0,339,0.0,0,0
+世界模型与物理规划,2025,IJCV,International Journal of Computer Vision,0,268,0.0,0,0
+世界模型与物理规划,2026,IJCV,International Journal of Computer Vision,2,520,0.384615,1,1
+世界模型与物理规划,2022,SciRob,Science Robotics,2,90,2.222222,1,1
+世界模型与物理规划,2023,SciRob,Science Robotics,1,95,1.052632,1,0
+世界模型与物理规划,2024,SciRob,Science Robotics,3,134,2.238806,1,1
+世界模型与物理规划,2025,SciRob,Science Robotics,11,130,8.461538,1,1
+世界模型与物理规划,2026,SciRob,Science Robotics,7,116,6.034483,1,1
+世界模型与物理规划,2022,NatCS,Nature Computational Science,0,170,0.0,0,0
+世界模型与物理规划,2023,NatCS,Nature Computational Science,0,162,0.0,0,0
+世界模型与物理规划,2024,NatCS,Nature Computational Science,0,135,0.0,0,0
+世界模型与物理规划,2025,NatCS,Nature Computational Science,0,150,0.0,0,0
+世界模型与物理规划,2026,NatCS,Nature Computational Science,1,142,0.704225,1,0
+世界模型与物理规划,2022,JAIR,Journal of Artificial Intelligence Research,3,118,2.542373,1,1
+世界模型与物理规划,2023,JAIR,Journal of Artificial Intelligence Research,0,100,0.0,0,0
+世界模型与物理规划,2024,JAIR,Journal of Artificial Intelligence Research,0,105,0.0,0,0
+世界模型与物理规划,2025,JAIR,Journal of Artificial Intelligence Research,1,132,0.757576,1,0
+世界模型与物理规划,2026,JAIR,Journal of Artificial Intelligence Research,1,134,0.746269,1,0
+世界模型与物理规划,2022,TRO,IEEE Transactions on Robotics,5,235,2.12766,1,1
+世界模型与物理规划,2023,TRO,IEEE Transactions on Robotics,21,283,7.420495,1,1
+世界模型与物理规划,2024,TRO,IEEE Transactions on Robotics,14,270,5.185185,1,1
+世界模型与物理规划,2025,TRO,IEEE Transactions on Robotics,21,366,5.737705,1,1
+世界模型与物理规划,2026,TRO,IEEE Transactions on Robotics,27,267,10.11236,1,1
+世界模型与物理规划,2022,JMLR,Journal of Machine Learning Research,0,353,0.0,0,0
+世界模型与物理规划,2023,JMLR,Journal of Machine Learning Research,1,400,0.25,1,0
+世界模型与物理规划,2024,JMLR,Journal of Machine Learning Research,1,421,0.23753,1,0
+世界模型与物理规划,2025,JMLR,Journal of Machine Learning Research,0,309,0.0,0,0
+世界模型与物理规划,2026,JMLR,Journal of Machine Learning Research,0,285,0.0,0,0
+工作机会与技术扩散,2022,NMI,Nature Machine Intelligence,0,147,0.0,0,0
+工作机会与技术扩散,2023,NMI,Nature Machine Intelligence,2,161,1.242236,1,1
+工作机会与技术扩散,2024,NMI,Nature Machine Intelligence,1,165,0.606061,1,0
+工作机会与技术扩散,2025,NMI,Nature Machine Intelligence,0,191,0.0,0,0
+工作机会与技术扩散,2026,NMI,Nature Machine Intelligence,0,178,0.0,0,0
+工作机会与技术扩散,2022,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,0,640,0.0,0,0
+工作机会与技术扩散,2023,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,0,839,0.0,0,0
+工作机会与技术扩散,2024,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,0,737,0.0,0,0
+工作机会与技术扩散,2025,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,0,774,0.0,0,0
+工作机会与技术扩散,2026,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,0,1274,0.0,0,0
+工作机会与技术扩散,2022,AIJ,Artificial Intelligence,0,112,0.0,0,0
+工作机会与技术扩散,2023,AIJ,Artificial Intelligence,0,141,0.0,0,0
+工作机会与技术扩散,2024,AIJ,Artificial Intelligence,0,111,0.0,0,0
+工作机会与技术扩散,2025,AIJ,Artificial Intelligence,0,104,0.0,0,0
+工作机会与技术扩散,2026,AIJ,Artificial Intelligence,0,101,0.0,0,0
+工作机会与技术扩散,2022,TACL,Transactions of the Association for Computational Linguistics,0,84,0.0,0,0
+工作机会与技术扩散,2023,TACL,Transactions of the Association for Computational Linguistics,0,99,0.0,0,0
+工作机会与技术扩散,2024,TACL,Transactions of the Association for Computational Linguistics,1,96,1.041667,1,0
+工作机会与技术扩散,2025,TACL,Transactions of the Association for Computational Linguistics,0,80,0.0,0,0
+工作机会与技术扩散,2026,TACL,Transactions of the Association for Computational Linguistics,0,132,0.0,0,0
+工作机会与技术扩散,2022,IJCV,International Journal of Computer Vision,0,188,0.0,0,0
+工作机会与技术扩散,2023,IJCV,International Journal of Computer Vision,0,216,0.0,0,0
+工作机会与技术扩散,2024,IJCV,International Journal of Computer Vision,0,339,0.0,0,0
+工作机会与技术扩散,2025,IJCV,International Journal of Computer Vision,0,268,0.0,0,0
+工作机会与技术扩散,2026,IJCV,International Journal of Computer Vision,0,520,0.0,0,0
+工作机会与技术扩散,2022,SciRob,Science Robotics,0,90,0.0,0,0
+工作机会与技术扩散,2023,SciRob,Science Robotics,0,95,0.0,0,0
+工作机会与技术扩散,2024,SciRob,Science Robotics,0,134,0.0,0,0
+工作机会与技术扩散,2025,SciRob,Science Robotics,0,130,0.0,0,0
+工作机会与技术扩散,2026,SciRob,Science Robotics,0,116,0.0,0,0
+工作机会与技术扩散,2022,NatCS,Nature Computational Science,0,170,0.0,0,0
+工作机会与技术扩散,2023,NatCS,Nature Computational Science,0,162,0.0,0,0
+工作机会与技术扩散,2024,NatCS,Nature Computational Science,0,135,0.0,0,0
+工作机会与技术扩散,2025,NatCS,Nature Computational Science,1,150,0.666667,1,0
+工作机会与技术扩散,2026,NatCS,Nature Computational Science,0,142,0.0,0,0
+工作机会与技术扩散,2022,JAIR,Journal of Artificial Intelligence Research,0,118,0.0,0,0
+工作机会与技术扩散,2023,JAIR,Journal of Artificial Intelligence Research,0,100,0.0,0,0
+工作机会与技术扩散,2024,JAIR,Journal of Artificial Intelligence Research,0,105,0.0,0,0
+工作机会与技术扩散,2025,JAIR,Journal of Artificial Intelligence Research,1,132,0.757576,1,0
+工作机会与技术扩散,2026,JAIR,Journal of Artificial Intelligence Research,0,134,0.0,0,0
+工作机会与技术扩散,2022,TRO,IEEE Transactions on Robotics,0,235,0.0,0,0
+工作机会与技术扩散,2023,TRO,IEEE Transactions on Robotics,0,283,0.0,0,0
+工作机会与技术扩散,2024,TRO,IEEE Transactions on Robotics,0,270,0.0,0,0
+工作机会与技术扩散,2025,TRO,IEEE Transactions on Robotics,0,366,0.0,0,0
+工作机会与技术扩散,2026,TRO,IEEE Transactions on Robotics,1,267,0.374532,1,0
+工作机会与技术扩散,2022,JMLR,Journal of Machine Learning Research,0,353,0.0,0,0
+工作机会与技术扩散,2023,JMLR,Journal of Machine Learning Research,0,400,0.0,0,0
+工作机会与技术扩散,2024,JMLR,Journal of Machine Learning Research,0,421,0.0,0,0
+工作机会与技术扩散,2025,JMLR,Journal of Machine Learning Research,0,309,0.0,0,0
+工作机会与技术扩散,2026,JMLR,Journal of Machine Learning Research,0,285,0.0,0,0
+推理解释与证据选择,2022,NMI,Nature Machine Intelligence,5,147,3.401361,1,1
+推理解释与证据选择,2023,NMI,Nature Machine Intelligence,6,161,3.726708,1,1
+推理解释与证据选择,2024,NMI,Nature Machine Intelligence,3,165,1.818182,1,1
+推理解释与证据选择,2025,NMI,Nature Machine Intelligence,7,191,3.664921,1,1
+推理解释与证据选择,2026,NMI,Nature Machine Intelligence,6,178,3.370787,1,1
+推理解释与证据选择,2022,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,4,640,0.625,1,1
+推理解释与证据选择,2023,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,9,839,1.072706,1,1
+推理解释与证据选择,2024,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,14,737,1.899593,1,1
+推理解释与证据选择,2025,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,8,774,1.033592,1,1
+推理解释与证据选择,2026,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,28,1274,2.197802,1,1
+推理解释与证据选择,2022,AIJ,Artificial Intelligence,3,112,2.678571,1,1
+推理解释与证据选择,2023,AIJ,Artificial Intelligence,7,141,4.964539,1,1
+推理解释与证据选择,2024,AIJ,Artificial Intelligence,4,111,3.603604,1,1
+推理解释与证据选择,2025,AIJ,Artificial Intelligence,2,104,1.923077,1,1
+推理解释与证据选择,2026,AIJ,Artificial Intelligence,4,101,3.960396,1,1
+推理解释与证据选择,2022,TACL,Transactions of the Association for Computational Linguistics,2,84,2.380952,1,1
+推理解释与证据选择,2023,TACL,Transactions of the Association for Computational Linguistics,2,99,2.020202,1,1
+推理解释与证据选择,2024,TACL,Transactions of the Association for Computational Linguistics,3,96,3.125,1,1
+推理解释与证据选择,2025,TACL,Transactions of the Association for Computational Linguistics,3,80,3.75,1,1
+推理解释与证据选择,2026,TACL,Transactions of the Association for Computational Linguistics,7,132,5.30303,1,1
+推理解释与证据选择,2022,IJCV,International Journal of Computer Vision,1,188,0.531915,1,0
+推理解释与证据选择,2023,IJCV,International Journal of Computer Vision,1,216,0.462963,1,0
+推理解释与证据选择,2024,IJCV,International Journal of Computer Vision,3,339,0.884956,1,1
+推理解释与证据选择,2025,IJCV,International Journal of Computer Vision,6,268,2.238806,1,1
+推理解释与证据选择,2026,IJCV,International Journal of Computer Vision,9,520,1.730769,1,1
+推理解释与证据选择,2022,SciRob,Science Robotics,0,90,0.0,0,0
+推理解释与证据选择,2023,SciRob,Science Robotics,0,95,0.0,0,0
+推理解释与证据选择,2024,SciRob,Science Robotics,1,134,0.746269,1,0
+推理解释与证据选择,2025,SciRob,Science Robotics,0,130,0.0,0,0
+推理解释与证据选择,2026,SciRob,Science Robotics,1,116,0.862069,1,0
+推理解释与证据选择,2022,NatCS,Nature Computational Science,3,170,1.764706,1,1
+推理解释与证据选择,2023,NatCS,Nature Computational Science,2,162,1.234568,1,1
+推理解释与证据选择,2024,NatCS,Nature Computational Science,1,135,0.740741,1,0
+推理解释与证据选择,2025,NatCS,Nature Computational Science,3,150,2.0,1,1
+推理解释与证据选择,2026,NatCS,Nature Computational Science,3,142,2.112676,1,1
+推理解释与证据选择,2022,JAIR,Journal of Artificial Intelligence Research,5,118,4.237288,1,1
+推理解释与证据选择,2023,JAIR,Journal of Artificial Intelligence Research,0,100,0.0,0,0
+推理解释与证据选择,2024,JAIR,Journal of Artificial Intelligence Research,4,105,3.809524,1,1
+推理解释与证据选择,2025,JAIR,Journal of Artificial Intelligence Research,8,132,6.060606,1,1
+推理解释与证据选择,2026,JAIR,Journal of Artificial Intelligence Research,7,134,5.223881,1,1
+推理解释与证据选择,2022,TRO,IEEE Transactions on Robotics,2,235,0.851064,1,1
+推理解释与证据选择,2023,TRO,IEEE Transactions on Robotics,0,283,0.0,0,0
+推理解释与证据选择,2024,TRO,IEEE Transactions on Robotics,0,270,0.0,0,0
+推理解释与证据选择,2025,TRO,IEEE Transactions on Robotics,0,366,0.0,0,0
+推理解释与证据选择,2026,TRO,IEEE Transactions on Robotics,3,267,1.123596,1,1
+推理解释与证据选择,2022,JMLR,Journal of Machine Learning Research,3,353,0.849858,1,1
+推理解释与证据选择,2023,JMLR,Journal of Machine Learning Research,5,400,1.25,1,1
+推理解释与证据选择,2024,JMLR,Journal of Machine Learning Research,7,421,1.662708,1,1
+推理解释与证据选择,2025,JMLR,Journal of Machine Learning Research,7,309,2.265372,1,1
+推理解释与证据选择,2026,JMLR,Journal of Machine Learning Research,11,285,3.859649,1,1
+视频模型的算力开销,2022,NMI,Nature Machine Intelligence,0,147,0.0,0,0
+视频模型的算力开销,2023,NMI,Nature Machine Intelligence,0,161,0.0,0,0
+视频模型的算力开销,2024,NMI,Nature Machine Intelligence,0,165,0.0,0,0
+视频模型的算力开销,2025,NMI,Nature Machine Intelligence,0,191,0.0,0,0
+视频模型的算力开销,2026,NMI,Nature Machine Intelligence,0,178,0.0,0,0
+视频模型的算力开销,2022,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,7,640,1.09375,1,1
+视频模型的算力开销,2023,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,5,839,0.595948,1,1
+视频模型的算力开销,2024,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,6,737,0.814111,1,1
+视频模型的算力开销,2025,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,7,774,0.904393,1,1
+视频模型的算力开销,2026,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,16,1274,1.255887,1,1
+视频模型的算力开销,2022,AIJ,Artificial Intelligence,0,112,0.0,0,0
+视频模型的算力开销,2023,AIJ,Artificial Intelligence,0,141,0.0,0,0
+视频模型的算力开销,2024,AIJ,Artificial Intelligence,0,111,0.0,0,0
+视频模型的算力开销,2025,AIJ,Artificial Intelligence,0,104,0.0,0,0
+视频模型的算力开销,2026,AIJ,Artificial Intelligence,0,101,0.0,0,0
+视频模型的算力开销,2022,TACL,Transactions of the Association for Computational Linguistics,0,84,0.0,0,0
+视频模型的算力开销,2023,TACL,Transactions of the Association for Computational Linguistics,0,99,0.0,0,0
+视频模型的算力开销,2024,TACL,Transactions of the Association for Computational Linguistics,0,96,0.0,0,0
+视频模型的算力开销,2025,TACL,Transactions of the Association for Computational Linguistics,0,80,0.0,0,0
+视频模型的算力开销,2026,TACL,Transactions of the Association for Computational Linguistics,1,132,0.757576,1,0
+视频模型的算力开销,2022,IJCV,International Journal of Computer Vision,1,188,0.531915,1,0
+视频模型的算力开销,2023,IJCV,International Journal of Computer Vision,1,216,0.462963,1,0
+视频模型的算力开销,2024,IJCV,International Journal of Computer Vision,7,339,2.064897,1,1
+视频模型的算力开销,2025,IJCV,International Journal of Computer Vision,7,268,2.61194,1,1
+视频模型的算力开销,2026,IJCV,International Journal of Computer Vision,21,520,4.038462,1,1
+视频模型的算力开销,2022,SciRob,Science Robotics,0,90,0.0,0,0
+视频模型的算力开销,2023,SciRob,Science Robotics,0,95,0.0,0,0
+视频模型的算力开销,2024,SciRob,Science Robotics,0,134,0.0,0,0
+视频模型的算力开销,2025,SciRob,Science Robotics,0,130,0.0,0,0
+视频模型的算力开销,2026,SciRob,Science Robotics,0,116,0.0,0,0
+视频模型的算力开销,2022,NatCS,Nature Computational Science,0,170,0.0,0,0
+视频模型的算力开销,2023,NatCS,Nature Computational Science,0,162,0.0,0,0
+视频模型的算力开销,2024,NatCS,Nature Computational Science,0,135,0.0,0,0
+视频模型的算力开销,2025,NatCS,Nature Computational Science,0,150,0.0,0,0
+视频模型的算力开销,2026,NatCS,Nature Computational Science,0,142,0.0,0,0
+视频模型的算力开销,2022,JAIR,Journal of Artificial Intelligence Research,0,118,0.0,0,0
+视频模型的算力开销,2023,JAIR,Journal of Artificial Intelligence Research,0,100,0.0,0,0
+视频模型的算力开销,2024,JAIR,Journal of Artificial Intelligence Research,0,105,0.0,0,0
+视频模型的算力开销,2025,JAIR,Journal of Artificial Intelligence Research,0,132,0.0,0,0
+视频模型的算力开销,2026,JAIR,Journal of Artificial Intelligence Research,0,134,0.0,0,0
+视频模型的算力开销,2022,TRO,IEEE Transactions on Robotics,0,235,0.0,0,0
+视频模型的算力开销,2023,TRO,IEEE Transactions on Robotics,0,283,0.0,0,0
+视频模型的算力开销,2024,TRO,IEEE Transactions on Robotics,0,270,0.0,0,0
+视频模型的算力开销,2025,TRO,IEEE Transactions on Robotics,0,366,0.0,0,0
+视频模型的算力开销,2026,TRO,IEEE Transactions on Robotics,0,267,0.0,0,0
+视频模型的算力开销,2022,JMLR,Journal of Machine Learning Research,0,353,0.0,0,0
+视频模型的算力开销,2023,JMLR,Journal of Machine Learning Research,0,400,0.0,0,0
+视频模型的算力开销,2024,JMLR,Journal of Machine Learning Research,0,421,0.0,0,0
+视频模型的算力开销,2025,JMLR,Journal of Machine Learning Research,0,309,0.0,0,0
+视频模型的算力开销,2026,JMLR,Journal of Machine Learning Research,1,285,0.350877,1,0

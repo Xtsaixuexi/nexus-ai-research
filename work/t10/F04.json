@@ -1,0 +1,64 @@
+{
+ "person": "Jensen Huang",
+ "show": "Dwarkesh Podcast",
+ "url": "https://www.youtube.com/watch?v=Hrbq66XqtCo",
+ "date": "2026-04-15",
+ "source": "https://www.dwarkesh.com/p/jensen-huang",
+ "org": "NVIDIA",
+ "key": "F04",
+ "start": 2656.97,
+ "focus": 2655,
+ "end": 2664,
+ "en": "This is a philosophy of the company, and I think it’s wise. We should do as much as needed, as little as possible.",
+ "frames": [
+  {
+   "jpg": "F04_0.jpg",
+   "at": 2657.41,
+   "stop": 2657.47,
+   "width": 1280
+  },
+  {
+   "jpg": "F04_1.jpg",
+   "at": 2658.44,
+   "stop": 2658.51,
+   "width": 1280
+  },
+  {
+   "jpg": "F04_2.jpg",
+   "at": 2660.48,
+   "stop": 2661.1,
+   "width": 1280
+  },
+  {
+   "jpg": "F04_4.jpg",
+   "at": 2661.56,
+   "stop": 2661.63,
+   "width": 1280
+  },
+  {
+   "jpg": "F04_5.jpg",
+   "at": 2662.6,
+   "stop": 2662.75,
+   "width": 1280
+  },
+  {
+   "jpg": "F04_6.jpg",
+   "at": 2663.63,
+   "stop": 2663.74,
+   "width": 1280
+  }
+ ],
+ "title": "Jensen Huang – Will Nvidia’s moat persist? - YouTube",
+ "duration": 6192.381,
+ "cues": 777,
+ "align": {
+  "cost": 0,
+  "total": 23,
+  "cue": 2653,
+  "begin": 2656.97,
+  "end": 2664,
+  "match": "this is a philosophy of the company and i think its wise we should do as much as needed as little as possible"
+ },
+ "override": true,
+ "keep": true
+}

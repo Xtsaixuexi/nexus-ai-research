@@ -1,0 +1,73 @@
+{
+ "person": "Terence Tao",
+ "show": "Dwarkesh Podcast",
+ "date": "2026-03-20",
+ "url": "https://www.youtube.com/watch?v=Q8Fkpi18QXU",
+ "source": "https://www.dwarkesh.com/p/terence-tao",
+ "start": 4945,
+ "end": 4953,
+ "en": "You always have to keep an eye on opportunities for things that you wouldn’t be able to do before.",
+ "zh": "要时刻留意，哪些过去做不到的事，如今有机会做了。",
+ "theme": "跨过门槛",
+ "anchor": "在给学生的建议中，陶哲轩谈到用 AI 和 Lean 参与研究。视频字幕 01:22:26 这一段开头。",
+ "focus": 4949,
+ "key": "E01",
+ "keep": true,
+ "source_start": 4945,
+ "source_end": 4955,
+ "frames": [
+  {
+   "jpg": "E01_0.jpg",
+   "at": 4946.68,
+   "stop": 4946.83,
+   "width": 854
+  },
+  {
+   "jpg": "E01_1.jpg",
+   "at": 4948.28,
+   "stop": 4948.35,
+   "width": 854
+  },
+  {
+   "jpg": "E01_2.jpg",
+   "at": 4949.91,
+   "stop": 4949.98,
+   "width": 854
+  },
+  {
+   "jpg": "E01_3.jpg",
+   "at": 4951.55,
+   "stop": 4951.61,
+   "width": 854
+  },
+  {
+   "jpg": "E01_4.jpg",
+   "at": 4953.13,
+   "stop": 4953.21,
+   "width": 854
+  },
+  {
+   "jpg": "E01_5.jpg",
+   "at": 4954.75,
+   "stop": 4954.82,
+   "width": 854
+  },
+  {
+   "jpg": "E01_6.jpg",
+   "at": 4956.37,
+   "stop": 4956.43,
+   "width": 854
+  }
+ ],
+ "title": "Terence Tao – How the world’s top mathematician uses AI - YouTube",
+ "duration": 5024.001,
+ "cues": 614,
+ "align": {
+  "cost": 0,
+  "total": 19,
+  "cue": 4946,
+  "begin": 4946,
+  "end": 4957,
+  "match": "you always have to keep an eye on opportunities for things that you wouldnt be able to do before"
+ }
+}

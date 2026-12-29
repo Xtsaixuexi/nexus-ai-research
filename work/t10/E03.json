@@ -1,0 +1,74 @@
+{
+ "person": "Ilya Sutskever",
+ "show": "Dwarkesh Podcast",
+ "date": "2025-11-25",
+ "url": "https://www.youtube.com/watch?v=aR20FWCCjAs",
+ "source": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+ "start": 5695.39,
+ "end": 5699.93,
+ "en": "The top-down belief is the thing that sustains you when the experiments contradict you.",
+ "zh": "当实验结果与你的判断相悖时，支撑你走下去的，是你从整体原理出发形成的信念。",
+ "theme": "实验不如预期时",
+ "anchor": "研究品味一节。视频字幕 01:34:41 至 01:35:07 之间。接着他谈如何判断该继续排查代码，还是该换方向。",
+ "focus": 5694,
+ "key": "E03",
+ "keep": true,
+ "source_start": 5693,
+ "source_end": 5704,
+ "frames": [
+  {
+   "jpg": "E03_0.jpg",
+   "at": 5695.68,
+   "stop": 5695.74,
+   "width": 1280
+  },
+  {
+   "jpg": "E03_1.jpg",
+   "at": 5696.35,
+   "stop": 5696.39,
+   "width": 1280
+  },
+  {
+   "jpg": "E03_2.jpg",
+   "at": 5697,
+   "stop": 5697.04,
+   "width": 1280
+  },
+  {
+   "jpg": "E03_3.jpg",
+   "at": 5697.67,
+   "stop": 5697.7,
+   "width": 1280
+  },
+  {
+   "jpg": "E03_4.jpg",
+   "at": 5698.34,
+   "stop": 5698.4,
+   "width": 1280
+  },
+  {
+   "jpg": "E03_5.jpg",
+   "at": 5699,
+   "stop": 5699.05,
+   "width": 1280
+  },
+  {
+   "jpg": "E03_6.jpg",
+   "at": 5699.67,
+   "stop": 5699.72,
+   "width": 1280
+  }
+ ],
+ "title": "Ilya Sutskever – We're moving from the age of scaling to the age of research - YouTube",
+ "duration": 5763.061,
+ "cues": 665,
+ "align": {
+  "cost": 0,
+  "total": 15,
+  "cue": 5689,
+  "begin": 5695.39,
+  "end": 5699.93,
+  "match": "the top down belief is the thing that sustains you when the experiments contradict you"
+ },
+ "override": true
+}

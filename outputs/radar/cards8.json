@@ -1,0 +1,526 @@
+[
+  {
+    "id": "F01",
+    "title": "模型会把噪声当成规律吗？",
+    "person": "Cliff Asness",
+    "org": "AQR",
+    "show": "In the Money with Amber Kanwar",
+    "key": "fin0",
+    "url": "https://www.youtube.com/watch?v=Dgx20DBYqTs",
+    "date": "2026-12-08",
+    "sec": 2070,
+    "source": "https://podcasts.whipscribe.com/in-the-money-with-amber-kanwar/will-ai-replace-quant-investors-cliff-asness-weighs-in",
+    "company": "GOOGL",
+    "lines": [
+      [
+        "人们对现代模型的担忧，",
+        "The worry about modern models,"
+      ],
+      [
+        "尤其是对机器学习的担忧，",
+        "about ML in particular,"
+      ],
+      [
+        "是你把问题搞得太复杂，",
+        "is that you’re overcomplicating it"
+      ],
+      [
+        "又过度拟合了数据。",
+        "and overfitting the data."
+      ]
+    ],
+    "shots": [
+      {
+        "frame": "F01_0",
+        "fromSec": 2074.23,
+        "toSec": 2074.27,
+        "caption": [
+          "人们对现代模型的担忧，",
+          "The worry about modern models,"
+        ]
+      },
+      {
+        "frame": "F01_1",
+        "fromSec": 2075.3,
+        "toSec": 2075.37,
+        "caption": [
+          "尤其是对机器学习的担忧，",
+          "about ML in particular,"
+        ]
+      },
+      {
+        "frame": "F01_3",
+        "fromSec": 2077.49,
+        "toSec": 2077.56,
+        "caption": [
+          "是你把问题搞得太复杂，",
+          "is that you’re overcomplicating it"
+        ]
+      },
+      {
+        "frame": "F01_6",
+        "fromSec": 2080.8,
+        "toSec": 2080.85,
+        "caption": [
+          "又过度拟合了数据。",
+          "and overfitting the data."
+        ]
+      }
+    ],
+    "note": "他谈的是过拟合的风险。更复杂的模型是否值得采用，取决于未见数据上的表现。此段据两份公开转写交叉校读，片段从句中开始。",
+    "check": "按披露日期切分训练与测试期，把所有试过的模型计入日志。报告跨年度误差及结果最差的年份。",
+    "pure": true,
+    "file": "F01-CliffAsness.png"
+  },
+  {
+    "id": "F02",
+    "title": "模型和应用，谁能留住价值？",
+    "person": "Satya Nadella",
+    "org": "Microsoft",
+    "show": "Dwarkesh Podcast",
+    "key": "dw14",
+    "url": "https://www.youtube.com/watch?v=8-boBsWcr5A",
+    "date": "2025-11-12",
+    "sec": 1321,
+    "source": "https://www.dwarkesh.com/p/satya-nadella-2",
+    "company": "MSFT",
+    "lines": [
+      [
+        "所有的价值",
+        "Does all the value migrate"
+      ],
+      [
+        "都会流向模型本身吗？",
+        "just to the model?"
+      ],
+      [
+        "还是说，这些价值会由",
+        "Or does it get split between"
+      ],
+      [
+        "外围系统和模型共同分享？",
+        "the scaffolding and the model?"
+      ]
+    ],
+    "shots": [
+      {
+        "frame": "F02_1",
+        "fromSec": 1326.56,
+        "toSec": 1326.62,
+        "caption": [
+          "所有的价值",
+          "Does all the value migrate"
+        ]
+      },
+      {
+        "frame": "F02_3",
+        "fromSec": 1329.99,
+        "toSec": 1330.02,
+        "caption": [
+          "都会流向模型本身吗？",
+          "just to the model?"
+        ]
+      },
+      {
+        "frame": "F02_4",
+        "fromSec": 1331.71,
+        "toSec": 1331.75,
+        "caption": [
+          "还是说，这些价值会由",
+          "Or does it get split between"
+        ]
+      },
+      {
+        "frame": "F02_6",
+        "fromSec": 1335.14,
+        "toSec": 1335.18,
+        "caption": [
+          "外围系统和模型共同分享？",
+          "the scaffolding and the model?"
+        ]
+      }
+    ],
+    "note": "这里的 scaffolding 指围绕模型构建的工具、流程和运行环境。微软的整体营业利润率无法直接拆出模型与应用各自的利润。节目稿与视频时钟有差异，链接按播放器定位。",
+    "check": "固定一类财务任务，对比裸模型与带检索、校验的完整流程。按每份通过复核的报告核算总成本。",
+    "pure": true,
+    "file": "F02-SatyaNadella.png"
+  },
+  {
+    "id": "F03",
+    "title": "同一个数字，经得起反复追问吗？",
+    "person": "Marie Myers",
+    "org": "HPE",
+    "show": "CXOTalk #914",
+    "key": "fin6",
+    "url": "https://www.youtube.com/watch?v=ihG5aqe9boY",
+    "date": "2026-04-06",
+    "sec": 484,
+    "source": "https://www.cxotalk.com/episode/hpes-cfo-making-agentic-ai-work-in-finance",
+    "company": "MSFT",
+    "lines": [
+      [
+        "那个数字一定得准确。",
+        "That number needs to be correct"
+      ],
+      [
+        "不管是谁",
+        "irrespective of who"
+      ],
+      [
+        "向模型提问，",
+        "asked the model,"
+      ],
+      [
+        "也不管他身在世界何处。",
+        "where in the world."
+      ]
+    ],
+    "shots": [
+      {
+        "frame": "F03_0",
+        "fromSec": 487.91,
+        "toSec": 487.97,
+        "caption": [
+          "那个数字一定得准确。",
+          "That number needs to be correct"
+        ]
+      },
+      {
+        "frame": "F03_2",
+        "fromSec": 489.51,
+        "toSec": 489.57,
+        "caption": [
+          "不管是谁",
+          "irrespective of who"
+        ]
+      },
+      {
+        "frame": "F03_3",
+        "fromSec": 490.29,
+        "toSec": 490.34,
+        "caption": [
+          "向模型提问，",
+          "asked the model,"
+        ]
+      },
+      {
+        "frame": "F03_6",
+        "fromSec": 492.71,
+        "toSec": 492.74,
+        "caption": [
+          "也不管他身在世界何处。",
+          "where in the world."
+        ]
+      }
+    ],
+    "note": "HPE 的财务负责人提出的是可靠性要求。摘句所在章节为 07:20 至 09:38，访谈没有证明模型已达到零差错。",
+    "check": "从四家样本中抽十个公司季度。依次交换美元和百万美元、自然季和财季、单季和累计数。把错误拆成来源、口径、算术三类。",
+    "pure": true,
+    "file": "F03-MarieMyers.png"
+  },
+  {
+    "id": "F04",
+    "title": "公司的边界应该划在哪里？",
+    "person": "Jensen Huang",
+    "org": "NVIDIA",
+    "show": "Dwarkesh Podcast",
+    "key": "dw25",
+    "url": "https://www.youtube.com/watch?v=Hrbq66XqtCo",
+    "date": "2026-04-15",
+    "sec": 2653,
+    "source": "https://www.dwarkesh.com/p/jensen-huang",
+    "company": "GOOGL",
+    "lines": [
+      [
+        "这是公司的一条经营理念，",
+        "This is a philosophy of the company,"
+      ],
+      [
+        "我觉得很明智。",
+        "and I think it’s wise."
+      ],
+      [
+        "该做的，我们要做足，",
+        "We should do as much as needed,"
+      ],
+      [
+        "能少做的，就尽量少做。",
+        "as little as possible."
+      ]
+    ],
+    "shots": [
+      {
+        "frame": "F04_2",
+        "fromSec": 2660.48,
+        "toSec": 2661.1,
+        "caption": [
+          "这是公司的一条经营理念，",
+          "This is a philosophy of the company,"
+        ]
+      },
+      {
+        "frame": "F04_4",
+        "fromSec": 2661.56,
+        "toSec": 2661.63,
+        "caption": [
+          "我觉得很明智。",
+          "and I think it’s wise."
+        ]
+      },
+      {
+        "frame": "F04_5",
+        "fromSec": 2662.6,
+        "toSec": 2662.75,
+        "caption": [
+          "该做的，我们要做足，",
+          "We should do as much as needed,"
+        ]
+      },
+      {
+        "frame": "F04_6",
+        "fromSec": 2663.63,
+        "toSec": 2663.74,
+        "caption": [
+          "能少做的，就尽量少做。",
+          "as little as possible."
+        ]
+      }
+    ],
+    "note": "主持人问英伟达为什么不自己做大型云服务商。黄仁勋接着谈到，有些基础平台工作如果他们不做，就很难有人去做。这段讨论的是企业分工。",
+    "check": "选一个模型部署场景，比较自建设施和租用算力的交付时间、现金需求与闲置风险。将合同里查不到的折扣和利用率单列为假设。",
+    "pure": true,
+    "file": "F04-JensenHuang.png"
+  },
+  {
+    "id": "F05",
+    "title": "算力买早两年，代价有多大？",
+    "person": "Dario Amodei",
+    "org": "Anthropic",
+    "show": "Dwarkesh Podcast",
+    "key": "dw32",
+    "url": "https://www.youtube.com/watch?v=n1E9IZfvGMA",
+    "date": "2026-02-13",
+    "sec": 2918,
+    "source": "https://www.dwarkesh.com/p/dario-amodei-2",
+    "company": "AMZN",
+    "lines": [
+      [
+        "我们知道它会来。",
+        "We know it’s coming,"
+      ],
+      [
+        "可是，按现在这种方式",
+        "but with the way you buy"
+      ],
+      [
+        "采购数据中心，",
+        "these data centers,"
+      ],
+      [
+        "时间上要是看偏了几年，",
+        "if you’re off by a couple years,"
+      ],
+      [
+        "后果可能是毁灭性的。",
+        "that can be ruinous."
+      ]
+    ],
+    "shots": [
+      {
+        "frame": "F05_1",
+        "fromSec": 2922.61,
+        "toSec": 2922.92,
+        "caption": [
+          "我们知道它会来。",
+          "We know it’s coming,"
+        ]
+      },
+      {
+        "frame": "F05_2",
+        "fromSec": 2923.57,
+        "toSec": 2923.82,
+        "caption": [
+          "可是，按现在这种方式",
+          "but with the way you buy"
+        ]
+      },
+      {
+        "frame": "F05_3",
+        "fromSec": 2924.68,
+        "toSec": 2924.78,
+        "caption": [
+          "采购数据中心，",
+          "these data centers,"
+        ]
+      },
+      {
+        "frame": "F05_4",
+        "fromSec": 2925.73,
+        "toSec": 2925.95,
+        "caption": [
+          "时间上要是看偏了几年，",
+          "if you’re off by a couple years,"
+        ]
+      },
+      {
+        "frame": "F05_6",
+        "fromSec": 2927.78,
+        "toSec": 2927.83,
+        "caption": [
+          "后果可能是毁灭性的。",
+          "that can be ruinous."
+        ]
+      }
+    ],
+    "note": "他在采购算力一章区分技术进展和经济扩散速度。摘句来自回答中段。下方上市公司只能作为行业参照，不能替代 Anthropic 的现金流。",
+    "check": "设定相同采购承诺，将收入兑现推迟零、六、十二个月。比较累计现金缺口峰值，标清每个假设。",
+    "pure": true,
+    "file": "F05-DarioAmodei.png"
+  },
+  {
+    "id": "F06",
+    "title": "开支和产能为何错位？",
+    "person": "Dylan Patel",
+    "org": "SemiAnalysis",
+    "show": "Dwarkesh Podcast",
+    "key": "dw29",
+    "url": "https://www.youtube.com/watch?v=mDG_Hx3BSUE",
+    "date": "2026-03-13",
+    "sec": 130,
+    "source": "https://www.dwarkesh.com/p/dylan-patel",
+    "company": "META",
+    "lines": [
+      [
+        "那笔资本开支中，",
+        "A portion of that CapEx"
+      ],
+      [
+        "有一部分其实",
+        "was actually spent"
+      ],
+      [
+        "上一年就花出去了。",
+        "the prior year."
+      ]
+    ],
+    "shots": [
+      {
+        "frame": "F06_0",
+        "fromSec": 134.15,
+        "toSec": 134.28,
+        "caption": [
+          "那笔资本开支中，",
+          "A portion of that CapEx"
+        ]
+      },
+      {
+        "frame": "F06_3",
+        "fromSec": 135.65,
+        "toSec": 135.79,
+        "caption": [
+          "有一部分其实",
+          "was actually spent"
+        ]
+      },
+      {
+        "frame": "F06_6",
+        "fromSec": 137.2,
+        "toSec": 137.25,
+        "caption": [
+          "上一年就花出去了。",
+          "the prior year."
+        ]
+      }
+    ],
+    "note": "Dylan 在开场问答解释当年支出与未来可用产能的区别。现金流量表里的购建支出只对应付款的一部分信息。",
+    "check": "把在建工程、现金购建支出与折旧分别对齐真实披露日。观察先后次序，无法拆出 AI 占比时保留空值。",
+    "pure": true,
+    "file": "F06-DylanPatel.png"
+  },
+  {
+    "id": "F07",
+    "title": "九个月的验证周期还能跟上吗？",
+    "person": "Kaitlin Elliott",
+    "org": "Morgan Stanley",
+    "show": "Scale · Human in the Loop #13",
+    "key": "fin8",
+    "url": "https://www.youtube.com/watch?v=rpVcRSvX1n0",
+    "date": "2025-09-16",
+    "sec": 649,
+    "source": "https://scale.com/blog/hitl-ep13-ai-evals-in-practice",
+    "company": "MSFT",
+    "lines": [
+      [
+        "放在今天，",
+        "In today’s world,"
+      ],
+      [
+        "花上九个月",
+        "taking nine months"
+      ],
+      [
+        "去测试和验证它，",
+        "to test and validate it"
+      ],
+      [
+        "根本就不可能。",
+        "would just be impossible."
+      ],
+      [
+        "我们会一直落后。",
+        "We’d always be behind."
+      ]
+    ],
+    "shots": [
+      {
+        "frame": "F07_0",
+        "fromSec": 652.6,
+        "toSec": 652.7,
+        "caption": [
+          "放在今天，",
+          "In today’s world,"
+        ]
+      },
+      {
+        "frame": "F07_2",
+        "fromSec": 654.7,
+        "toSec": 654.75,
+        "caption": [
+          "花上九个月",
+          "taking nine months"
+        ]
+      },
+      {
+        "frame": "F07_3",
+        "fromSec": 655.76,
+        "toSec": 655.81,
+        "caption": [
+          "去测试和验证它，",
+          "to test and validate it"
+        ]
+      },
+      {
+        "frame": "F07_4",
+        "fromSec": 656.81,
+        "toSec": 656.87,
+        "caption": [
+          "根本就不可能。",
+          "would just be impossible."
+        ]
+      },
+      {
+        "frame": "F07_6",
+        "fromSec": 659.05,
+        "toSec": 659.17,
+        "caption": [
+          "我们会一直落后。",
+          "We’d always be behind."
+        ]
+      }
+    ],
+    "note": "她在回顾一次历时九个月的应用试点，讨论今天的验证速度。原片保留了更多口语细节，此处按视频字幕节选。不能据单个案例推断整个行业的部署周期。",
+    "check": "在测试集冻结后再改检索器。比较找到任一证据、找齐所有证据和每题人工复核分钟数，三者分开报告。",
+    "pure": true,
+    "file": "F07-KaitlinElliott.png"
+  }
+]

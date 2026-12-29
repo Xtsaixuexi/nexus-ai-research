@@ -1,0 +1,932 @@
+{
+ "edition": "2026-12-23",
+ "refs": [
+  {
+   "id": "f01",
+   "title": "甲骨文自由现金流，热帖少写了多少",
+   "date": "2026-12-14",
+   "entity": "Oracle",
+   "topic": "财报取数",
+   "summary": "Fiscal.ai 将季度自由现金流写成负 240 亿美元。甲骨文公告摘要为负 244 亿，附表为负 244.18 亿。热帖与附表相差 4.18 亿美元，差异来自数字精度。",
+   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+   "locator": "公告末尾 FREE CASH FLOW 表，Fiscal 2027 的 Q2 列，按经营现金流、资本开支、自由现金流三行读取。",
+   "check": "6,407 − 30,825 = −24,418 百万美元。另表资本开支净现金支出为 25,493，融资调整后口径不能替换公式中的 30,825。下季用同一表核对上季列有无修订。",
+   "due": "2027-03-31",
+   "links": [
+    "2132593729819287687"
+   ],
+   "metrics": [
+    {
+     "name": "经营现金流",
+     "value": 6407,
+     "unit": "百万美元",
+     "period": "FY2027 Q2（截至 2026-11-30）"
+    },
+    {
+     "name": "资本开支",
+     "value": 30825,
+     "unit": "百万美元",
+     "period": "FY2027 Q2（截至 2026-11-30）"
+    },
+    {
+     "name": "自由现金流",
+     "value": -24418,
+     "unit": "百万美元",
+     "period": "FY2027 Q2（截至 2026-11-30）"
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "title": "美光的两项数据中心相关业务贡献多少收入",
+   "date": "2026-12-17",
+   "entity": "Micron",
+   "topic": "算力供应链",
+   "summary": "美光云存储器业务和核心数据中心业务合计收入 418.01 亿美元，约占公司当季营收 65.71%。这两项包含多种存储器产品，不能直接当成高带宽存储器收入。",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+   "locator": "公告分部表 FQ1-27 列，取 Cloud Memory 和 Core Data Center 两个业务单元的 Revenue。分母取顶部 GAAP 表同季 Revenue。",
+   "check": "(20,909 + 20,892) ÷ 63,613 = 65.71%。下季先核查分部定义是否变化，再比较占比。上季对应数为 16,283、18,002 和 54,229。",
+   "due": "2027-04-15",
+   "links": [],
+   "metrics": [
+    {
+     "name": "云存储器业务收入",
+     "value": 20909,
+     "unit": "百万美元",
+     "period": "FY2027 Q1（截至 2026-12-03）"
+    },
+    {
+     "name": "核心数据中心业务收入",
+     "value": 20892,
+     "unit": "百万美元",
+     "period": "FY2027 Q1（截至 2026-12-03）"
+    },
+    {
+     "name": "公司总收入",
+     "value": 63613,
+     "unit": "百万美元",
+     "period": "FY2027 Q1（截至 2026-12-03）"
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "title": "芯片销售增长和算力租金回落能同时出现吗",
+   "date": "2026-11-17",
+   "entity": "NVIDIA",
+   "topic": "算力租赁",
+   "summary": "英伟达本季数据中心收入同比增长 110%，约占总营收 92.9%。财季在 10 月结束，SemiAnalysis 讨论的是 11 月部分 GPU 的合约租价。两项观察的时间、产品范围和交易环节均不同。",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+   "locator": "公告开头两条业绩摘要，Revenue 与 Data Center revenue，均按公告十亿美元精度换算。财季截止日见正文首段。",
+   "check": "107.6 ÷ 115.8 ≈ 92.9%。下一季仍应把厂商收入与租价分列。租价只比较同型号、交付月、租期、集群规模和互联要求的报价，无可比样本就保留未知。",
+   "due": "2027-03-15",
+   "links": [
+    "2128883383258239007",
+    "2129238004443009475"
+   ],
+   "metrics": [
+    {
+     "name": "数据中心收入（约）",
+     "value": 107600,
+     "unit": "百万美元",
+     "period": "FY2027 Q3（截至 2026-10-25）"
+    },
+    {
+     "name": "公司总收入（约）",
+     "value": 115800,
+     "unit": "百万美元",
+     "period": "FY2027 Q3（截至 2026-10-25）"
+    },
+    {
+     "name": "数据中心收入同比增幅",
+     "value": 110,
+     "unit": "%",
+     "period": "FY2027 Q3（截至 2026-10-25）"
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "title": "亚马逊的两笔负现金流为何差了 75 亿多",
+   "date": "2026-10-29",
+   "entity": "Amazon",
+   "topic": "现金流口径",
+   "summary": "四家公司表的单季经营现金流减现金购建支出为负 348.37 亿美元。亚马逊公告的负 423.57 亿覆盖过去十二个月，还把资产出售及激励回款计入。两者相差 75.20 亿，不能解读成单季恶化。",
+   "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+   "locator": "现金流量表 2026 年三个月与十二个月两列。再看 Cash Flows and Shares 中的 TTM 三行及脚注 1。",
+   "check": "单季用 42,422 − 77,259 = −34,837。滚动十二个月用 168,300 − (215,192 − 4,535) = −42,357，单位均为百万美元。年报发布后按同一期间及净购建口径复算。",
+   "due": "2027-02-28",
+   "links": [],
+   "metrics": [
+    {
+     "name": "经营现金流",
+     "value": 168300,
+     "unit": "百万美元",
+     "period": "截至 2026-09-30 的十二个月"
+    },
+    {
+     "name": "购建设备及物业支出",
+     "value": 215192,
+     "unit": "百万美元",
+     "period": "截至 2026-09-30 的十二个月"
+    },
+    {
+     "name": "资产出售及激励回款",
+     "value": 4535,
+     "unit": "百万美元",
+     "period": "截至 2026-09-30 的十二个月"
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "title": "微软现金购建支出占收入的比例增加了多少",
+   "date": "2026-10-28",
+   "entity": "Microsoft",
+   "topic": "资本开支",
+   "summary": "微软同季现金购建支出占收入约 42.66%，上年同期为 24.97%，提高约 17.69 个百分点。公司整体支出覆盖多种用途，无法单独归因于人工智能。",
+   "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+   "locator": "损益表 Total revenue 和现金流量表 Net cash from operations、Additions to property and equipment。使用截至 9 月 30 日三个月的 2026 与 2025 列，支出取绝对值。",
+   "check": "39,367 ÷ 92,279 对比 19,394 ÷ 77,673。58,000 − 39,367 = 18,633 百万美元，与四家公司表自然季度 2026Q3 对齐。下次复核排除新签非现金融资租赁。",
+   "due": "2027-02-15",
+   "links": [
+    "2130824663706275888"
+   ],
+   "metrics": [
+    {
+     "name": "公司总收入",
+     "value": 92279,
+     "unit": "百万美元",
+     "period": "FY2027 Q1（截至 2026-09-30）"
+    },
+    {
+     "name": "现金购建支出",
+     "value": 39367,
+     "unit": "百万美元",
+     "period": "FY2027 Q1（截至 2026-09-30）"
+    },
+    {
+     "name": "经营现金流",
+     "value": 58000,
+     "unit": "百万美元",
+     "period": "FY2027 Q1（截至 2026-09-30）"
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "title": "Meta 的自由现金流还扣了哪笔钱",
+   "date": "2026-10-21",
+   "entity": "Meta",
+   "topic": "现金流口径",
+   "summary": "公告单季经营现金流减购建支出为负 11.56 亿美元，再减融资租赁本金 9.64 亿，得到公司披露的自由现金流负 21.20 亿美元。单季现金流不能判断能否融资。",
+   "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+   "locator": "公告末尾 Reconciliation of GAAP to Non-GAAP Results 的自由现金流调节表，读 2026 年第三季度三个月列。另参照本地财报取数明细中 META 的两条 2026Q3 经营现金流记录。",
+   "check": "公告用 32,786 − 33,942 − 964 = −2,120 百万美元。本地表用累计数 96,873 − 64,088 = 32,785，较公告单季少 1，且未扣租赁本金，结果为 −1,157。下期继续保留两种口径。",
+   "due": "2027-02-15",
+   "links": [
+    "2130942529243926816",
+    "2133647353638977875"
+   ],
+   "metrics": [
+    {
+     "name": "经营现金流（直报）",
+     "value": 32786,
+     "unit": "百万美元",
+     "period": "2026 Q3（截至 2026-09-30）"
+    },
+    {
+     "name": "现金购建支出",
+     "value": 33942,
+     "unit": "百万美元",
+     "period": "2026 Q3（截至 2026-09-30）"
+    },
+    {
+     "name": "融资租赁本金支付",
+     "value": 964,
+     "unit": "百万美元",
+     "period": "2026 Q3（截至 2026-09-30）"
+    }
+   ]
+  },
+  {
+   "id": "p01",
+   "title": "财报核验多拦住了多少错数，又误拒了多少正确答案？",
+   "date": "2026-11-16",
+   "entity": "Mao Guan 等",
+   "topic": "金融评测",
+   "summary": "在 Agent Finance Reasoning 的 357 份固定答案上，FinVerify 将被接受答案的正确率从模型裁判的 56.4% 提至 76.7%。代价是 67 份弃判、65 份正确答案被拒。81.2% 是作出明确判断的比例。",
+   "url": "https://arxiv.org/html/2611.20423v1",
+   "locator": "FinVerify: A Verification Framework for Financial Agents｜arXiv v1 预印本，作者注明获 NeurIPS 2026 研讨会 Who Verifies the Agents? 录用，非主会。文末结果表检索 Agent Finance Reasoning 与 357。",
+   "check": "笔记本上选 10 个有明确页码的财报数字，各造一个只改单位或季度的错例。对照人工标注，分别算通过项正确率、覆盖率和误拒数。若只靠多弃判换来高分，不能断言更可靠。",
+   "due": "2026-12-29",
+   "links": [
+    "2132593729819287687",
+    "2135195945151471724"
+   ]
+  },
+  {
+   "id": "p02",
+   "title": "量化程序能运行，锁定代码后还能预测吗？",
+   "date": "2026-12-14",
+   "entity": "Jincen Luo、Rui Gao、Hao Liang、Wentao Zhang",
+   "topic": "金融评测",
+   "summary": "五套智能体在 213 个案例上试验 5,325 次，冻结代码后逐月预测 12 个月。两项任务综合分的点估计都低于各自基线，但选股任务中 GPT 的 95% 区间包含持平值。结果仅限这套评测。",
+   "url": "https://arxiv.org/html/2612.22068v1",
+   "locator": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?｜arXiv v1 预印本。见表 1、图 3 与表 11。50 分代表与基线持平，GPT 的选股得分区间为 42.45 至 50.78。",
+   "check": "取一份公开月度因子序列，末 12 个月封存。冻结脚本后逐月比较模型与过去 12 个月收益的 t 统计量规则，排除当月信息，并报告无法运行的次数。单条序列只检验流程。",
+   "due": "2027-01-14",
+   "links": [
+    "2135014448427565210"
+   ]
+  },
+  {
+   "id": "p03",
+   "title": "家事交给助手，五次都能办好有多难？",
+   "date": "2026-12-11",
+   "entity": "Meta Superintelligence Labs",
+   "topic": "长期智能体",
+   "summary": "PSIVal 在 37 个模拟场景各跑 5 次。Muse Wonder Full 最高推理档按单次运行算通过率 27.6%，至少过一次的场景占 51.4%，五次全过的只占 5.4%。模拟数周的任务无法证明真实用户长期受益。",
+   "url": "https://research.meta.ai/blog/psival",
+   "locator": "PSIVal: Measuring Personal Superintelligence Over Long Horizons｜Meta 官方基准技术报告，网页发布。见 PSIVal v0.2.5 Evaluation Results 表中的 Muse Wonder Full (max) 行及下方对五次全过的说明。",
+   "check": "在笔记本上建 6 份虚构报销记录，每份跨一次限额调整。每份独立开 5 个会话，固定打分表，分别报 30 次运行的过关率与 6 份记录中全过的比例。若始终沿用新限额，标记日期判断错误。",
+   "due": "2027-01-11",
+   "links": [
+    "2131450635992412449"
+   ]
+  },
+  {
+   "id": "p04",
+   "title": "把网页搜索搬到本地，省下的是哪段时间？",
+   "date": "2026-12-01",
+   "entity": "Zijian Chen、Akari Asai 等（Ai2）",
+   "topic": "低算力检索",
+   "summary": "DR Tulu 2 先构造离线检索环境，再训练研究助手。论文报告每次完整尝试的平均搜索等待时间缩至原来的约 1/233，覆盖通用搜索、金融和科学。该倍率只对应等待时间，建库与模型推理成本仍要算。",
+   "url": "https://arxiv.org/html/2612.02821v1",
+   "locator": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents｜arXiv v1 预印本。见图 1 与引言中 average search wait per rollout。",
+   "check": "笔记本上冻结 20 份年报，标好 30 个问题的证据页。用 BGE 向量逐条全量计算相似度，分别记建库、查询耗时与前五条证据命中率。再加入新季度报告重跑，检查旧页面挤掉新证据的次数。",
+   "due": "2027-01-04",
+   "links": [
+    "2127798089943556132",
+    "2135195945151471724"
+   ]
+  },
+  {
+   "id": "p05",
+   "title": "自动微调有 76% 的运行见效，另 24% 怎么算？",
+   "date": "2026-12-15",
+   "entity": "Chufan Gao 等（Google Research）",
+   "topic": "自动科研",
+   "summary": "在 5 个主要任务的 50 次运行中，76% 的留出集成绩提高。开放权重模型平均增 11.7 个百分点，接口模型增 7.5 个百分点。若微调变差便保留原模型，所以表中负增益按零计。",
+   "url": "https://arxiv.org/html/2612.25603v2",
+   "locator": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning｜arXiv 预印本，12 月 15 日首版，17 日 v2。见摘要与表 2 的负增益处理说明。",
+   "check": "用笔记本固定一组文本分类任务，做 10 次小模型调参。并排报告带负值的平均增益、负值归零后的平均增益、只用验证集选择方案的测试集增益。后两者差距大时，实际部署要另估。",
+   "due": "2027-01-15",
+   "links": [
+    "2133971515557458158"
+   ]
+  },
+  {
+   "id": "p06",
+   "title": "能运行科研代码，离通过结果核验还有多远？",
+   "date": "2026-12-08",
+   "entity": "Guangze Luo 等（Scale AI Research）",
+   "topic": "自动科研",
+   "summary": "AI4Sci-Bench 收集了 100 项真实科研分析任务，在限时和指定工具下由验证器重跑代码，对照隐藏参考结果。7 个模型中最佳单次尝试通过率为 24.3%，31 项任务没有模型通过。只覆盖入选的可核验任务。",
+   "url": "https://arxiv.org/pdf/2612.13502",
+   "locator": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents｜arXiv v1 预印本。见第 2 页摘要及第 3 页图 1，横轴为单次尝试通过比例。",
+   "check": "在笔记本上生成三组带已知周期、不同缺测率的模拟气温序列。隐藏周期，只给原始表和限时，分别记脚本能否重跑、估计周期是否在预定误差内。分数差距只用于检查本地评测设计。",
+   "due": "2027-01-08",
+   "links": [
+    "2132907661876142081",
+    "2135017304492564807"
+   ]
+  },
+  {
+   "id": "p07",
+   "title": "30B 本地模型，权重文件多大、开跑还要多少？",
+   "date": "2026-12-18",
+   "entity": "Meta · Muse Glimmer",
+   "topic": "本地推理",
+   "summary": "Muse Glimmer 1.5 的官方 GGUF 配置列出 17.4 GB 主模型和 1.9 GB 可选草稿模型，BF16 参考版分别为 59.6 GB 和 5.5 GB。下载体积不能当作运行峰值，还要留给上下文缓存和运行框架。",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/GETTING_STARTED.md",
+   "locator": "Muse-Glimmer-1.5-30B / GETTING_STARTED.md｜Meta 官方模型技术文档。日期按官方公开发布帖，见 Which Hugging Face Repo Should I Use? 表中 Size (Model + Drafter) 列。",
+   "check": "不用下载权重。先看文件清单，将主模型、视觉组件、可选草稿模型分开核算。资源有限时用手头的小模型固定量化和输出，比较 2K 与 8K 输入的峰值内存。小模型结果不外推到 30B。",
+   "due": "2027-01-05",
+   "links": [
+    "2134035004175028414",
+    "2134033542409601057",
+    "2134631401547002050"
+   ]
+  },
+  {
+   "id": "p08",
+   "title": "智能体工时增加约五百倍，研究产出怎么量？",
+   "date": "2026-12-15",
+   "entity": "Anthropic Institute",
+   "topic": "自动科研",
+   "summary": "Anthropic 报告智能体工时较 2025 年秋增加约 500 倍。研究团队员工的日峰值并发量中位数从 2026 年 3 月约 3 个升至 10 月约 10 个。这是单家公司的使用记录，无法直接换算成科研生产率。",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "locator": "Evidence from scaling agents at Anthropic｜Anthropic 官方研究报告。见图 1、图 2。工时扣除闲置超过 30 分钟的部分。先按人计算每日最高并发的月平均，再比较员工分布。",
+   "check": "用一批已有实验日志，按同一任务合并重复尝试。分别计算累计运行小时、独立复跑通过数和人工核查分钟数。若工时增长而每小时可复核成果下降，不把扩容记作提效。",
+   "due": "2027-01-15",
+   "links": [
+    "2132907661876142081"
+   ]
+  },
+  {
+   "id": "p09",
+   "title": "基线只跑一次，新方法调了多少轮？",
+   "date": "2026-12-18",
+   "entity": "Zhimei Chen / Mu Chen",
+   "topic": "自动科研",
+   "summary": "Tare 从运行轨迹取出双方的搜索预算，估计基线获得相同次数的调参机会后能达到什么水平。应用场景是推荐系统。",
+   "url": "https://arxiv.org/abs/2612.31572",
+   "locator": "arXiv 预印本 · Search-Budget Parity Auditing，摘要中对 Tare 的定义。",
+   "check": "在同一组开发题上分别给两种检索提示 1 次和 8 次调参机会，锁定最佳配置。再在未看过的题上交换预算。若领先随预算反转，就不能只归功于方法。",
+   "due": "2027-01-06",
+   "links": [
+    "2135017304492564807"
+   ]
+  },
+  {
+   "id": "p10",
+   "title": "更新一条记忆，会不会误删另两条？",
+   "date": "2026-12-20",
+   "entity": "Qingchuan Lyu / Qinyong Wang",
+   "topic": "长期记忆",
+   "summary": "AgentForgetBench 固定删除策略，比较删事实、删消息和删关联组。观察过时信息能否删干净，也观察有效信息还剩多少。合成环境中的排名可能随删除粒度反转。",
+   "url": "https://arxiv.org/abs/2612.33038",
+   "locator": "arXiv 预印本 · AgentForgetBench，摘要的第 3 条结果。",
+   "check": "选 10 份含多项指标的公告，模拟只修订一个字段。分别统计过期数字仍被引用的次数、未改字段丢失的次数。",
+   "due": "2027-01-07",
+   "links": [
+    "2131450635992412449"
+   ]
+  },
+  {
+   "id": "p11",
+   "title": "助手已经说“好”，鼠标停了吗？",
+   "date": "2026-12-19",
+   "entity": "Jingduo Pan 等",
+   "topic": "语音交互",
+   "summary": "DuplexCUA-Bench 把发声时间与实际界面动作对齐。网页部分有中英文各 421 道，另有 274 道英文 macOS 题。作者比较了九套系统的响应和动作控制。",
+   "url": "https://arxiv.org/abs/2612.32416",
+   "locator": "arXiv 预印本 · DuplexCUA-Bench，摘要中的 stop 与 goal change。",
+   "check": "用离线表单做 20 次中断测试。分别记录同意停止的口头答复、最后一次鼠标动作，与表单最终状态。",
+   "due": "2027-01-05",
+   "links": [
+    "2128304268134199645"
+   ]
+  },
+  {
+   "id": "p12",
+   "title": "能合成的语言，哪些真正测过？",
+   "date": "2026-12-02",
+   "entity": "Boson AI",
+   "topic": "语音评测",
+   "summary": "Higgs-Multilingual 的评测覆盖 110 种语言，参考录音来自超过 8,000 名说话者。模型资料里的语言支持数和这套测试的覆盖数有不同的分母。",
+   "url": "https://www.boson.ai/blog/higgs-multilingual",
+   "locator": "官方技术博客 · Higgs-Multilingual，开篇与数据集对照表。",
+   "check": "把语种清单、评测语种、母语听众评审三列分开，挑五种语言查缺失项。口语交互还需要独立的中断测试。",
+   "due": "2027-01-05",
+   "links": [
+    "2128319561967550897"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "audit",
+   "name": "财报核验",
+   "title": "让 AI 查财报，先故意给它一个错数",
+   "lead": "从甲骨文热帖的 240 亿美元出发，沿公告找到精确值。接着换亚马逊和 Meta，看它能否识别期间、租赁和净额口径。",
+   "refs": [
+    "f01",
+    "p01",
+    "f04",
+    "f06"
+   ],
+   "video": [
+    "fin1",
+    "fin6"
+   ],
+   "plan": "从本地财报表抽 10 个原值。各造一个只改季度或单位的错例。给原始答案和带核验的答案相同资料，盲判 20 次，记录错误放行、正确误拒、拒答三项。",
+   "fail": "若错误放行下降，覆盖率却也下降，先固定覆盖率再比较。没有出处的“答对”单独记。",
+   "post": "我会先问查财报的 AI 一个故意问错的问题。把亚马逊过去十二个月的现金流叫作“这一季”，看它会不会停下来纠正我。一个知道什么时候该打断人的助手，我才敢拿来对账。"
+  },
+  {
+   "id": "quant",
+   "name": "量化与预测",
+   "title": "把策略封存一年，还能赢吗？",
+   "lead": "先听 Cliff Asness 谈过拟合，再看冻结代码后逐月预测的结果。论文里的改进、可交易收益、你自己的判断分别留记录。",
+   "refs": [
+    "p02",
+    "p04"
+   ],
+   "video": [
+    "fin0",
+    "fin10"
+   ],
+   "plan": "用四家公司前 12 季设计规则，预测后 7 季购建支出占收入比例的方向。与“复制去年同期变动方向”对照，逐季只读当时可见的披露。",
+   "fail": "若事后更改规则、把财季结束当披露日、或只展示胜出的公司，作废这一轮。这个练习不测投资收益。",
+   "post": "我以前看回测，第一眼会看那条往上走的曲线。现在想先看一眼文件的最后修改时间。行情走完以后改的那一行代码，可能比整张图都重要。"
+  },
+  {
+   "id": "capex",
+   "name": "算力与资本",
+   "title": "芯片厂收入在涨，租卡为什么还能变便宜？",
+   "lead": "芯片商交货、云厂商付钱、客户租卡是三次交易。先把各自的时间和单位写清，再谈供需。",
+   "refs": [
+    "f03",
+    "f02",
+    "f05",
+    "f06"
+   ],
+   "video": [
+    "hpe",
+    "fin6"
+   ],
+   "plan": "按四家公司的自然季度计算现金购建支出占收入的比例。同时只收同一 GPU、租期、交付月和集群规模的成对报价。",
+   "fail": "若找不到同条件的成交或报价，租价方向标成未知。公司总购建支出也含非 AI 用途。",
+   "post": "芯片卖出去，厂商记一笔收入。云厂商拿到卡，要等客户把它租走。我想知道的，是这两件事中间要隔多少天。可惜，最容易找到的报表恰巧没写这一行。"
+  },
+  {
+   "id": "budget",
+   "name": "小模型与成本",
+   "title": "一张卡够用，够做哪一步？",
+   "lead": "把陈天奇谈选题的访谈与 Meta 的权重文件放在一起看。算力有限时，能亲手量出的边界就是很好的研究起点。",
+   "refs": [
+    "p07",
+    "p05"
+   ],
+   "video": [
+    "zh25tian",
+    "cg"
+   ],
+   "plan": "先用本项目的 CPU 检索做基准。固定 24 题，记录冷启动、热启动中位数、峰值内存和错排数。测另一种设置时保持候选集不变。",
+   "fail": "若只计文件大小，漏掉缓存与运行时内存，不能据此推荐设备。调过参数的题必须退出正式测试。",
+   "post": "设备不够的时候，我总觉得该等一等。后来发现，模型说明写了文件多大，却没写我把上下文拉长以后电脑会在哪一步卡住。这个问题，桌上这台电脑就能答。"
+  },
+  {
+   "id": "memory",
+   "name": "长期智能体",
+   "title": "一个月后，它还记得哪份表作废了吗？",
+   "lead": "Meta 的多次任务评测与记忆删除研究都让同一个问题变得具体。一次做对，离持续可用还有多远？",
+   "refs": [
+    "p03",
+    "p10"
+   ],
+   "video": [
+    "lex507",
+    "fin1"
+   ],
+   "plan": "把一份季报的初版、更正与后续披露按时间给助手。每次询问新值及同表未更改的数。每种场景重放 5 次。",
+   "fail": "分别报告至少一次成功和 5 次全对。若新值正确、旧事实误删，记录副作用。",
+   "post": "有件事比忘记更麻烦。你特意告诉助手那份表改过了，它回答“记住了”，下次打开时，你却不知道它替你忘了什么。"
+  },
+  {
+   "id": "science",
+   "name": "自动科研",
+   "title": "聪明的办法，还是多试了几次？",
+   "lead": "把 Karpathy 的实验流程、Anthropic 的智能体工时和科研任务的通过率放到同一张实验记录里。三类来源没有共享分母。",
+   "refs": [
+    "p09",
+    "p06",
+    "p08"
+   ],
+   "video": [
+    "kp",
+    "zh25tian"
+   ],
+   "plan": "准备两种检索提示，各给 8 次调参预算，保存每次失败。锁定后只看一次另留的 20 道题，报告命中数和总耗时。",
+   "fail": "若等预算后差异消失，撤回方法更优的说法。新增假设另开实验，不回填旧题。",
+   "post": "别人说一个周末做完了几个月的研究。我会想看星期六凌晨那一页日志。试了几次，放弃了几次，算错的那几次有没有留下来？"
+  },
+  {
+   "id": "voice",
+   "name": "李沐与语音",
+   "title": "一句“等一下”，能让助手真的停下来吗？",
+   "lead": "从李沐谈做事动机、Alex Smola 谈调试出发，拆开合成、听懂、及时停手三个环节。前两段访谈只提供研究背景。",
+   "refs": [
+    "p11",
+    "p12"
+   ],
+   "video": [
+    "li",
+    "sm"
+   ],
+   "plan": "自己录 10 句“停一下”，再录 10 句容易误会的背景谈话。用测试表单评估误停、漏停和停止后的残余操作。",
+   "fail": "合成语音的听感或语种数无法代替操作评测。所有动作只在虚拟表单里执行。",
+   "post": "我想做一个小测试。让助手填完一张表，在它按下提交之前说一句“先等等”。我想看的其实只有一件事。我的反悔，还来得及吗？"
+  }
+ ],
+ "questions": [
+  {
+   "id": "orcl27q3",
+   "group": "audit",
+   "ref": "f01",
+   "due": "2027-03-31",
+   "title": "Oracle FY2027 Q3 的单季自由现金流仍小于零吗？",
+   "rule": "用下一份季度业绩公告 FREE CASH FLOW 表 FY2027 Q3 的单季值。小于 0 判是，否则判否。仅有滚动值或未公布同口径时记未决。"
+  },
+  {
+   "id": "micron27q2",
+   "group": "capex",
+   "ref": "f02",
+   "due": "2027-04-15",
+   "title": "美光 FY2027 Q2 两项数据中心相关业务收入合计占比会超过 65% 吗？",
+   "rule": "以新季公告的 Cloud Memory 与 Core Data Center 分部收入之和除以同季总收入。用未取整比率严格大于 65%。分部重组无同口径数记未决。"
+  },
+  {
+   "id": "nvda27q4",
+   "group": "capex",
+   "ref": "f03",
+   "due": "2027-03-15",
+   "title": "NVIDIA FY2027 Q4 数据中心收入占比还会超过 90% 吗？",
+   "rule": "用季度公告同表的 Data Center 除以总收入，严格大于 90% 判是。因取整跨越阈值或分部口径变化时记未决。"
+  },
+  {
+   "id": "msft26q4",
+   "group": "budget",
+   "ref": "f05",
+   "due": "2027-02-15",
+   "title": "微软 2026 自然年第四季现金购建支出占收入会超过 40% 吗？",
+   "rule": "截至 12 月末的半年现金购建额减截至 9 月末的前三月值，除以 10 至 12 月收入，严格大于 40%。排除非现金融资租赁。"
+  },
+  {
+   "id": "meta26q4",
+   "group": "audit",
+   "ref": "f06",
+   "due": "2027-02-28",
+   "title": "Meta 2026 第四季公司披露的自由现金流会回到正值吗？",
+   "rule": "按公司 Q4 披露、扣除融资租赁本金后的单季值严格大于 0 判是。公式变化且无法对齐时记未决。"
+  },
+  {
+   "id": "amzn26q4",
+   "group": "quant",
+   "ref": "f04",
+   "due": "2027-02-28",
+   "title": "亚马逊截至 2026 年末的滚动十二个月自由现金流会高于负 423.57 亿美元吗？",
+   "rule": "按新季公告与 Q3 可比的 TTM 自由现金流，以百万美元为单位大于 −42,357 判是。单季值不能用于判定。"
+  }
+ ],
+ "extra": [
+  {
+   "id": "2134916389551132815",
+   "title": "Astra 的一周增量，分母是什么",
+   "summary": "Tibo 称一周新增的每分钟令牌处理量，约等于七月整个 ChatGPT 的每分钟处理量。发布页证实产品上线，无法复核流量数字。",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "check": "等作者公布原图，先确认比较的是峰值还是均值、两期是否包含相同端点，再谈需求增长。",
+   "handle": "thsottiaux",
+   "date": "2026-12-21T07:38:26+00:00",
+   "post": "https://x.com/thsottiaux/status/2134916389551132815"
+  },
+  {
+   "id": "2134686491343569189",
+   "title": "电脑合盖后，谁还在写代码",
+   "summary": "Varun Mohan 称免费、Plus 和 Pro 试用用户也能用远程代理。官方文档确认任务可在谷歌云端继续执行，未证明各档额度相同。",
+   "url": "https://antigravity.google/docs/remote-agents/",
+   "check": "用不含私密数据的样例仓库提交一次测试，合上电脑再重开，记录云端完成时间与实际扣减额度。",
+   "handle": "_mohansolo",
+   "date": "2026-12-20T16:24:54+00:00",
+   "post": "https://x.com/_mohansolo/status/2134686491343569189"
+  },
+  {
+   "id": "2135110060615356871",
+   "title": "多语种转写，直播和录播差在哪",
+   "summary": "Mistral 发布 Voxtral 3.1。公开预览文档列明，离线转写覆盖 54 种语言，实时转写覆盖 46 种语言和方言，两者不能共用一个覆盖数字。",
+   "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+   "check": "取同一段中英混杂的公开访谈，分别走实时和离线转写，手工标出姓名错字、数字错误及首次出字延迟。",
+   "handle": "MistralAI",
+   "date": "2026-12-21T20:28:01+00:00",
+   "post": "https://x.com/MistralAI/status/2135110060615356871"
+  },
+  {
+   "id": "2135111451014565979",
+   "title": "手机能指挥代理，任务在哪执行",
+   "summary": "谷歌宣布推出原生移动应用。文档确认 Android、iOS 和 iPadOS 可新建、跟踪和审批任务，不能据此推断模型在手机上运行。",
+   "url": "https://antigravity.google/docs/mobile/overview/",
+   "check": "从手机发起一个只读任务，核对工作区位置和执行日志，区分远程控制本机与云端代理。",
+   "handle": "Google",
+   "date": "2026-12-21T20:33:33+00:00",
+   "post": "https://x.com/Google/status/2135111451014565979"
+  },
+  {
+   "id": "2135022576888123876",
+   "title": "英伟达拟收购模型平台，谁在要求审查",
+   "summary": "沃伦在帖中担心英伟达控制模型分发入口。参议员联合声明确认已要求司法部审查，是否违法、是否阻止交易仍待监管结论。",
+   "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+   "check": "分别追踪参议员函件、司法部正式文件与双方交割公告，只有后两类材料可据实更新审查或交割状态。",
+   "handle": "SenWarren",
+   "date": "2026-12-21T14:40:23+00:00",
+   "post": "https://x.com/SenWarren/status/2135022576888123876"
+  },
+  {
+   "id": "2134741051776565532",
+   "title": "同一句需求，分两条代码路径做",
+   "summary": "Antigravity 官方帖介绍五项界面更新。文档确认可从已完成的对话轮次分叉，在独立 Git 工作树里尝试另一种实现。",
+   "url": "https://antigravity.google/docs/fork/",
+   "check": "从同一轮需求分叉两次，分别改同一个测试文件，再检查两份差异是否互不覆盖。",
+   "handle": "antigravity",
+   "date": "2026-12-20T20:01:42+00:00",
+   "post": "https://x.com/antigravity/status/2134741051776565532"
+  },
+  {
+   "id": "2133925491115704425",
+   "title": "推理快 2.6 倍，用的是什么机器",
+   "summary": "QVAC 称推理最高快 2.6 倍。团队原测用 8 张 B300、单并发、16K 输入，Grid 与 SGLang 分别为每秒 509 和 195 个令牌。",
+   "url": "https://qvac.tether.io/blog/introducing-qvac-grid",
+   "check": "对照原表把并发改为 64，分别记录每用户速度和整机吞吐倍率，勿将单流结果套到个人电脑上。",
+   "handle": "qvac",
+   "date": "2026-12-18T14:00:58+00:00",
+   "post": "https://x.com/qvac/status/2133925491115704425"
+  },
+  {
+   "id": "2134079869914902606",
+   "title": "视频连贯，等于理解了因果吗",
+   "summary": "DailyPapers 转述视频榜单。原论文另建 API World Bench，含 38 类、1,064 个场景，专测物理一致性、因果响应和反事实行为。",
+   "url": "https://arxiv.org/abs/2612.22396",
+   "check": "从项目样例选同一初始画面、只改变一次干预的两段视频，盲评物体变化是否符合预定因果关系。",
+   "handle": "HuggingPapers",
+   "date": "2026-12-19T00:14:24+00:00",
+   "post": "https://x.com/HuggingPapers/status/2134079869914902606"
+  }
+ ],
+ "triage": {
+  "stamp": "2026-12-23T02:39:20+08:00",
+  "items": [
+   {
+    "url": "https://arxiv.org/abs/2612.29759",
+    "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+    "kind": "论文",
+    "date": "2026-12-21T13:00:00+08:00",
+    "source": "arXiv · cs.AI",
+    "score": 0.5628049373626709,
+    "topic": "audit",
+    "rank": 1,
+    "grade": 0,
+    "reason": "推理时计算方法，标题没有财报核验。"
+   },
+   {
+    "url": "https://github.com/algorithmicsuperintelligence/openevolve/commit/4803109dc02f1521450fc4ef30cfd8a4f270c782",
+    "title": "feat: report token usage by source (proposal, evaluator, novelty) (#690)",
+    "kind": "提交",
+    "date": "2026-12-21T08:36:08+08:00",
+    "source": "GitHub · algorithmicsuperintelligence/openevolve",
+    "score": 0.5559673309326172,
+    "topic": "audit",
+    "rank": 2,
+    "grade": 0,
+    "reason": "统计令牌消耗，缺少财报和原始表格。"
+   },
+   {
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "kind": "博客",
+    "date": "2026-12-18T08:00:00+08:00",
+    "source": "OpenAI · 官方动态",
+    "score": 0.537760317325592,
+    "topic": "audit",
+    "rank": 3,
+    "grade": 1,
+    "reason": "有财富管理应用背景，仍需查是否验证财报数字。"
+   },
+   {
+    "url": "https://huggingface.co/papers/2612.35038",
+    "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+    "kind": "论文",
+    "date": "2026-12-21",
+    "source": "Hugging Face · 每日论文",
+    "score": 0.5768879652023315,
+    "topic": "quant",
+    "rank": 1,
+    "grade": 0,
+    "reason": "具身智能的科学实验，缺少金融预测。"
+   },
+   {
+    "url": "https://arxiv.org/abs/2612.29759",
+    "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+    "kind": "论文",
+    "date": "2026-12-21T13:00:00+08:00",
+    "source": "arXiv · cs.AI",
+    "score": 0.5743204355239868,
+    "topic": "quant",
+    "rank": 2,
+    "grade": 0,
+    "reason": "通用推理方法，无样本外验证线索。"
+   },
+   {
+    "url": "https://huggingface.co/papers/2612.31059",
+    "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+    "kind": "论文",
+    "date": "2026-12-18",
+    "source": "Hugging Face · 每日论文",
+    "score": 0.5729241371154785,
+    "topic": "quant",
+    "rank": 3,
+    "grade": 0,
+    "reason": "具身视频世界模型，无交易时间序列。"
+   },
+   {
+    "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+    "kind": "社区",
+    "date": "2026-12-22T03:58:55+08:00",
+    "source": "Latent Space",
+    "score": 0.5508496761322021,
+    "topic": "capex",
+    "rank": 1,
+    "grade": 0,
+    "reason": "创业孵化访谈，未指向算力租金和资本开支。"
+   },
+   {
+    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "kind": "博客",
+    "date": "2026-12-09T00:12:03+08:00",
+    "source": "NVIDIA · 官方博客",
+    "score": 0.5405896902084351,
+    "topic": "capex",
+    "rank": 2,
+    "grade": 1,
+    "reason": "可以追踪下游算力用途，标题无法证实租价变化。"
+   },
+   {
+    "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+    "title": "A Framework for Anonymizing Unstructured Data",
+    "kind": "博客",
+    "date": "2026-12-17T08:30:37+08:00",
+    "source": "Meta · 工程",
+    "score": 0.5346952676773071,
+    "topic": "capex",
+    "rank": 3,
+    "grade": 0,
+    "reason": "非结构化数据匿名化，未涉及资本开支。"
+   },
+   {
+    "url": "https://github.com/ggml-org/llama.cpp/pull/35570",
+    "title": "server : expose cache and slot capability fields in /props",
+    "kind": "PR",
+    "date": "2026-12-23T01:52:32+08:00",
+    "source": "GitHub · ggml-org/llama.cpp",
+    "score": 0.6313115358352661,
+    "topic": "budget",
+    "rank": 1,
+    "grade": 1,
+    "reason": "服务端缓存配置可能用于记录实验环境，未见显存实测。"
+   },
+   {
+    "url": "https://github.com/ggml-org/llama.cpp/issues/35366",
+    "title": "Misc. bug: llama-server crashes when generating image embeddings with N-gram speculation",
+    "kind": "议题",
+    "date": "2026-12-21T14:51:14+08:00",
+    "source": "GitHub · ggml-org/llama.cpp",
+    "score": 0.6239107847213745,
+    "topic": "budget",
+    "rank": 2,
+    "grade": 1,
+    "reason": "本地推理稳定性案例，不足以比较量化成本。"
+   },
+   {
+    "url": "https://github.com/ggml-org/llama.cpp/issues/35420",
+    "title": "[Bug] ggml_ssm_scan: unvalidated ids tensor reads out-of-bounds state memory (silent garbage / SIGSEGV), and B/C with ne[1]==0 crashes the CPU kernel at its own nh % n_group guard (SIGFPE)",
+    "kind": "议题",
+    "date": "2026-12-21T22:20:59+08:00",
+    "source": "GitHub · ggml-org/llama.cpp",
+    "score": 0.5986446142196655,
+    "topic": "budget",
+    "rank": 3,
+    "grade": 0,
+    "reason": "属于异常处理，未比较峰值显存或延迟。"
+   },
+   {
+    "url": "https://news.ycombinator.com/item?id=51007922",
+    "title": "Engram-cortex – Graph-native agent memory recall is association, not similarity",
+    "kind": "社区",
+    "date": "2026-12-22T23:18:45+08:00",
+    "source": "Hacker News · Agent",
+    "score": 0.6980060338973999,
+    "topic": "memory",
+    "rank": 1,
+    "grade": 1,
+    "reason": "关联式记忆召回与主题接近，需要另查更新后的保留率。"
+   },
+   {
+    "url": "https://news.ycombinator.com/item?id=51007512",
+    "title": "Show HN: Steroid CLI – Local memory over your project's agent chats and diffs",
+    "kind": "社区",
+    "date": "2026-12-22T22:51:05+08:00",
+    "source": "Hacker News · Agent",
+    "score": 0.6956045031547546,
+    "topic": "memory",
+    "rank": 2,
+    "grade": 1,
+    "reason": "可作本地记忆实验对象，尚无误删测试。"
+   },
+   {
+    "url": "https://github.com/AML-memory/agent-memory-leaderboard/issues/35",
+    "title": "Benchmark proposal for Textual Memory: Years Later (three-year customer histories)",
+    "kind": "议题",
+    "date": "2026-12-07T15:10:34+08:00",
+    "source": "GitHub · AML-memory/agent-memory-leaderboard",
+    "score": 0.6883544325828552,
+    "topic": "memory",
+    "rank": 3,
+    "grade": 2,
+    "reason": "标题明确提出三年客户历史的记忆评测，值得优先检查任务设计。"
+   },
+   {
+    "url": "https://huggingface.co/papers/2612.27680",
+    "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+    "kind": "论文",
+    "date": "2026-11-15",
+    "source": "Hugging Face · 每日论文",
+    "score": 0.6490690112113953,
+    "topic": "science",
+    "rank": 1,
+    "grade": 1,
+    "reason": "降低智能体反思的开销，与等预算评测有关。"
+   },
+   {
+    "url": "https://arxiv.org/abs/2612.31562",
+    "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+    "kind": "论文",
+    "date": "2026-12-22T13:00:00+08:00",
+    "source": "arXiv · cs.AI",
+    "score": 0.6414952278137207,
+    "topic": "science",
+    "rank": 2,
+    "grade": 0,
+    "reason": "冲突模拟评测，未涉及科研实验预算。"
+   },
+   {
+    "url": "https://github.com/karpathy/autoresearch/issues/663",
+    "title": "What if we integrate exprimentation tools like MLFlow etc for efficient experiment tracking?",
+    "kind": "议题",
+    "date": "2026-12-15T17:22:14+08:00",
+    "source": "GitHub · karpathy/autoresearch",
+    "score": 0.6382694244384766,
+    "topic": "science",
+    "rank": 3,
+    "grade": 1,
+    "reason": "实验跟踪工具有助于记录试验次数，仍缺对照结果。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=xOnMYhcaa7Y",
+    "title": "Higgs Avatar: Real-Time Conversational AI Avatars",
+    "kind": "视频",
+    "date": "2026-05-15T04:39:08+08:00",
+    "source": "李沐 · YouTube",
+    "score": 0.6665364503860474,
+    "topic": "voice",
+    "rank": 1,
+    "grade": 1,
+    "reason": "实时对话产品，须另查打断后的停止延迟。"
+   },
+   {
+    "url": "https://latent.space/p/langchain-agents",
+    "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+    "kind": "播客",
+    "date": "2026-12-17T22:07:52+08:00",
+    "source": "Latent Space · 播客",
+    "score": 0.6412211656570435,
+    "topic": "voice",
+    "rank": 2,
+    "grade": 0,
+    "reason": "泛智能体工程讨论，缺少语音交互指向。"
+   },
+   {
+    "url": "https://www.boson.ai/blog/realtime-avatar-bench",
+    "title": "Realtime Avatar Bench: lip sync, video and interaction, side by side",
+    "kind": "博客",
+    "date": "2026-12-17",
+    "source": "Boson AI · 研究博客",
+    "score": 0.6248767375946045,
+    "topic": "voice",
+    "rank": 3,
+    "grade": 1,
+    "reason": "可借鉴互动测量，需要确认是否包含中断指标。"
+   }
+  ]
+ },
+ "currentVideos": [
+  {
+   "topic": "capex",
+   "date": "2026-12-22",
+   "name": "Jensen Huang · No Priors",
+   "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+   "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+   "cue": "听的时候把管理层的判断与有金额和日期的披露分开记录。"
+  },
+  {
+   "topic": "science",
+   "date": "2026-12-23",
+   "name": "Sergey Levine · Dwarkesh Patel",
+   "title": "Are the big labs about to eat robotics?",
+   "url": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
+   "cue": "如果实验进入真实世界，机器人可用时长和失败重试该如何计入预算？",
+   "related": "https://www.dwarkesh.com/p/sergey-levine-2"
+  }
+ ]
+}

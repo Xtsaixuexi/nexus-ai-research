@@ -1,0 +1,457 @@
+[
+ {
+  "person": "Gina Raimondo",
+  "show": "TED 演讲 · A plan to stop AI from automating our decline",
+  "date": "2026-04-17",
+  "url": "https://www.youtube.com/watch?v=9g6t1ql67ic",
+  "source": "https://www.ted.com/talks/gina_raimondo_a_plan_to_stop_ai_from_automating_our_decline?view=transcript",
+  "start": 218,
+  "end": 226,
+  "en": "Every one of you know, a job is more than a paycheck. It's dignity, it's purpose, it's pride. Without purposeful work, a society unravels.",
+  "zh": "大家都知道，工作给人的远不止薪水，还有尊严、目标和自豪感。如果人们找不到工作的意义，社会就会瓦解。",
+  "theme": "当工作不只是一份薪水",
+  "anchor": "TED 演讲官方英文字幕 03:37.314 至下一条字幕 03:48.291。连续摘录。日期为 YouTube 发布日，画面需按视频复核。",
+  "focus": 216,
+  "key": "P02h",
+  "keep": true,
+  "source_start": 217,
+  "source_end": 229,
+  "frames": [
+   {
+    "jpg": "P02_0.jpg",
+    "at": 220.73,
+    "stop": 220.84,
+    "width": 640
+   },
+   {
+    "jpg": "P02_1.jpg",
+    "at": 222.22,
+    "stop": 222.28,
+    "width": 640
+   },
+   {
+    "jpg": "P02_2.jpg",
+    "at": 223.81,
+    "stop": 223.91,
+    "width": 640
+   },
+   {
+    "jpg": "P02_3.jpg",
+    "at": 225.4,
+    "stop": 225.53,
+    "width": 640
+   },
+   {
+    "jpg": "P02_4.jpg",
+    "at": 227.05,
+    "stop": 227.13,
+    "width": 640
+   },
+   {
+    "jpg": "P02_5.jpg",
+    "at": 228.58,
+    "stop": 228.62,
+    "width": 640
+   },
+   {
+    "jpg": "P02_6.jpg",
+    "at": 230.12,
+    "stop": 230.21,
+    "width": 640
+   }
+  ],
+  "title": "A Plan to Stop AI from Automating Our Decline | Gina Raimondo | TED - YouTube",
+  "duration": 951.501,
+  "cues": 122,
+  "align": {
+   "cost": 0,
+   "total": 24,
+   "cue": 218,
+   "begin": 219.96,
+   "end": 230.75,
+   "match": "every one of you know a job is more than a paycheck its dignity its purpose its pride without purposeful work a society unravels"
+  },
+  "override": true,
+  "times": [
+   220.2,
+   221.82,
+   223.91,
+   225.24,
+   226.44,
+   228.1,
+   229.1,
+   229.48,
+   229.83,
+   230.26,
+   230.65
+  ]
+ },
+ {
+  "person": "Michael Levin",
+  "show": "Lex Fridman Podcast #486",
+  "date": "2025-11-30",
+  "url": "https://www.youtube.com/watch?v=Qp0rCU49lMs",
+  "source": "https://lexfridman.com/michael-levin-2-transcript/",
+  "start": 11661,
+  "end": 11669,
+  "en": "But in the long run, the process of discovering it yourself, how much of that are we willing to give up?",
+  "zh": "但从长远看，亲自探索、自己发现的这个过程，我们愿意放弃多少？",
+  "theme": "自己发现答案的价值",
+  "anchor": "官网转写 03:14:14–03:14:52 的受访者段落。原句约 03:14:22–03:14:28，按词序估计，非逐词时间。谈直接得到答案与亲自走过弯路之间的取舍。",
+  "focus": 11659,
+  "key": "W06h",
+  "keep": true,
+  "source_start": 11654,
+  "source_end": 11692,
+  "frames": [
+   {
+    "jpg": "W06_0.jpg",
+    "at": 11662.52,
+    "stop": 11662.64,
+    "width": 640
+   },
+   {
+    "jpg": "W06_1.jpg",
+    "at": 11663.71,
+    "stop": 11663.8,
+    "width": 640
+   },
+   {
+    "jpg": "W06_2.jpg",
+    "at": 11664.84,
+    "stop": 11664.92,
+    "width": 640
+   },
+   {
+    "jpg": "W06_3.jpg",
+    "at": 11666.02,
+    "stop": 11666.14,
+    "width": 640
+   },
+   {
+    "jpg": "W06_4.jpg",
+    "at": 11667.23,
+    "stop": 11667.33,
+    "width": 640
+   },
+   {
+    "jpg": "W06_5.jpg",
+    "at": 11668.36,
+    "stop": 11668.44,
+    "width": 640
+   },
+   {
+    "jpg": "W06_6.jpg",
+    "at": 11669.53,
+    "stop": 11669.62,
+    "width": 640
+   }
+  ],
+  "title": "Michael Levin: Hidden Reality of Alien Intelligence & Biological Life | Lex Fridman Podcast #486 - YouTube",
+  "duration": 11888.521,
+  "cues": 1477,
+  "align": {
+   "cost": 0,
+   "total": 21,
+   "cue": 11662,
+   "begin": 11662,
+   "end": 11670,
+   "match": "but in the long run the process of discovering it yourself how much of that are we willing to give up"
+  },
+  "override": true
+ },
+ {
+  "person": "Demis Hassabis",
+  "show": "Lex Fridman Podcast #475",
+  "date": "2025-07-23",
+  "url": "https://www.youtube.com/watch?v=-HzgcbRXUK8",
+  "source": "https://lexfridman.com/demis-hassabis-2-transcript/",
+  "start": 5758,
+  "end": 5766,
+  "en": "I think winning is the wrong way to look at it given how important and consequential what it is we’re building.",
+  "zh": "我们正在做的事如此重要，影响如此深远。我认为，用输赢来看它，角度就错了。",
+  "theme": "做 AI，怎样看待输赢",
+  "anchor": "官网转写 01:35:56–01:36:43 的受访者段落。原句约 01:35:58–01:36:05，按词序估计，非逐词时间。回答 DeepMind 胜算有多大，谈及人工通用智能。",
+  "focus": 5756,
+  "key": "W02h",
+  "keep": true,
+  "source_start": 5756,
+  "source_end": 5803,
+  "frames": [
+   {
+    "jpg": "W02_1.jpg",
+    "at": 5760.45,
+    "stop": 5760.6,
+    "width": 640
+   },
+   {
+    "jpg": "W02_2.jpg",
+    "at": 5761.12,
+    "stop": 5761.21,
+    "width": 640
+   },
+   {
+    "jpg": "W02_3.jpg",
+    "at": 5761.79,
+    "stop": 5761.88,
+    "width": 640
+   },
+   {
+    "jpg": "W02_4.jpg",
+    "at": 5762.43,
+    "stop": 5762.51,
+    "width": 640
+   },
+   {
+    "jpg": "W02_5.jpg",
+    "at": 5763.09,
+    "stop": 5763.21,
+    "width": 640
+   },
+   {
+    "jpg": "W02_6.jpg",
+    "at": 5763.78,
+    "stop": 5763.85,
+    "width": 640
+   }
+  ],
+  "title": "Demis Hassabis: Future of AI, Simulating Reality, Physics and Video Games | Lex Fridman Podcast #475 - YouTube",
+  "duration": 8894.121,
+  "cues": 1342,
+  "align": {
+   "cost": 0,
+   "total": 21,
+   "cue": 5758,
+   "begin": 5759.5,
+   "end": 5764,
+   "match": "i think winning is the wrong way to look at it given how important and consequential what it is were building"
+  },
+  "override": true
+ },
+ {
+  "person": "Jensen Huang",
+  "show": "Lex Fridman Podcast #494",
+  "date": "2026-03-23",
+  "url": "https://www.youtube.com/watch?v=vif8NQcjVf0",
+  "source": "https://lexfridman.com/jensen-huang-transcript/",
+  "start": 8127,
+  "end": 8135,
+  "en": "And our life experience, our tolerance for pain, our determination, those are different words than intelligence.",
+  "zh": "我们的人生阅历、承受痛苦的能力、我们的决心，都和智力是不同的概念。",
+  "theme": "智力之外的能力",
+  "anchor": "官网转写 02:15:15–02:15:50 的受访者段落。原句约 02:15:27–02:15:34，按词序估计，非逐词时间。黄仁勋区分智力和其他让人走得长远的品质。",
+  "focus": 8126,
+  "key": "W03h",
+  "keep": true,
+  "source_start": 8115,
+  "source_end": 8150,
+  "frames": [
+   {
+    "jpg": "W03_0.jpg",
+    "at": 8130.12,
+    "stop": 8130.21,
+    "width": 640
+   },
+   {
+    "jpg": "W03_1.jpg",
+    "at": 8131.5,
+    "stop": 8131.56,
+    "width": 640
+   },
+   {
+    "jpg": "W03_2.jpg",
+    "at": 8132.92,
+    "stop": 8133.01,
+    "width": 640
+   },
+   {
+    "jpg": "W03_3.jpg",
+    "at": 8134.27,
+    "stop": 8134.37,
+    "width": 640
+   },
+   {
+    "jpg": "W03_4.jpg",
+    "at": 8135.73,
+    "stop": 8135.88,
+    "width": 640
+   },
+   {
+    "jpg": "W03_5.jpg",
+    "at": 8137.09,
+    "stop": 8137.17,
+    "width": 640
+   },
+   {
+    "jpg": "W03_6.jpg",
+    "at": 8138.44,
+    "stop": 8138.59,
+    "width": 640
+   }
+  ],
+  "title": "Jensen Huang: NVIDIA - The $4 Trillion Company & the AI Revolution | Lex Fridman Podcast #494 - YouTube",
+  "duration": 8758.381,
+  "cues": 1033,
+  "align": {
+   "cost": 2,
+   "total": 16,
+   "cue": 8129,
+   "begin": 8129.53,
+   "end": 8139,
+   "match": "and our life experience our tolerance for pain our determination those are those are different words than intelligence"
+  },
+  "override": true
+ },
+ {
+  "person": "Jeff Bezos",
+  "show": "Lex Fridman Podcast #405",
+  "date": "2023-12-14",
+  "url": "https://www.youtube.com/watch?v=DcWqzZ3I2cY",
+  "source": "https://lexfridman.com/jeff-bezos-transcript/",
+  "start": 7682,
+  "end": 7689,
+  "en": "You can literally solve problems if you think long-term, that are impossible to solve if you think short-term.",
+  "zh": "有些问题，眼光只放在短期就无解。把时间拉长，你真的能解决它们。",
+  "theme": "把时间拉长",
+  "anchor": "官网转写 02:07:56–02:08:52 的受访者段落。原句约 02:08:02–02:08:09，按词序估计，非逐词时间。贝索斯谈万年钟和长期思考。",
+  "focus": 7679,
+  "key": "W04h",
+  "keep": true,
+  "source_start": 7676,
+  "source_end": 7732,
+  "frames": [
+   {
+    "jpg": "W04_0.jpg",
+    "at": 7682.57,
+    "stop": 7682.78,
+    "width": 854
+   },
+   {
+    "jpg": "W04_1.jpg",
+    "at": 7683.45,
+    "stop": 7683.49,
+    "width": 854
+   },
+   {
+    "jpg": "W04_2.jpg",
+    "at": 7684.48,
+    "stop": 7684.52,
+    "width": 854
+   },
+   {
+    "jpg": "W04_3.jpg",
+    "at": 7685.52,
+    "stop": 7685.58,
+    "width": 854
+   },
+   {
+    "jpg": "W04_4.jpg",
+    "at": 7686.57,
+    "stop": 7686.76,
+    "width": 854
+   },
+   {
+    "jpg": "W04_5.jpg",
+    "at": 7687.57,
+    "stop": 7687.7,
+    "width": 854
+   },
+   {
+    "jpg": "W04_6.jpg",
+    "at": 7688.69,
+    "stop": 7688.88,
+    "width": 854
+   }
+  ],
+  "title": "Jeff Bezos: Amazon and Blue Origin | Lex Fridman Podcast #405 - YouTube",
+  "duration": 7891.661,
+  "cues": 1153,
+  "align": {
+   "cost": 0,
+   "total": 20,
+   "cue": 7682,
+   "begin": 7682,
+   "end": 7689,
+   "match": "you can literally solve problems if you think long term that are impossible to solve if you think short term"
+  },
+  "override": true
+ },
+ {
+  "key": "X01h",
+  "person": "Jensen Huang",
+  "show": "Stanford SIEPR Economic Summit",
+  "date": "2024-03-07",
+  "url": "https://www.youtube.com/watch?v=cEg8cOx7UZk",
+  "source": "https://www.youtube.com/watch?v=cEg8cOx7UZk",
+  "focus": 2275,
+  "start": 2281,
+  "end": 2287.84,
+  "en": "Greatness is not intelligence. Greatness comes from character. And character isn’t formed out of smart people. It’s formed out of people who suffered.",
+  "frames": [
+   {
+    "jpg": "X01_0.jpg",
+    "at": 2281.02,
+    "stop": 2281.07,
+    "width": 854
+   },
+   {
+    "jpg": "X01_1.jpg",
+    "at": 2282.01,
+    "stop": 2282.08,
+    "width": 854
+   },
+   {
+    "jpg": "X01_2.jpg",
+    "at": 2282.92,
+    "stop": 2282.96,
+    "width": 854
+   },
+   {
+    "jpg": "X01_3.jpg",
+    "at": 2284.16,
+    "stop": 2284.19,
+    "width": 854
+   },
+   {
+    "jpg": "X01_4.jpg",
+    "at": 2285.03,
+    "stop": 2285.1,
+    "width": 854
+   },
+   {
+    "jpg": "X01_5.jpg",
+    "at": 2286.42,
+    "stop": 2286.48,
+    "width": 854
+   },
+   {
+    "jpg": "X01_6.jpg",
+    "at": 2287.31,
+    "stop": 2287.38,
+    "width": 854
+   }
+  ],
+  "title": "Keynote by NVIDIA CEO Jensen Huang at 2024 SIEPR Economic Summit - YouTube",
+  "duration": 3320.801,
+  "cues": 420,
+  "align": {
+   "cost": 4,
+   "total": 23,
+   "cue": 2273,
+   "begin": 2278.63,
+   "end": 2287.84,
+   "match": "greatness is not intelligence as you know greatness comes from character and character isnt isnt formed out of smart people its formed out of people who suffered"
+  },
+  "override": true,
+  "keep": true,
+  "times": [
+   2281,
+   2281.95,
+   2282.91,
+   2284.1,
+   2285,
+   2286.41,
+   2287.29
+  ]
+ }
+]

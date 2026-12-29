@@ -1,0 +1,334 @@
+[
+ {
+  "person": "Fei-Fei Li",
+  "show": "TED 演讲 · With spatial intelligence, AI will understand the real world",
+  "date": "2024-05-16",
+  "url": "https://www.youtube.com/watch?v=y8NtMZ7VGmU",
+  "source": "https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world?view=transcript",
+  "start": 851,
+  "end": 859,
+  "en": "It requires all of us to take thoughtful steps and develop technologies that always put humans in the center.",
+  "zh": "这需要我们每个人都慎重行事，开发始终以人为本的技术。",
+  "theme": "谁来决定技术走向",
+  "anchor": "TED 演讲官方英文字幕 14:10.929 至下一条字幕 14:20.272。连续摘录。日期为 YouTube 发布日，画面需按视频复核。",
+  "focus": 850,
+  "key": "G06a",
+  "keep": true,
+  "source_start": 850,
+  "source_end": 861,
+  "frames": [
+   {
+    "jpg": "G06_1.jpg",
+    "at": 855.87,
+    "stop": 855.91,
+    "width": 640
+   },
+   {
+    "jpg": "G06_2.jpg",
+    "at": 857.19,
+    "stop": 857.22,
+    "width": 640
+   },
+   {
+    "jpg": "G06_3.jpg",
+    "at": 858.51,
+    "stop": 858.55,
+    "width": 640
+   },
+   {
+    "jpg": "G06_4.jpg",
+    "at": 859.83,
+    "stop": 859.86,
+    "width": 640
+   },
+   {
+    "jpg": "G06_5.jpg",
+    "at": 861.15,
+    "stop": 861.2,
+    "width": 640
+   },
+   {
+    "jpg": "G06_6.jpg",
+    "at": 862.47,
+    "stop": 862.61,
+    "width": 640
+   }
+  ],
+  "title": "With Spatial Intelligence, AI Will Understand the Real World | Fei-Fei Li | TED - YouTube",
+  "duration": 911.741,
+  "cues": 115,
+  "align": {
+   "cost": 0,
+   "total": 19,
+   "cue": 854,
+   "begin": 854,
+   "end": 863,
+   "match": "it requires all of us to take thoughtful steps and develop technologies that always put humans in the center"
+  },
+  "times": [
+   855,
+   855.9,
+   856.33,
+   857.09,
+   857.72,
+   858.1,
+   859.21,
+   860.27,
+   861.62
+  ],
+  "override": true
+ },
+ {
+  "person": "Esther Perel",
+  "show": "TED Intersections 对谈 · Why the future is human ... plus AI",
+  "date": "2026-10-06",
+  "url": "https://www.youtube.com/watch?v=oyRxhiAC9u8",
+  "source": "https://www.ted.com/talks/sal_khan_and_esther_perel_why_the_future_is_human_plus_ai?view=transcript",
+  "start": 975.44,
+  "end": 985,
+  "en": "I think that we, at this moment, are optimizing intimacy into something that is manageable, measurable and disposable.",
+  "zh": "我想，我们此刻正把亲密关系「优化」成一种能管理、能衡量、也能随手丢弃的东西。",
+  "theme": "当亲密关系也被优化",
+  "anchor": "TED Intersections 对谈官方英文字幕 16:15.095 至下一条字幕 16:25.772。连续摘录。YouTube 标题为 Why We’re Optimizing the Wrong Things，与 Sal Khan 对谈，摘自 Esther Perel 谈爱与 AI 的回答。日期为 YouTube 发布日，画面需按视频复核。",
+  "focus": 970,
+  "key": "P01a",
+  "keep": true,
+  "source_start": 975,
+  "source_end": 986,
+  "frames": [
+   {
+    "jpg": "P01_0.jpg",
+    "at": 976.03,
+    "stop": 976.61,
+    "width": 1280
+   },
+   {
+    "jpg": "P01_1.jpg",
+    "at": 977.43,
+    "stop": 977.49,
+    "width": 1280
+   },
+   {
+    "jpg": "P01_2.jpg",
+    "at": 978.84,
+    "stop": 978.91,
+    "width": 1280
+   },
+   {
+    "jpg": "P01_3.jpg",
+    "at": 980.23,
+    "stop": 980.29,
+    "width": 1280
+   },
+   {
+    "jpg": "P01_4.jpg",
+    "at": 981.63,
+    "stop": 981.69,
+    "width": 1280
+   },
+   {
+    "jpg": "P01_5.jpg",
+    "at": 983.03,
+    "stop": 983.09,
+    "width": 1280
+   },
+   {
+    "jpg": "P01_6.jpg",
+    "at": 984.45,
+    "stop": 984.48,
+    "width": 1280
+   }
+  ],
+  "title": "Why We’re Optimizing the Wrong Things | Esther Perel and Sal Khan | TED Intersections - YouTube",
+  "duration": 1247.441,
+  "cues": 181,
+  "align": {
+   "cost": 0,
+   "total": 18,
+   "cue": 971,
+   "begin": 975.44,
+   "end": 985,
+   "match": "i think that we at this moment are optimizing intimacy into something that is manageable measurable and disposable"
+  },
+  "override": true,
+  "times": [
+   975.5,
+   975.86,
+   976.3,
+   976.7,
+   977,
+   977.55,
+   977.98,
+   978.3,
+   978.67
+  ]
+ },
+ {
+  "person": "Sal Khan",
+  "show": "TED 演讲 · How AI could save (not destroy) education",
+  "date": "2023-05-01",
+  "url": "https://www.youtube.com/watch?v=hJP5GqnTrNo",
+  "source": "https://www.ted.com/talks/sal_khan_how_ai_could_save_not_destroy_education?view=transcript",
+  "start": 915,
+  "end": 923,
+  "en": "perhaps the most poetic use case is if AI, artificial intelligence, can be used to enhance HI, human intelligence, human potential and human purpose.",
+  "zh": "也许，人工智能最有诗意的用途，是增进人的智慧，激发人的潜能，让人更清楚自己为何努力。",
+  "theme": "教育与人的潜能",
+  "anchor": "TED 演讲官方英文字幕 15:13.784 至下一条字幕 15:26.088。略去句首的 and，其余连续摘录。日期为 YouTube 发布日，画面需按视频复核。",
+  "focus": 913,
+  "key": "G07a",
+  "keep": true,
+  "source_start": 913,
+  "source_end": 927,
+  "frames": [
+   {
+    "jpg": "G07_0.jpg",
+    "at": 918.25,
+    "stop": 918.39,
+    "width": 640
+   },
+   {
+    "jpg": "G07_1.jpg",
+    "at": 919.88,
+    "stop": 919.94,
+    "width": 640
+   },
+   {
+    "jpg": "G07_2.jpg",
+    "at": 921.64,
+    "stop": 921.9,
+    "width": 640
+   },
+   {
+    "jpg": "G07_3.jpg",
+    "at": 923.27,
+    "stop": 923.35,
+    "width": 640
+   },
+   {
+    "jpg": "G07_4.jpg",
+    "at": 924.94,
+    "stop": 925.01,
+    "width": 640
+   },
+   {
+    "jpg": "G07_5.jpg",
+    "at": 926.63,
+    "stop": 926.68,
+    "width": 640
+   },
+   {
+    "jpg": "G07_6.jpg",
+    "at": 928.32,
+    "stop": 928.37,
+    "width": 640
+   }
+  ],
+  "title": "How AI Could Save (Not Destroy) Education | Sal Khan | TED - YouTube",
+  "duration": 936.941,
+  "cues": 132,
+  "align": {
+   "cost": 0,
+   "total": 24,
+   "cue": 917,
+   "begin": 917.48,
+   "end": 929,
+   "match": "perhaps the most poetic use case is if ai artificial intelligence can be used to enhance hi human intelligence human potential and human purpose"
+  },
+  "times": [
+   918.05,
+   919.88,
+   921.64,
+   923.1,
+   924.8,
+   926.55,
+   928.12
+  ],
+  "override": true
+ },
+ {
+  "person": "Vinciane Beauchene",
+  "show": "TED 演讲 · Will AI take your job in the next 10 years? Wrong question",
+  "date": "2026-03-22",
+  "url": "https://www.youtube.com/watch?v=lX2V8p-hByE",
+  "source": "https://www.ted.com/talks/vinciane_beauchene_will_ai_take_your_job_in_the_next_10_years_wrong_question?view=transcript",
+  "start": 390,
+  "end": 398,
+  "en": "And we need to stop asking what AI can't do and focus on where humans make a difference and why.",
+  "zh": "别再追问人工智能做不到什么了。我们得去看，人在哪些地方能带来改变，为什么能做到。",
+  "theme": "人的价值在哪里",
+  "anchor": "TED 演讲官方英文字幕 06:29.716 至下一条字幕 06:40.276。连续摘录。日期为 YouTube 发布日，画面需按视频复核。",
+  "focus": 388,
+  "key": "P03a",
+  "keep": true,
+  "source_start": 389,
+  "source_end": 401,
+  "frames": [
+   {
+    "jpg": "P03_0.jpg",
+    "at": 393.62,
+    "stop": 393.69,
+    "width": 640
+   },
+   {
+    "jpg": "P03_1.jpg",
+    "at": 395.08,
+    "stop": 395.11,
+    "width": 640
+   },
+   {
+    "jpg": "P03_2.jpg",
+    "at": 396.54,
+    "stop": 396.58,
+    "width": 640
+   },
+   {
+    "jpg": "P03_3.jpg",
+    "at": 398.06,
+    "stop": 398.19,
+    "width": 640
+   },
+   {
+    "jpg": "P03_4.jpg",
+    "at": 399.49,
+    "stop": 399.52,
+    "width": 640
+   },
+   {
+    "jpg": "P03_5.jpg",
+    "at": 400.94,
+    "stop": 400.98,
+    "width": 640
+   },
+   {
+    "jpg": "P03_6.jpg",
+    "at": 402.41,
+    "stop": 402.44,
+    "width": 640
+   }
+  ],
+  "title": "Will AI Take Your Job in the Next 10 Years? Wrong Question | Vinciane Beauchene | TED - YouTube",
+  "duration": 737.181,
+  "cues": 100,
+  "align": {
+   "cost": 0,
+   "total": 20,
+   "cue": 393,
+   "begin": 393,
+   "end": 403,
+   "match": "and we need to stop asking what ai cant do and focus on where humans make a difference and why"
+  },
+  "times": [
+   393.2,
+   394.2,
+   395.95,
+   396.89,
+   398.99,
+   400.5,
+   401,
+   402,
+   402.6
+  ],
+  "override": true
+ }
+]

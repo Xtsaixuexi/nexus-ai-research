@@ -1,0 +1,5501 @@
+{
+ "rows": [
+  {
+   "key": "N01",
+   "cn": "施一公",
+   "person": "Shi Yigong",
+   "year": 2026,
+   "occasion": "清华经管学院毕业典礼",
+   "source": "https://sem.tsinghua.edu.cn/info/1021/37971.htm",
+   "quote": "人生的容错率远高于我们的想象。",
+   "zh": "人生的容错率远高于我们的想象。",
+   "video": "",
+   "context": "他回顾人生中的选择，谈到人常常高估一次决定能造成的永久影响。",
+   "ask": "如果半年之后可以重选，你还会因为害怕选错而停在原地吗？",
+   "theme": "未来与选择",
+   "anchor": "人生的容错率",
+   "lang": "中文",
+   "level": "仅文字",
+   "num": "35",
+   "near": [
+    [
+     "W02",
+     0.6631
+    ],
+    [
+     "G04",
+     0.6407
+    ],
+    [
+     "W03",
+     0.6366
+    ]
+   ]
+  },
+  {
+   "key": "N02",
+   "cn": "许华哲",
+   "person": "Huazhe Xu",
+   "year": 2026,
+   "occasion": "清华电子系毕业典礼",
+   "source": "https://www.ee.tsinghua.edu.cn/info/1076/5278.htm",
+   "quote": "把自我放低一点，不要把注意力过度放在“别人怎么看我”上，反而能看见更大的世界。",
+   "zh": "把自我放低一点，不要把注意力过度放在“别人怎么看我”上，反而能看见更大的世界。",
+   "video": "",
+   "context": "他对学弟学妹说，有些事情即使没有人知道是谁做的，自己也觉得值得。",
+   "ask": "如果作品上不能署名，你最愿意留下哪个功能？",
+   "theme": "人生哲学",
+   "anchor": "把自我放低一点",
+   "lang": "中文",
+   "level": "仅文字",
+   "num": "36",
+   "near": [
+    [
+     "N17",
+     0.6499
+    ],
+    [
+     "W04",
+     0.6372
+    ],
+    [
+     "E01",
+     0.6207
+    ]
+   ]
+  },
+  {
+   "key": "N03",
+   "cn": "姚期智",
+   "person": "Andrew Yao",
+   "year": 2025,
+   "occasion": "上海科技大学信息学院毕业颁证仪式",
+   "source": "https://sist.shanghaitech.edu.cn/2025/0701/c2858a1112390/page.htm",
+   "quote": "要留时间给自己，独立思考。",
+   "zh": "要留时间给自己，独立思考。",
+   "video": "",
+   "context": "他担心，手机和互联网挤掉了专心读书和形成独立判断的时间。",
+   "ask": "打开搜索框之前，能不能先写下自己的第一个判断？",
+   "theme": "给年轻人的话",
+   "anchor": "要留时间给自己",
+   "lang": "中文",
+   "level": "仅文字",
+   "num": "37",
+   "near": [
+    [
+     "E01",
+     0.6849
+    ],
+    [
+     "N27",
+     0.6203
+    ],
+    [
+     "N20",
+     0.6143
+    ]
+   ]
+  },
+  {
+   "key": "N04",
+   "cn": "薛其坤",
+   "person": "Xue Qikun",
+   "year": 2025,
+   "occasion": "上海科技大学毕业典礼",
+   "source": "https://www.shanghaitech.edu.cn/2025/0628/c1001a1112291/page.htm",
+   "quote": "越是在竞争激烈的“社会磁场”中，越需要专注当下、排除干扰、减少内耗",
+   "zh": "越是在竞争激烈的“社会磁场”中，越需要专注当下、排除干扰、减少内耗",
+   "video": "",
+   "context": "他借自己研究的物理现象作比，鼓励毕业生把注意力转回要解决的问题。",
+   "ask": "这周你最嫉妒别人的那项成果，能不能拆成一个今晚做得完的小实验？",
+   "theme": "共鸣与鼓励",
+   "anchor": "社会磁场",
+   "lang": "中文",
+   "level": "仅文字",
+   "num": "38",
+   "near": [
+    [
+     "E06",
+     0.6333
+    ],
+    [
+     "E05",
+     0.6053
+    ],
+    [
+     "N22",
+     0.5867
+    ]
+   ]
+  },
+  {
+   "person": "Roger Federer",
+   "cn": "罗杰·费德勒",
+   "year": 2024,
+   "occasion": "达特茅斯学院毕业演讲",
+   "source": "https://home.dartmouth.edu/news/2024/06/2024-commencement-address-roger-federer",
+   "video": "https://www.youtube.com/watch?v=pqWUuYTcG-o",
+   "quote": "Even when I was just starting out, I knew that tennis could show me the world... but tennis could never be the world.",
+   "zh": "刚起步时我就知道，网球能带我看世界……可网球永远不能成为我的整个世界。",
+   "anchor": "could show",
+   "context": "他从职业网球谈到球场之外的生活，讲起自己去学校给孩子们画网球场的经历。",
+   "ask": "如果暂时拿掉你最自豪的身份，明天醒来，还有什么让你期待？",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "key": "N05",
+   "level": "同场视频",
+   "num": "39",
+   "near": [
+    [
+     "N17",
+     0.5705
+    ],
+    [
+     "N02",
+     0.5578
+    ],
+    [
+     "N31",
+     0.5197
+    ]
+   ]
+  },
+  {
+   "person": "Lisa Su",
+   "cn": "苏姿丰",
+   "year": 2026,
+   "occasion": "麻省理工学院全校毕业典礼",
+   "source": "https://news.mit.edu/2026/commencement-address-lisa-su-0528",
+   "video": "https://www.youtube.com/watch?v=vQMQjHv5pEM",
+   "quote": "And over time, you start believing you can solve problems that once felt impossible.",
+   "zh": "慢慢地，你开始相信，自己能解开那些曾经觉得根本无解的难题。",
+   "anchor": "solve problems that once felt impossible",
+   "context": "苏姿丰谈起学生时代在洁净室忙了好几周，测出的结果却完全出乎意料。",
+   "ask": "上一次你觉得自己肯定做不到时，是哪一点小小的进展让你改变了想法？",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "key": "N06",
+   "level": "同场视频",
+   "num": "40",
+   "near": [
+    [
+     "W04",
+     0.6397
+    ],
+    [
+     "N11",
+     0.6343
+    ],
+    [
+     "N22",
+     0.6138
+    ]
+   ]
+  },
+  {
+   "person": "Harrison Ford",
+   "cn": "哈里森·福特",
+   "year": 2026,
+   "occasion": "亚利桑那州立大学本科毕业演讲",
+   "source": "https://news.asu.edu/20260511-university-news-harrison-ford-asu-class-2026-your-time",
+   "video": "https://www.youtube.com/watch?v=NK5Y4YD0mOA",
+   "quote": "Passion gets you out of bed in the morning, but purpose allows you to sleep at night.",
+   "zh": "热情让你早上愿意起床，知道自己为何而做，才让你夜里睡得安稳。",
+   "anchor": "purpose allows you",
+   "context": "他讲起自己从靠木工活养家到演艺事业有了起色，仍在寻找工作之外的目标。校方刊载的是演讲节选。",
+   "ask": "最近哪件事让你一早就想动手，又有哪件事让你晚上终于踏实了？",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "key": "N07",
+   "level": "同场视频",
+   "num": "41",
+   "near": [
+    [
+     "N16",
+     0.6237
+    ],
+    [
+     "N18",
+     0.6112
+    ],
+    [
+     "N29",
+     0.581
+    ]
+   ]
+  },
+  {
+   "person": "Katalin Karikó",
+   "cn": "卡塔琳·卡里科",
+   "year": 2026,
+   "occasion": "约翰斯·霍普金斯大学毕业典礼",
+   "source": "https://hub.jhu.edu/2026/05/21/commencement-2026-katalin-kariko-remarks/",
+   "video": "https://www.youtube.com/watch?v=f9pwx0gE514",
+   "quote": "I am telling you that without all those setbacks, I wouldn't stand in front of you today.",
+   "zh": "我想告诉你们，若没有那些挫折，今天我就不会站在你们面前。",
+   "anchor": "without all those setbacks",
+   "context": "卡里科回忆自己几次失去工作后，都把力气用在想清楚下一步能做什么。",
+   "ask": "最近一次计划落空后，哪件事还由你做主，今天就能动手？",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "key": "N08",
+   "level": "同场视频",
+   "num": "42",
+   "near": [
+    [
+     "F07",
+     0.5854
+    ],
+    [
+     "N25",
+     0.585
+    ],
+    [
+     "E08",
+     0.5662
+    ]
+   ]
+  },
+  {
+   "person": "Rachel Dratch",
+   "cn": "蕾切尔·德拉彻",
+   "year": 2026,
+   "occasion": "达特茅斯学院毕业演讲",
+   "source": "https://home.dartmouth.edu/news/2026/06/commencement-address-rachel-dratch",
+   "video": "https://www.youtube.com/watch?v=3_Lwkci6e9c",
+   "quote": "And maybe like me with grad school, that “no” can be a magical guardrail pointing you to a “yes” you hadn’t even thought of!",
+   "zh": "也许就像我申请研究生时那样，那声“不”会化成一道神奇的护栏，把你引向一个从没想过的“可以”。",
+   "anchor": "guardrail",
+   "context": "她拿自己申请研究生被拒的经历，讲一句拒绝怎样让人重新看见别的去处。",
+   "ask": "后来让你觉得庆幸的那次拒绝，给哪条路腾出了地方？",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "key": "N09",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N33",
+     0.5582
+    ],
+    [
+     "E05",
+     0.5249
+    ],
+    [
+     "N02",
+     0.5204
+    ]
+   ]
+  },
+  {
+   "person": "Xochitl Gonzalez",
+   "cn": "索奇特尔·冈萨雷斯",
+   "year": 2026,
+   "occasion": "布朗大学毕业祝福典礼演讲",
+   "source": "https://www.brown.edu/news/2026-05-23/commencement-baccalaureate-xochitl-gonzalez",
+   "video": "https://www.youtube.com/watch?v=7e_tCBEqZPg",
+   "quote": "To be openly curious — to ask other humans questions, particularly publicly — is to admit all that we do not know.",
+   "zh": "坦然地表现出好奇，向别人提问，尤其是当众提问，就等于承认我们还有那么多不懂的事。",
+   "anchor": "openly curious",
+   "context": "她回忆小时候连家里为什么每周吃扁豆都要追问，又谈到获取答案越来越容易的今天。校方刊载的是演讲节选。",
+   "ask": "上次会上，你怕显得外行而咽回去的那个问题，后来弄明白了吗？",
+   "theme": "给年轻人的话",
+   "lang": "英文",
+   "key": "N10",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N29",
+     0.6152
+    ],
+    [
+     "F03",
+     0.6103
+    ],
+    [
+     "F01",
+     0.6009
+    ]
+   ]
+  },
+  {
+   "person": "Venus Williams",
+   "cn": "维纳斯·威廉姆斯",
+   "year": 2026,
+   "occasion": "洛约拉马利蒙特大学本科毕业演讲",
+   "source": "https://newsroom.lmu.edu/press-release/venus-williams-gives-lmu-graduates-a-lesson-in-winning-big/",
+   "video": "https://www.youtube.com/watch?v=stk5ApEO_4g",
+   "quote": "In failure you learn so much more about yourself than you ever would winning.",
+   "zh": "失败时，你对自己的了解会比赢的时候多得多。",
+   "anchor": "more about yourself",
+   "context": "她谈到争取胜利时难免犯错，也会害怕。校方刊载的是演讲节选。",
+   "ask": "哪一场你最不想提的失利，让你看清自己真正舍不得放弃的东西？",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "key": "N11",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "E01",
+     0.6597
+    ],
+    [
+     "E04",
+     0.6561
+    ],
+    [
+     "N18",
+     0.6364
+    ]
+   ]
+  },
+  {
+   "person": "Sandra Oh",
+   "cn": "吴珊卓",
+   "year": 2025,
+   "occasion": "达特茅斯学院毕业演讲",
+   "source": "https://home.dartmouth.edu/news/2025/06/2025-commencement-address-sandra-oh",
+   "video": "https://www.youtube.com/watch?v=P7TYeFy0JtA",
+   "quote": "Can you hold your heartbreak with tenderness, give it your loving attention, and keep it steady?",
+   "zh": "你能不能温柔地捧住自己的心碎，带着爱去看它，稳稳地托住它？",
+   "anchor": "hold your heartbreak",
+   "context": "她请毕业生想象把心碎捧在手里，去感受它的形状、重量和颜色。",
+   "ask": "如果今晚暂时不急着让自己好起来，你最希望谁怎么陪你？",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "key": "N12",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N13",
+     0.5364
+    ],
+    [
+     "N16",
+     0.5152
+    ],
+    [
+     "E01",
+     0.5045
+    ]
+   ]
+  },
+  {
+   "person": "Hank Green",
+   "cn": "汉克·格林",
+   "year": 2025,
+   "occasion": "麻省理工学院毕业演讲",
+   "source": "https://news.mit.edu/2025/commencement-address-hank-green-0529",
+   "video": "https://www.youtube.com/watch?v=1b2LfAGkkpk",
+   "quote": "They love it so much, they can’t bring themselves to expose it to the imperfection of reality.",
+   "zh": "他们太爱那个点子了，舍不得把它放进不完美的现实里试一试。",
+   "anchor": "imperfection of reality",
+   "context": "这位作家兼科普创作者说，有人太迷恋脑海里那个好点子，迟迟不肯把它做出来。",
+   "ask": "哪个点子在脑海里一直很完美，以至于你至今舍不得做出粗糙的第一版？",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "key": "N13",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N33",
+     0.5815
+    ],
+    [
+     "E01",
+     0.5658
+    ],
+    [
+     "N21",
+     0.5624
+    ]
+   ]
+  },
+  {
+   "person": "Walter Isaacson",
+   "cn": "沃尔特·艾萨克森",
+   "year": 2023,
+   "occasion": "Lex Fridman 播客第 395 期访谈",
+   "source": "https://lexfridman.com/walter-isaacson-transcript/",
+   "video": "https://www.youtube.com/watch?v=aGOV5R7M1Js&t=6795s",
+   "quote": "Well, sometimes people who affect the course of humanity have better relationships with humanity than they do with the humans sitting around them.",
+   "zh": "有时，改变人类进程的人，跟整个人类的关系，倒比跟坐在身边的人更好。",
+   "anchor": "humans sitting",
+   "context": "主持人问亲密关系对杰出人物的成功有多重要，这位传记作家谈起了爱因斯坦与妻子的相处。",
+   "ask": "为了做一件对很多人有益的事，你推迟了和谁的那顿晚饭？",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "key": "N14",
+   "level": "段落入口",
+   "num": "",
+   "near": [
+    [
+     "E05",
+     0.6147
+    ],
+    [
+     "N17",
+     0.6104
+    ],
+    [
+     "N19",
+     0.5796
+    ]
+   ]
+  },
+  {
+   "person": "Oprah Winfrey",
+   "cn": "奥普拉·温弗瑞",
+   "year": 2023,
+   "occasion": "田纳西州立大学毕业演讲",
+   "source": "https://www.oprahdaily.com/entertainment/a43807194/oprah-commencement-speech-tennessee-state-university-2023/",
+   "video": "https://www.youtube.com/watch?v=ziPejwwjDFU",
+   "quote": "You don’t have to know all the right moves—you just need to know the next one.",
+   "zh": "你不用把每一步该怎么走都想清楚，只要知道下一步怎么走就好。",
+   "anchor": "all the right moves",
+   "context": "她回母校讲起老师和一通及时的电话怎样改变自己的职业道路，也谈到做决定时的害怕。",
+   "ask": "如果今晚只用想清明天的一步，你会先给谁打个电话？",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "key": "N15",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N21",
+     0.755
+    ],
+    [
+     "E01",
+     0.6374
+    ],
+    [
+     "G06",
+     0.6201
+    ]
+   ]
+  },
+  {
+   "person": "Taylor Swift",
+   "cn": "泰勒·斯威夫特",
+   "year": 2022,
+   "occasion": "纽约大学毕业演讲",
+   "source": "https://meet.nyu.edu/advice/application-tips/advice-to-college-applicants-from-taylor-swifts-nyu-commencement/",
+   "video": "https://www.youtube.com/watch?v=OBG50aoUwlI",
+   "quote": "Life can be heavy, especially if you try to carry it all at once.",
+   "zh": "生活有时挺沉的，尤其当你想一口气把所有事都扛起来的时候。",
+   "anchor": "carry it all at once",
+   "context": "她在洋基体育场代表荣誉学位获得者发言，谈到人能背起的分量。校方刊载的是演讲节选。",
+   "ask": "你今天扛着的哪件事，其实可以请别人一起分担，哪怕只分担一点？",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "key": "N16",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N18",
+     0.6263
+    ],
+    [
+     "N07",
+     0.6237
+    ],
+    [
+     "E01",
+     0.6109
+    ]
+   ]
+  },
+  {
+   "person": "Kip Thorne",
+   "cn": "基普·索恩",
+   "year": 2026,
+   "occasion": "加州理工学院毕业典礼",
+   "source": "https://www.caltech.edu/about/news/peripheral-vision-and-cautious-optimism-commencement-address-by-kip-thorne-bs-62",
+   "video": "https://www.youtube.com/watch?v=XrcCg3SLVOs",
+   "quote": "Embrace your peripheral vision and discover unexpected opportunities to contribute to making the world better.",
+   "zh": "也看看视野的边缘，你会意外发现，原来自己还能这样让世界变得更好。",
+   "anchor": "Embrace your peripheral vision",
+   "context": "物理学家索恩讲到，一位英语专业出身的记者因一部中子星纪录片迷上物理，后来转向天文学。",
+   "ask": "过去一个月，哪件看似和本专业无关的事，值得你专门空出一个下午去追究？",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "key": "N17",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N31",
+     0.6892
+    ],
+    [
+     "N02",
+     0.6499
+    ],
+    [
+     "N19",
+     0.6393
+    ]
+   ]
+  },
+  {
+   "person": "Paula Hammond",
+   "cn": "葆拉·哈蒙德",
+   "year": 2026,
+   "occasion": "麻省理工学院工程与计算学科研究生学位授予仪式",
+   "source": "https://engineering.mit.edu/news/read-dean-hammonds-commencement-speech",
+   "video": "https://www.youtube.com/watch?v=oP70MoZ-ty4",
+   "quote": "It was you who kept going, even when it would have been easier to stop.",
+   "zh": "明明停下来会轻松得多，可那个一路走下来的人，是你自己。",
+   "anchor": "It was you who kept going",
+   "context": "哈蒙德读博期间一度做不出想要的材料，生下孩子后决定更换研究方案，最终走上了博士授帽礼的舞台。",
+   "ask": "你曾在哪个最想退出的晚上，又替自己争取了一次机会？",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "key": "N18",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N11",
+     0.6364
+    ],
+    [
+     "N31",
+     0.6288
+    ],
+    [
+     "N16",
+     0.6263
+    ]
+   ]
+  },
+  {
+   "person": "Astro Teller",
+   "cn": "阿斯特罗·特勒",
+   "year": 2025,
+   "occasion": "罗切斯特理工学院毕业典礼主题演讲",
+   "source": "https://www.rit.edu/commencement/news/remarks-2025-academic-convocation-keynote-speaker-astro-teller",
+   "video": "https://www.youtube.com/watch?v=DLh31oGYdgM",
+   "quote": "You’ll get more in life and have more fun getting it if you’re open to side quests.",
+   "zh": "如果你愿意试试人生的支线任务，你会收获更多，沿途也会多很多乐趣。",
+   "anchor": "open to side quests",
+   "context": "特勒把毕业比作通关游戏的新手教程，鼓励学生给计划外的探索留点余地。",
+   "ask": "如果能给自己留一个不计成绩的周末，你最想试试哪件一直排不上日程的小事？",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "key": "N19",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N17",
+     0.6393
+    ],
+    [
+     "N28",
+     0.6376
+    ],
+    [
+     "N20",
+     0.6284
+    ]
+   ]
+  },
+  {
+   "person": "Teresa Lambe",
+   "cn": "特蕾莎·兰姆",
+   "year": 2025,
+   "occasion": "圣母大学研究生院毕业典礼",
+   "source": "https://news.nd.edu/news/teresa-lambe-2025-graduate-school-commencement-address/",
+   "video": "https://www.youtube.com/watch?v=XXItjTgMFgE",
+   "quote": "You can have what matters most to you, but that takes clarity, choice and, sometimes, sacrifice.",
+   "zh": "你可以拥有最在乎的东西，但得先想清楚、作出选择，有时候还得有所牺牲。",
+   "anchor": "what matters most to you",
+   "context": "兰姆谈到孩子小时候自己选择了兼职，后来工作最忙的日子里，她又错过了一些生日。",
+   "ask": "为了给最在乎的人或事留出时间，这周你愿意推掉哪项安排？",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "key": "N20",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "E01",
+     0.6617
+    ],
+    [
+     "G01",
+     0.6294
+    ],
+    [
+     "N19",
+     0.6284
+    ]
+   ]
+  },
+  {
+   "person": "Chris Malachowsky",
+   "cn": "克里斯·马拉科夫斯基",
+   "year": 2026,
+   "occasion": "佛罗里达大学春季全校毕业典礼",
+   "source": "https://news.ufl.edu/2026/05/malachowskyspeech/",
+   "video": "https://www.youtube.com/watch?v=Qkd-9200sxk",
+   "quote": "You don’t need the perfect first step. You just need to take that first step.",
+   "zh": "第一步不必完美。你只需要把那一步迈出去。",
+   "anchor": "need the perfect first step",
+   "context": "英伟达联合创始人马拉科夫斯基回忆在父母家的厨房里接下第一份工作，后来走过的几段路都不在原先的计划里。",
+   "ask": "如果不用一次选对职业方向，你愿意先用哪个小项目试试手？",
+   "theme": "给年轻人的话",
+   "lang": "英文",
+   "key": "N21",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N15",
+     0.755
+    ],
+    [
+     "G06",
+     0.6477
+    ],
+    [
+     "E01",
+     0.632
+    ]
+   ]
+  },
+  {
+   "person": "Ankur Moitra",
+   "cn": "安库尔·莫伊特拉",
+   "year": 2026,
+   "occasion": "莱克斯·弗里德曼播客第503期数学与人工智能圆桌",
+   "source": "https://lexfridman.com/math-ai-crisis-transcript",
+   "video": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
+   "quote": "Finding something that you really believe in is the only way I know to be fulfilled.",
+   "zh": "就我所知，要让内心真正感到充实，只有一条路，就是找到自己打心底里认同的事。",
+   "anchor": "the only way I know to be fulfilled",
+   "context": "面对学生的职业焦虑，莫伊特拉建议先设想自己已经获得了终身教职，再想想最想做什么。",
+   "ask": "如果下一次考核已经通过，你最想把明天上午留给哪一个研究问题？",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "key": "N22",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N29",
+     0.6436
+    ],
+    [
+     "N28",
+     0.6152
+    ],
+    [
+     "W05",
+     0.6141
+    ]
+   ]
+  },
+  {
+   "person": "Andrej Karpathy",
+   "cn": "安德烈·卡帕西",
+   "year": 2025,
+   "occasion": "德瓦克什播客关于人工智能与学习的访谈",
+   "source": "https://www.dwarkesh.com/p/andrej-karpathy",
+   "video": "https://www.youtube.com/watch?v=lXUZvyajciY",
+   "quote": "explaining things to people is a beautiful way to learn something more deeply.",
+   "zh": "想把一件事学得更透，讲给别人听是个很妙的办法。",
+   "anchor": "a beautiful way to learn something more deeply",
+   "context": "谈到怎样自学陌生领域的知识时，卡帕西说自己常在试着讲解时才发现理解上的缺口。",
+   "ask": "把最近读过的一篇论文讲给朋友听，讲到哪一步你需要回去重读？",
+   "theme": "给年轻人的话",
+   "lang": "英文",
+   "key": "N23",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N28",
+     0.6419
+    ],
+    [
+     "E05",
+     0.6097
+    ],
+    [
+     "G07",
+     0.6061
+    ]
+   ]
+  },
+  {
+   "person": "Sundar Pichai",
+   "cn": "皮查伊",
+   "year": 2026,
+   "occasion": "斯坦福大学毕业演讲",
+   "source": "https://blog.google/company-news/inside-google/message-ceo/stanford-commencement-speech-2026/",
+   "video": "https://www.youtube.com/watch?v=DFyJgOAap2c",
+   "quote": "Even a decade later, I felt like I wasn’t on the right path, and it took me a while to find my footing.",
+   "zh": "即使过了十年，我还是觉得自己没走对路。又摸索了一阵，我才站稳脚跟。",
+   "anchor": "it took me a while to find my footing",
+   "context": "皮查伊因需要尽早工作离开了博士项目。他回忆，从斯坦福毕业后，自己很长时间都拿不准方向。",
+   "ask": "把「我选错了方向」当成一个待检验的猜想，你会先用哪件小事验证它？",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "key": "N24",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N18",
+     0.5483
+    ],
+    [
+     "N27",
+     0.5443
+    ],
+    [
+     "N22",
+     0.5442
+    ]
+   ]
+  },
+  {
+   "person": "Ken Griffin",
+   "cn": "肯·格里芬",
+   "year": 2025,
+   "occasion": "斯坦福商学院《View From The Top》 · Citadel 创始人",
+   "source": "https://www.gsb.stanford.edu/insights/ken-griffin-investing-winning-why-hes-focused-future",
+   "video": "https://www.youtube.com/watch?v=GuF14oKon8A",
+   "quote": "I like to think I haven’t accomplished yet what I will be remembered for.",
+   "zh": "我愿意相信，将来人们记住我的那件事，我还没做成。",
+   "anchor": "what I will be remembered for.",
+   "context": "学生问，作为 Citadel 创始人，他希望人们今后因为什么记住他。格里芬把答案留给了未来。",
+   "ask": "如果简历上只能留下一个还没开始做的项目，你会写下什么？",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "key": "N25",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "E01",
+     0.6362
+    ],
+    [
+     "N29",
+     0.5864
+    ],
+    [
+     "N08",
+     0.585
+    ]
+   ]
+  },
+  {
+   "person": "Ivan Zhao",
+   "cn": "赵伊",
+   "year": 2026,
+   "occasion": "红杉资本访谈《Notion’s Ivan Zhao: The Refounder》",
+   "source": "https://sequoiacap.com/podcast/notions-ivan-zhao-the-refounder",
+   "video": "https://www.youtube.com/watch?v=ill76IbVuM8",
+   "quote": "Taste becomes so important—what’s your value system, what do you want to bring to the world, which direction do you want to go?",
+   "zh": "品味变得如此重要。你看重什么？你想给世界带来什么？你想往哪个方向走？",
+   "anchor": "what do you want to bring to the world",
+   "context": "Notion 创始人谈招聘。他认为，大模型让写作和编程更普及，选什么问题、做什么产品更能看出一个人的判断。",
+   "ask": "如果明天谁都能做出你的产品，哪一处取舍还能让人认出是你做的？",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "key": "N26",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N17",
+     0.6346
+    ],
+    [
+     "N19",
+     0.6215
+    ],
+    [
+     "N29",
+     0.6074
+    ]
+   ]
+  },
+  {
+   "person": "Joe Tsai",
+   "cn": "蔡崇信",
+   "year": 2026,
+   "occasion": "斯坦福商学院《View From The Top》 · 阿里巴巴联合创始人",
+   "source": "https://www.gsb.stanford.edu/insights/joe-tsai-says-start-local-then-go-global",
+   "video": "https://www.youtube.com/watch?v=dbV1sMfv9TQ",
+   "quote": "And then if you find out you’re wrong, pivot fast in a different direction.",
+   "zh": "一旦发现自己错了，就赶快换个方向。",
+   "anchor": "pivot fast in a different direction",
+   "context": "蔡崇信谈高速增长的科技公司如何创新。信息总有缺口，团队仍得先做决定，再根据反馈纠偏。",
+   "ask": "给你最看好的研究方向写一条停止条件。什么结果一出现，你就会转向？",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "key": "N27",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N33",
+     0.6376
+    ],
+    [
+     "E05",
+     0.6276
+    ],
+    [
+     "N03",
+     0.6203
+    ]
+   ]
+  },
+  {
+   "person": "Jane Fraser",
+   "cn": "简·弗雷泽",
+   "year": 2026,
+   "occasion": "斯坦福商学院《View From The Top》 · 花旗集团首席执行官",
+   "source": "https://www.gsb.stanford.edu/insights/jane-fraser-says-focus-your-skills-not-your-next-job-title",
+   "video": "https://www.youtube.com/watch?v=Yo3Vwx_Ln8M",
+   "quote": "Because surprise, surprise, you will get the job if you have the skills to be successful in it.",
+   "zh": "因为，说来有趣，只要有了把那份工作做好的本事，你就能得到它。",
+   "anchor": "Because surprise, surprise, you will",
+   "context": "花旗前任首席执行官撕掉了她按职位排列的发展计划。此后十年，她通过横向调岗补足能力、结识同事。",
+   "ask": "你最想争取的岗位里，有哪项本领能在现岗位上先练起来？",
+   "theme": "给年轻人的话",
+   "lang": "英文",
+   "key": "N28",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N23",
+     0.6419
+    ],
+    [
+     "N19",
+     0.6376
+    ],
+    [
+     "N33",
+     0.63
+    ]
+   ]
+  },
+  {
+   "person": "Jensen Huang",
+   "cn": "黄仁勋",
+   "year": 2026,
+   "occasion": "卡内基梅隆大学毕业演讲",
+   "source": "https://blogs.nvidia.com/blog/nvidia-ceo-carnegie-mellon-commencement-address/",
+   "video": "https://www.youtube.com/watch?v=FZh_0uRgrg4",
+   "quote": "Build something worthy of your education, your potential and the people who believed in you long before the world did.",
+   "zh": "做出点东西来，对得起你受过的教育、你的潜力，也对得起那些在世界认可你之前就相信你的人。",
+   "anchor": "long before the world did",
+   "context": "黄仁勋在结尾引用卡内基梅隆大学校训，接着请毕业生想想那些很早就相信他们的人。",
+   "ask": "如果这周只能给最早相信你的人看一项进展，你愿意拿出什么？",
+   "theme": "给年轻人的话",
+   "lang": "英文",
+   "key": "N29",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "E01",
+     0.6724
+    ],
+    [
+     "N22",
+     0.6436
+    ],
+    [
+     "N28",
+     0.6282
+    ]
+   ]
+  },
+  {
+   "person": "Orlando Bravo",
+   "cn": "奥兰多·布拉沃",
+   "year": 2025,
+   "occasion": "斯坦福商学院《View From The Top》 · Thoma Bravo 联合创始人",
+   "source": "https://www.gsb.stanford.edu/insights/orlando-bravo-talks-private-equity-taking-right-risks",
+   "video": "https://www.youtube.com/watch?v=bbB5DLuw31Q",
+   "quote": "So find the ones that are meant for you to take, but not others.",
+   "zh": "所以，要找出哪些风险适合你去承担。其余的，就放过吧。",
+   "anchor": "the ones that are meant for you to take",
+   "context": "他回忆合伙人对一笔交易的质疑。团队擅长扭转企业困局，这种风险他们接得住，换一类风险就未必。",
+   "ask": "你愿意承担的风险里，哪一种有过去的记录证明你能处理？",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "key": "N30",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "E01",
+     0.6583
+    ],
+    [
+     "W04",
+     0.6161
+    ],
+    [
+     "N20",
+     0.6081
+    ]
+   ]
+  },
+  {
+   "person": "Ali Reza Manouchehri",
+   "cn": "阿里·礼萨·马努切赫里",
+   "year": 2025,
+   "occasion": "乔治梅森大学冬季毕业演讲",
+   "source": "https://www.gmu.edu/news/2025-12/commencement-speaker-ali-reza-manouchehris-remarks-george-masons-winter-2025-graduates",
+   "video": "https://www.youtube.com/watch?v=Nq_itZIjYgo",
+   "quote": "Because curiosity keeps you moving when the world stands still. It lets you imagine new beginnings when others only see endings.",
+   "zh": "因为即使世界停住了，好奇心也会让你继续往前走。别人只看见结局时，你还能想象新的开始。",
+   "anchor": "curiosity keeps you moving when the world stands still",
+   "context": "MetroStar 创始人讲家人在动荡中重建生活的经历，也谈自己如何从家族的纺织传统转向科技创业。",
+   "ask": "最近一件没做成的事，留下了哪个你还特别想弄明白的问题？",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "key": "N31",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "N17",
+     0.6892
+    ],
+    [
+     "N18",
+     0.6288
+    ],
+    [
+     "E03",
+     0.6254
+    ]
+   ]
+  },
+  {
+   "person": "Ben Horowitz",
+   "cn": "本·霍洛维茨",
+   "year": 2026,
+   "occasion": "红杉资本访谈《Ben Horowitz On What Makes a Great Founder》",
+   "source": "https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder",
+   "video": "https://www.youtube.com/watch?v=dFT4xj57D7U",
+   "quote": "If you’re running away from the truth to preserve feelings, that’s a very dangerous thing in a tech company.",
+   "zh": "在科技公司里，为了照顾情绪而回避真相，是件非常危险的事。",
+   "anchor": "to preserve feelings, that’s a very dangerous thing",
+   "context": "霍洛维茨谈优秀创始人为什么会问尖锐的问题，随后提到坏消息得尽快传到决策者耳中。",
+   "ask": "如果明天必须向合伙人展示一个最不利于项目的结果，你会选哪一个？",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "key": "N32",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "F01",
+     0.5634
+    ],
+    [
+     "E06",
+     0.5501
+    ],
+    [
+     "P03",
+     0.5498
+    ]
+   ]
+  },
+  {
+   "person": "Roelof Botha",
+   "cn": "鲁洛夫·博塔",
+   "year": 2024,
+   "occasion": "斯坦福商学院《View From The Top》 · 红杉资本管理合伙人",
+   "source": "https://www.gsb.stanford.edu/insights/roelof-botha-why-success-never-summit",
+   "video": "https://www.youtube.com/watch?v=nQAZ3iV3gSg",
+   "quote": "And even if the idea doesn’t work out, at least, you know, you ventured. You tried.",
+   "zh": "就算那个想法没成，至少你真的去闯了，去试过了。",
+   "anchor": "you know, you ventured",
+   "context": "博塔谈给学生的创业资助。金额或许赶不上带薪工作的收入，却足以让学生尝试自己的点子。",
+   "ask": "如果只投入一个周末，你能把最想试的点子做到让第一个用户亲手试用吗？",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "key": "N33",
+   "level": "同场视频",
+   "num": "",
+   "near": [
+    [
+     "E01",
+     0.7142
+    ],
+    [
+     "N27",
+     0.6376
+    ],
+    [
+     "N28",
+     0.63
+    ]
+   ]
+  },
+  {
+   "key": "G02",
+   "person": "Demis Hassabis",
+   "cn": "哈萨比斯",
+   "year": 2024,
+   "occasion": "TED · How AI is unlocking the secrets of nature and the universe",
+   "source": "https://www.ted.com/talks/demis_hassabis_how_ai_is_unlocking_the_secrets_of_nature_and_the_universe?view=transcript",
+   "video": "https://www.youtube.com/watch?v=0_M_syPuFos&t=1449s",
+   "quote": "Once AGI is built, what I’d like to use it for is to try and use it to understand the fundamental nature of reality.",
+   "zh": "一旦通用人工智能诞生，我想用它做的，是试着去理解现实世界的本质。",
+   "ask": "假如有了一个能提出假设的 AI，你会让它先挑战哪条科学定律？怎样检验它的答案？",
+   "context": "通用智能诞生之后，用来做什么",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:24:12",
+   "level": "原话时段",
+   "num": "12",
+   "near": [
+    [
+     "G07",
+     0.6782
+    ],
+    [
+     "G03",
+     0.6637
+    ],
+    [
+     "X02",
+     0.6279
+    ]
+   ]
+  },
+  {
+   "key": "P01",
+   "person": "Esther Perel",
+   "cn": "埃丝特·佩雷尔",
+   "year": 2026,
+   "occasion": "TED Intersections · Why the future is human ... plus AI",
+   "source": "https://www.ted.com/talks/sal_khan_and_esther_perel_why_the_future_is_human_plus_ai?view=transcript",
+   "video": "https://www.youtube.com/watch?v=oyRxhiAC9u8&t=972s",
+   "quote": "I think that we, at this moment, are optimizing intimacy into something that is manageable, measurable and disposable.",
+   "zh": "我觉得此时此刻，我们正把亲密关系“优化”成一种可以管理、可以衡量，也可以随手丢弃的东西。",
+   "ask": "如果一个 AI 伙伴总能顺着你的心意说话，你会更懂得怎样与真实的人相处吗？",
+   "context": "亲密关系也需要优化吗",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "00:16:15",
+   "level": "原话时段",
+   "num": "03",
+   "near": [
+    [
+     "W02",
+     0.5964
+    ],
+    [
+     "E06",
+     0.5872
+    ],
+    [
+     "G04",
+     0.5813
+    ]
+   ]
+  },
+  {
+   "key": "G01",
+   "person": "Akram Awad",
+   "cn": "阿克拉姆·阿瓦德",
+   "year": 2025,
+   "occasion": "TED · Will AI make humans useless?",
+   "source": "https://www.ted.com/talks/akram_awad_will_ai_make_humans_useless?view=transcript",
+   "video": "https://www.youtube.com/watch?v=kND0iGErBk8&t=609s",
+   "quote": "But rather, what do we choose to become when we no longer have to work just to survive?",
+   "zh": "更该问的是，我们会选择成为什么样的人，当我们不再需要为了生存而工作时？",
+   "ask": "如果不必为生计工作，今天做的事情里，有哪一件你还愿意坚持十年？",
+   "context": "工作不再是生存的前提",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:10:12",
+   "level": "原话时段",
+   "num": "09",
+   "near": [
+    [
+     "N20",
+     0.6294
+    ],
+    [
+     "P02",
+     0.5851
+    ],
+    [
+     "W03",
+     0.5837
+    ]
+   ]
+  },
+  {
+   "key": "P02",
+   "person": "Gina Raimondo",
+   "cn": "吉娜·雷蒙多",
+   "year": 2026,
+   "occasion": "TED · A plan to stop AI from automating our decline",
+   "source": "https://www.ted.com/talks/gina_raimondo_a_plan_to_stop_ai_from_automating_our_decline?view=transcript",
+   "video": "https://www.youtube.com/watch?v=9g6t1ql67ic&t=216s",
+   "quote": "Every one of you know, a job is more than a paycheck. It’s dignity, it’s purpose, it’s pride. Without purposeful work, a society unravels.",
+   "zh": "大家都知道，一份工作带来的远不止薪水。它给人尊严，给人目标，也给人自豪感。人若没有一份有意义的工作，社会就会分崩离析。",
+   "ask": "如果一份工作被自动化，补上一份收入之后，还有哪些需求没有着落？",
+   "context": "如果工作消失，会一起失去什么",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "00:03:39",
+   "level": "原话时段",
+   "num": "14",
+   "near": [
+    [
+     "N28",
+     0.6226
+    ],
+    [
+     "N29",
+     0.5995
+    ],
+    [
+     "G03",
+     0.588
+    ]
+   ]
+  },
+  {
+   "key": "G06",
+   "person": "Fei-Fei Li",
+   "cn": "李飞飞",
+   "year": 2024,
+   "occasion": "TED · With spatial intelligence, AI will understand the real world",
+   "source": "https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world?view=transcript",
+   "video": "https://www.youtube.com/watch?v=y8NtMZ7VGmU&t=851s",
+   "quote": "It requires all of us to take thoughtful steps and develop technologies that always put humans in the center.",
+   "zh": "这需要我们每一个人都慎重地迈出每一步，去开发那些始终把人放在中心的技术。",
+   "ask": "一个能理解真实空间的系统，怎样才算真的让行动不便的人拥有了更多自主权？",
+   "context": "空间智能将走进谁的生活",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:14:14",
+   "level": "原话时段",
+   "num": "07",
+   "near": [
+    [
+     "N21",
+     0.6477
+    ],
+    [
+     "N15",
+     0.6201
+    ],
+    [
+     "G03",
+     0.6176
+    ]
+   ]
+  },
+  {
+   "key": "X02",
+   "person": "Elon Musk",
+   "cn": "马斯克",
+   "year": 2023,
+   "occasion": "Lex Fridman Podcast #400",
+   "source": "https://lexfridman.com/elon-musk-4-transcript/",
+   "video": "https://www.youtube.com/watch?v=JN3KPFbWCy8&t=2567s",
+   "quote": "I think we need to understand intelligence, understand consciousness. I mean there are some fundamental questions of what is thought, what is emotion?",
+   "zh": "我认为，我们需要理解智能，理解意识。我的意思是，有些问题很根本。什么是思想？什么是情感？",
+   "ask": "如果机器能准确辨认一个人的情绪，这能证明它自己也有感受吗？",
+   "context": "我们到底理解了多少智能",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "00:42:50",
+   "level": "原话时段",
+   "num": "33",
+   "near": [
+    [
+     "W03",
+     0.6706
+    ],
+    [
+     "P03",
+     0.6378
+    ],
+    [
+     "G02",
+     0.6279
+    ]
+   ]
+  },
+  {
+   "key": "P03",
+   "person": "Vinciane Beauchene",
+   "cn": "文希亚娜·博什内",
+   "year": 2026,
+   "occasion": "TED · Will AI take your job in the next 10 years? Wrong question",
+   "source": "https://www.ted.com/talks/vinciane_beauchene_will_ai_take_your_job_in_the_next_10_years_wrong_question?view=transcript",
+   "video": "https://www.youtube.com/watch?v=lX2V8p-hByE&t=390s",
+   "quote": "And we need to stop asking what AI can’t do and focus on where humans make a difference and why.",
+   "zh": "我们该停止追问人工智能做不到什么，把注意力转向人能在哪些地方带来改变，以及其中的原因。",
+   "ask": "在你熟悉的行业里，哪一个环节因为有具体的人承担责任，结果才会不同？",
+   "context": "人的价值在哪里",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:06:33",
+   "level": "原话时段",
+   "num": "20",
+   "near": [
+    [
+     "F01",
+     0.6405
+    ],
+    [
+     "X02",
+     0.6378
+    ],
+    [
+     "E06",
+     0.6283
+    ]
+   ]
+  },
+  {
+   "key": "G07",
+   "person": "Sal Khan",
+   "cn": "萨尔曼·可汗",
+   "year": 2023,
+   "occasion": "TED · How AI could save (not destroy) education",
+   "source": "https://www.ted.com/talks/sal_khan_how_ai_could_save_not_destroy_education?view=transcript",
+   "video": "https://www.youtube.com/watch?v=hJP5GqnTrNo&t=914s",
+   "quote": "Perhaps the most poetic use case is if AI, artificial intelligence, can be used to enhance HI, human intelligence, human potential and human purpose.",
+   "zh": "也许最有诗意的用法，就是借助人工智能，去增进人的智慧，也就是所谓的 HI，去激发人的潜能，让人更清楚自己为何努力。",
+   "ask": "如果学生能随时得到解答，学校还应该让他们练习哪些最难的事？",
+   "context": "教育能让人看清自己的方向吗",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:15:17",
+   "level": "原话时段",
+   "num": "17",
+   "near": [
+    [
+     "G02",
+     0.6782
+    ],
+    [
+     "G03",
+     0.6223
+    ],
+    [
+     "P03",
+     0.615
+    ]
+   ]
+  },
+  {
+   "key": "G03",
+   "person": "Andrew Ng",
+   "cn": "吴恩达",
+   "year": 2022,
+   "occasion": "TED · How AI could empower any business",
+   "source": "https://www.ted.com/talks/andrew_ng_how_ai_could_empower_any_business?view=transcript",
+   "video": "https://www.youtube.com/watch?v=reUZRyXxUs4&t=627s",
+   "quote": "And it’s only by democratizing access to AI that we can ensure that this wealth is spread far and wide across society.",
+   "zh": "只有让人人都能用上人工智能，我们才能确保这份财富惠及社会的每一个角落。",
+   "ask": "一项技术普及到小商户之后，节省下来的成本会留给店主、员工、顾客，还是平台？",
+   "context": "AI 创造的财富会流向哪里",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:10:30",
+   "level": "原话时段",
+   "num": "22",
+   "near": [
+    [
+     "G02",
+     0.6637
+    ],
+    [
+     "E06",
+     0.6273
+    ],
+    [
+     "N28",
+     0.6232
+    ]
+   ]
+  },
+  {
+   "key": "G05",
+   "person": "Mustafa Suleyman",
+   "cn": "穆斯塔法·苏莱曼",
+   "year": 2024,
+   "occasion": "TED · What is an AI anyway?",
+   "source": "https://www.ted.com/talks/mustafa_suleyman_what_is_an_ai_anyway?view=transcript",
+   "video": "https://www.youtube.com/watch?v=KKNCiRWd_j0&t=1040s",
+   "quote": "It’s a reflection of humanity across time, and in this sense, it isn’t a new species at all.",
+   "zh": "它映照着人类走过的漫长岁月。从这个意义上说，它根本算不上一个新物种。",
+   "ask": "如果模型从人类留下的记录中学习，谁的经验最可能从它的世界里消失？",
+   "context": "人工智能映照了什么",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "00:17:23",
+   "level": "原话时段",
+   "num": "28",
+   "near": [
+    [
+     "G02",
+     0.5359
+    ],
+    [
+     "N14",
+     0.5311
+    ],
+    [
+     "E06",
+     0.5134
+    ]
+   ]
+  },
+  {
+   "key": "G04",
+   "person": "Yoshua Bengio",
+   "cn": "约书亚·本吉奥",
+   "year": 2025,
+   "occasion": "TED · The catastrophic risks of AI — and a safer path",
+   "source": "https://www.ted.com/talks/yoshua_bengio_the_catastrophic_risks_of_ai_and_a_safer_path?view=transcript",
+   "video": "https://www.youtube.com/watch?v=qe9QSCF-d88&t=855s",
+   "quote": "If we can shift the probabilities towards a greater safety for our future, we have to try.",
+   "zh": "如果我们能改变概率，让未来多一分安全的可能，我们就必须试一试。",
+   "ask": "如果一项研究只能让重大风险下降一点点，我们如何判断它值不值得做？",
+   "context": "一点概率也值得争取",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:14:18",
+   "level": "原话时段",
+   "num": "27",
+   "near": [
+    [
+     "N01",
+     0.6407
+    ],
+    [
+     "E01",
+     0.6285
+    ],
+    [
+     "W07",
+     0.6102
+    ]
+   ]
+  },
+  {
+   "key": "E07",
+   "person": "Sholto Douglas",
+   "cn": "肖尔托·道格拉斯",
+   "year": 2025,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/sholto-trenton-2",
+   "video": "https://www.youtube.com/watch?v=64lXQP6cs5M&t=8179s",
+   "quote": "What problems, and domains suddenly become tractable? That’s the world you want to prepare for.",
+   "zh": "哪些难题、哪些领域，忽然有了突破口？你要为这样的世界做好准备。",
+   "ask": "哪些过去需要整个实验室才能做的项目，现在两个人就可以验证？",
+   "context": "为突然变得可行的事做准备",
+   "theme": "给年轻人的话",
+   "lang": "英文",
+   "anchor": "02:16:22",
+   "level": "原话时段",
+   "num": "01",
+   "near": [
+    [
+     "E06",
+     0.5784
+    ],
+    [
+     "N10",
+     0.5773
+    ],
+    [
+     "P03",
+     0.5764
+    ]
+   ]
+  },
+  {
+   "key": "W05",
+   "person": "Sundar Pichai",
+   "cn": "皮查伊",
+   "year": 2025,
+   "occasion": "Lex Fridman Podcast #471",
+   "source": "https://lexfridman.com/sundar-pichai-transcript/",
+   "video": "https://www.youtube.com/watch?v=9V6tWC4CdFQ&t=6532s",
+   "quote": "And so I hope the values of what makes us uniquely human, empathy, kindness, all that surfaces more is the aspirational hope I have.",
+   "zh": "所以我盼望，那些让我们之所以为人的品质，比如同理心和善意，能更多地显现出来。这就是我的心愿。",
+   "ask": "当一个系统能流利地安慰人时，人的善意还体现在哪些行动里？",
+   "context": "人独有的东西会更显眼吗",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "01:48:55",
+   "level": "原话时段",
+   "num": "23",
+   "near": [
+    [
+     "N22",
+     0.6141
+    ],
+    [
+     "W03",
+     0.59
+    ],
+    [
+     "N29",
+     0.5883
+    ]
+   ]
+  },
+  {
+   "key": "W04",
+   "person": "Jeff Bezos",
+   "cn": "贝索斯",
+   "year": 2023,
+   "occasion": "Lex Fridman Podcast #405",
+   "source": "https://lexfridman.com/jeff-bezos-transcript/",
+   "video": "https://www.youtube.com/watch?v=DcWqzZ3I2cY&t=7679s",
+   "quote": "You can literally solve problems if you think long-term, that are impossible to solve if you think short-term.",
+   "zh": "有些问题，你的确能解决，只要你把眼光放长远。同样的问题，若只看短期，就根本无解。",
+   "ask": "你手里有没有一个项目，在三个月的考核期内毫无胜算，给它三年却值得一试？",
+   "context": "有些问题需要更长的时间",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "02:08:02",
+   "level": "原话时段",
+   "num": "04",
+   "near": [
+    [
+     "N06",
+     0.6397
+    ],
+    [
+     "N02",
+     0.6372
+    ],
+    [
+     "E01",
+     0.6351
+    ]
+   ]
+  },
+  {
+   "key": "W06",
+   "person": "Michael Levin",
+   "cn": "迈克尔·莱文",
+   "year": 2025,
+   "occasion": "Lex Fridman Podcast #486",
+   "source": "https://lexfridman.com/michael-levin-2-transcript/",
+   "video": "https://www.youtube.com/watch?v=Qp0rCU49lMs&t=11659s",
+   "quote": "But in the long run, the process of discovering it yourself, how much of that are we willing to give up?",
+   "zh": "可从长远看，亲自探索和发现的过程，我们究竟愿意放弃其中的多少？",
+   "ask": "下次用 AI 解题时，哪一步你愿意故意留给自己？",
+   "context": "答案之外，我们还想保留什么",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "03:14:22",
+   "level": "原话时段",
+   "num": "18",
+   "near": [
+    [
+     "E04",
+     0.5658
+    ],
+    [
+     "N19",
+     0.5407
+    ],
+    [
+     "P03",
+     0.5376
+    ]
+   ]
+  },
+  {
+   "key": "W02",
+   "person": "Demis Hassabis",
+   "cn": "哈萨比斯",
+   "year": 2025,
+   "occasion": "Lex Fridman Podcast #475",
+   "source": "https://lexfridman.com/demis-hassabis-2-transcript/",
+   "video": "https://www.youtube.com/watch?v=-HzgcbRXUK8&t=5756s",
+   "quote": "I think winning is the wrong way to look at it given how important and consequential what it is we’re building.",
+   "zh": "我觉得，用输赢来看这件事，角度就错了。毕竟，我们正在做的事如此重要，影响如此深远。",
+   "ask": "如果两家实验室放慢发布节奏，换来一套公开可靠的安全评测，谁算赢家？",
+   "context": "谁赢了，是个好问题吗",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "01:35:59",
+   "level": "原话时段",
+   "num": "29",
+   "near": [
+    [
+     "N01",
+     0.6631
+    ],
+    [
+     "N11",
+     0.636
+    ],
+    [
+     "G04",
+     0.5965
+    ]
+   ]
+  },
+  {
+   "key": "E06",
+   "person": "François Chollet",
+   "cn": "弗朗索瓦·肖莱",
+   "year": 2024,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/francois-chollet",
+   "video": "https://www.youtube.com/watch?v=UakqL6Pj9xo&t=2723s",
+   "quote": "You need intelligence the moment you have to deal with change, novelty, and uncertainty.",
+   "zh": "你需要动用智慧，就在你不得不面对变化、新事物和不确定性的那一刻。",
+   "ask": "测一个模型时，怎样分清它是在复现学过的答案，还是在适应前所未见的规则？",
+   "context": "什么时候才需要智慧",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "00:45:26",
+   "level": "原话时段",
+   "num": "30",
+   "near": [
+    [
+     "E01",
+     0.6646
+    ],
+    [
+     "E05",
+     0.6374
+    ],
+    [
+     "N04",
+     0.6333
+    ]
+   ]
+  },
+  {
+   "key": "E08",
+   "person": "Richard Sutton",
+   "cn": "理查德·萨顿",
+   "year": 2025,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/richard-sutton",
+   "video": "https://www.youtube.com/watch?v=21EYKqUsPfg&t=1207s",
+   "quote": "We’re not arguing. We’re trying to share our different ways of thinking with each other.",
+   "zh": "我们没在争论。我们只是在试着把各自不同的思路分享给对方。",
+   "ask": "下一次辩论结束时，你能不能把对方的思路复述到对方点头？",
+   "context": "意见不合时，谈话能留下什么",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "00:20:10",
+   "level": "原话时段",
+   "num": "31",
+   "near": [
+    [
+     "N03",
+     0.6006
+    ],
+    [
+     "N10",
+     0.5994
+    ],
+    [
+     "N08",
+     0.5662
+    ]
+   ]
+  },
+  {
+   "key": "W07",
+   "person": "Bill Ackman",
+   "cn": "比尔·阿克曼",
+   "year": 2024,
+   "occasion": "Lex Fridman Podcast #413",
+   "source": "https://lexfridman.com/bill-ackman-transcript/",
+   "video": "https://www.youtube.com/watch?v=PgGKhsWhUu8&t=285s",
+   "quote": "And as a result, many investments are speculations because it’s really very difficult to predict the future.",
+   "zh": "正因如此，很多投资其实是投机，因为实在很难预测未来。",
+   "ask": "你对一家 AI 公司的估值里，哪条假设最难预测，哪条假设一变就会推翻结论？",
+   "context": "投资与投机之间隔着什么",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "00:04:48",
+   "level": "原话时段",
+   "num": "32",
+   "near": [
+    [
+     "G04",
+     0.6102
+    ],
+    [
+     "E01",
+     0.6073
+    ],
+    [
+     "N01",
+     0.603
+    ]
+   ]
+  },
+  {
+   "key": "W01",
+   "person": "Terence Tao",
+   "cn": "陶哲轩",
+   "year": 2025,
+   "occasion": "Lex Fridman Podcast #472",
+   "source": "https://lexfridman.com/terence-tao-transcript/",
+   "video": "https://www.youtube.com/watch?v=HUkBz-cdB-k&t=10200s",
+   "quote": "Just because someone doesn’t have my trajectory, it doesn’t mean that they can’t be good mathematicians.",
+   "zh": "一个人没走过我走的那条路，并不意味着他就成不了优秀的数学家。",
+   "ask": "如果暂时不看同行的年龄、论文数和履历，什么证据能告诉你自己正在进步？",
+   "context": "不用复制别人的成长轨迹",
+   "theme": "给年轻人的话",
+   "lang": "英文",
+   "anchor": "02:50:03",
+   "level": "原话时段",
+   "num": "06",
+   "near": [
+    [
+     "F03",
+     0.547
+    ],
+    [
+     "X01",
+     0.5271
+    ],
+    [
+     "N09",
+     0.5094
+    ]
+   ]
+  },
+  {
+   "key": "E02",
+   "person": "Michael Nielsen",
+   "cn": "迈克尔·尼尔森",
+   "year": 2026,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/michael-nielsen",
+   "video": "https://www.youtube.com/watch?v=myP8UjAM1pk&t=6987s",
+   "quote": "Funnily enough, spending time stuck is incredibly important. That used to just be annoying.",
+   "zh": "说来也怪，卡在难题上的那段时间，竟然至关重要。以前我只觉得这事烦人。",
+   "ask": "你上次在一个问题上卡了很久，最后改变的是答案，还是你提问的方式？",
+   "context": "卡住的时间有用吗",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "anchor": "01:56:30",
+   "level": "原话时段",
+   "num": "15",
+   "near": [
+    [
+     "N06",
+     0.5716
+    ],
+    [
+     "W02",
+     0.5684
+    ],
+    [
+     "N10",
+     0.5684
+    ]
+   ]
+  },
+  {
+   "key": "E03",
+   "person": "Ilya Sutskever",
+   "cn": "伊利亚·苏茨克维",
+   "year": 2025,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+   "video": "https://www.youtube.com/watch?v=aR20FWCCjAs&t=5692s",
+   "quote": "The top-down belief is the thing that sustains you when the experiments contradict you.",
+   "zh": "从全局出发形成的信念，会支撑你走下去，哪怕实验结果与你的判断相悖。",
+   "ask": "什么样的实验结果会让你继续排查代码，什么样的结果会让你放弃假设？",
+   "context": "实验失败时，靠什么继续",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "anchor": "01:34:55",
+   "level": "原话时段",
+   "num": "08",
+   "near": [
+    [
+     "N31",
+     0.6254
+    ],
+    [
+     "N29",
+     0.6105
+    ],
+    [
+     "N18",
+     0.583
+    ]
+   ]
+  },
+  {
+   "key": "E01",
+   "person": "Terence Tao",
+   "cn": "陶哲轩",
+   "year": 2026,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/terence-tao",
+   "video": "https://www.youtube.com/watch?v=Q8Fkpi18QXU&t=4943s",
+   "quote": "You always have to keep an eye on opportunities for things that you wouldn’t be able to do before.",
+   "zh": "你得时刻留意，看看有没有机会，让你去做那些过去做不到的事。",
+   "ask": "用今天的工具，哪一个曾被你放弃的研究问题值得重新试一次？",
+   "context": "留意过去做不到的事",
+   "theme": "给年轻人的话",
+   "lang": "英文",
+   "anchor": "01:22:26",
+   "level": "原话时段",
+   "num": "24",
+   "near": [
+    [
+     "N33",
+     0.7142
+    ],
+    [
+     "N03",
+     0.6849
+    ],
+    [
+     "N29",
+     0.6724
+    ]
+   ]
+  },
+  {
+   "key": "X01",
+   "person": "Jensen Huang",
+   "cn": "黄仁勋",
+   "year": 2024,
+   "occasion": "Stanford SIEPR Economic Summit",
+   "source": "https://www.sec.gov/Archives/edgar/data/766704/000119312524093934/d795825dars.pdf#page=4",
+   "video": "https://www.youtube.com/watch?v=cEg8cOx7UZk&t=2278s",
+   "quote": "Greatness comes from character. And character isn’t formed out of smart people. It’s formed out of people who suffered.",
+   "zh": "卓越源于品格。品格不是靠聪明就能塑造出来的。它是人在苦难中磨出来的。",
+   "ask": "Welltower 在年报中引用了这段话。把挫折写成成长经历时，哪些实际改变能支撑这种说法？",
+   "context": "品格是怎样磨出来的",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "anchor": "00:38:01",
+   "level": "原话时段",
+   "num": "16",
+   "near": [
+    [
+     "G07",
+     0.6063
+    ],
+    [
+     "E06",
+     0.5771
+    ],
+    [
+     "N26",
+     0.5627
+    ]
+   ]
+  },
+  {
+   "key": "W03",
+   "person": "Jensen Huang",
+   "cn": "黄仁勋",
+   "year": 2026,
+   "occasion": "Lex Fridman Podcast #494",
+   "source": "https://lexfridman.com/jensen-huang-transcript/",
+   "video": "https://www.youtube.com/watch?v=vif8NQcjVf0&t=8126s",
+   "quote": "And our life experience, our tolerance for pain, our determination, those are different words than intelligence.",
+   "zh": "我们的人生阅历，承受痛苦的能力，还有我们的决心，这些和智力是不同的概念。",
+   "ask": "过去一年，有哪件事说明你比从前更能承受研究中的不确定性？",
+   "context": "智力之外还有什么",
+   "theme": "共鸣与鼓励",
+   "lang": "英文",
+   "anchor": "02:15:29",
+   "level": "原话时段",
+   "num": "10",
+   "near": [
+    [
+     "X02",
+     0.6706
+    ],
+    [
+     "N01",
+     0.6366
+    ],
+    [
+     "P03",
+     0.5923
+    ]
+   ]
+  },
+  {
+   "key": "E04",
+   "person": "Noam Shazeer",
+   "cn": "诺姆·沙泽尔",
+   "year": 2025,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/jeff-dean-and-noam-shazeer",
+   "video": "https://www.youtube.com/watch?v=v0gjI__RyCY&t=2575s",
+   "quote": "Mostly these things fail, but if you try 100 things or 1,000 things or a million things, then you might hit on something amazing.",
+   "zh": "这些尝试大多会失败。但如果你试上一百种办法，一千种，甚至一百万种，说不定就能做出了不起的发现。",
+   "ask": "能否把一次昂贵的试验，改成十个一天内就能看出结果的小实验？",
+   "context": "给意外的发现多几次机会",
+   "theme": "给年轻人的话",
+   "lang": "英文",
+   "anchor": "00:42:58",
+   "level": "原话时段",
+   "num": "11",
+   "near": [
+    [
+     "N11",
+     0.6561
+    ],
+    [
+     "E01",
+     0.6405
+    ],
+    [
+     "N33",
+     0.6297
+    ]
+   ]
+  },
+  {
+   "key": "E05",
+   "person": "Mark Zuckerberg",
+   "cn": "扎克伯格",
+   "year": 2024,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/mark-zuckerberg",
+   "video": "https://www.youtube.com/watch?v=bc6uFV9CJGg&t=3916s",
+   "quote": "You’re earlier on in your trajectory so it’s easier to pivot and take in new ideas without disrupting other commitments to different things.",
+   "zh": "你还在起步阶段，所以更容易转向，也更容易接受新想法，同时又不至于打乱你已经答应要做的其他事。",
+   "ask": "趁现在转向的成本还低，你想用两周试试哪个一直没敢开始的方向？",
+   "context": "起步时，转向也是一种优势",
+   "theme": "给年轻人的话",
+   "lang": "英文",
+   "anchor": "01:05:19",
+   "level": "原话时段",
+   "num": "25",
+   "near": [
+    [
+     "E06",
+     0.6374
+    ],
+    [
+     "N27",
+     0.6276
+    ],
+    [
+     "E01",
+     0.6169
+    ]
+   ]
+  },
+  {
+   "key": "F01",
+   "person": "Cliff Asness",
+   "cn": "克利夫·阿斯内斯",
+   "year": 2026,
+   "occasion": "In the Money with Amber Kanwar",
+   "source": "https://podcasts.whipscribe.com/in-the-money-with-amber-kanwar/will-ai-replace-quant-investors-cliff-asness-weighs-in",
+   "video": "https://www.youtube.com/watch?v=Dgx20DBYqTs&t=2070s",
+   "quote": "The worry about modern models, about ML in particular, is that you’re overcomplicating it and overfitting the data.",
+   "zh": "人们对现代模型的担忧，尤其是对机器学习的担忧，是你把问题搞得太复杂，又过度拟合了数据。",
+   "ask": "把行情最极端的年份留到最后测试，模型的优势还剩多少？",
+   "context": "模型会把噪声当成规律吗",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:34:33",
+   "level": "原话时段",
+   "num": "19",
+   "near": [
+    [
+     "P03",
+     0.6405
+    ],
+    [
+     "N10",
+     0.6009
+    ],
+    [
+     "F03",
+     0.5967
+    ]
+   ]
+  },
+  {
+   "key": "F02",
+   "person": "Satya Nadella",
+   "cn": "纳德拉",
+   "year": 2025,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/satya-nadella-2",
+   "video": "https://www.youtube.com/watch?v=8-boBsWcr5A&t=1321s",
+   "quote": "Does all the value migrate just to the model? Or does it get split between the scaffolding and the model?",
+   "zh": "所有的价值都会流向模型本身吗？还是说，这些价值会由外围系统和模型共同分享？",
+   "ask": "同一个财务任务，把基础模型换掉和把外围工具拿掉，哪一种对结果的影响更大？",
+   "context": "模型和应用，谁能留住价值",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:22:04",
+   "level": "原话时段",
+   "num": "13",
+   "near": [
+    [
+     "F03",
+     0.5443
+    ],
+    [
+     "F01",
+     0.5193
+    ],
+    [
+     "P02",
+     0.4903
+    ]
+   ]
+  },
+  {
+   "key": "F03",
+   "person": "Marie Myers",
+   "cn": "玛丽·迈尔斯",
+   "year": 2026,
+   "occasion": "CXOTalk #914",
+   "source": "https://www.cxotalk.com/episode/hpes-cfo-making-agentic-ai-work-in-finance",
+   "video": "https://www.youtube.com/watch?v=ihG5aqe9boY&t=484s",
+   "quote": "That number needs to be correct irrespective of who asked the model, where in the world.",
+   "zh": "那个数字一定得准确。不管是谁向模型提问，也不管他身在世界何处。",
+   "ask": "同一份财报，换一种语言、换一个地区、换一个提问者，系统还会返回同一个数字吗？",
+   "context": "同一个数字，经得起反复追问吗",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:08:07",
+   "level": "原话时段",
+   "num": "21",
+   "near": [
+    [
+     "N10",
+     0.6103
+    ],
+    [
+     "F01",
+     0.5967
+    ],
+    [
+     "E06",
+     0.5598
+    ]
+   ]
+  },
+  {
+   "key": "F04",
+   "person": "Jensen Huang",
+   "cn": "黄仁勋",
+   "year": 2026,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/jensen-huang",
+   "video": "https://www.youtube.com/watch?v=Hrbq66XqtCo&t=2653s",
+   "quote": "This is a philosophy of the company, and I think it’s wise. We should do as much as needed, as little as possible.",
+   "zh": "这是公司的一条经营理念，我觉得很明智。该做的，我们要做足，能少做的，就尽量少做。",
+   "ask": "如果别人也能把这件事做好，公司自己下场的理由是什么？",
+   "context": "公司的边界应该划在哪里",
+   "theme": "人生哲学",
+   "lang": "英文",
+   "anchor": "00:44:16",
+   "level": "原话时段",
+   "num": "26",
+   "near": [
+    [
+     "E01",
+     0.5859
+    ],
+    [
+     "N03",
+     0.5751
+    ],
+    [
+     "P01",
+     0.5751
+    ]
+   ]
+  },
+  {
+   "key": "F05",
+   "person": "Dario Amodei",
+   "cn": "达里奥·阿莫代伊",
+   "year": 2026,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/dario-amodei-2",
+   "video": "https://www.youtube.com/watch?v=n1E9IZfvGMA&t=2918s",
+   "quote": "We know it’s coming, but with the way you buy these data centers, if you’re off by a couple years, that can be ruinous.",
+   "zh": "我们知道它会来。可是，按现在这种方式采购数据中心，时间上要是看偏了几年，后果可能是毁灭性的。",
+   "ask": "技术方向判断对了，客户付费却晚来两年，谁能撑到需求兑现？",
+   "context": "算力买早两年，代价有多大",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:48:41",
+   "level": "原话时段",
+   "num": "02",
+   "near": [
+    [
+     "F07",
+     0.615
+    ],
+    [
+     "G04",
+     0.5732
+    ],
+    [
+     "E03",
+     0.5594
+    ]
+   ]
+  },
+  {
+   "key": "F06",
+   "person": "Dylan Patel",
+   "cn": "迪伦·帕特尔",
+   "year": 2026,
+   "occasion": "Dwarkesh Podcast",
+   "source": "https://www.dwarkesh.com/p/dylan-patel",
+   "video": "https://www.youtube.com/watch?v=mDG_Hx3BSUE&t=130s",
+   "quote": "A portion of that CapEx was actually spent the prior year.",
+   "zh": "那笔资本开支中，有一部分其实上一年就花出去了。",
+   "ask": "用当年的现金支出估算当年新增算力，会漏掉哪些在更早时就支付的款项？",
+   "context": "开支和产能为何错位",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:02:13",
+   "level": "原话时段",
+   "num": "05",
+   "near": [
+    [
+     "N28",
+     0.5083
+    ],
+    [
+     "W07",
+     0.5066
+    ],
+    [
+     "F07",
+     0.5018
+    ]
+   ]
+  },
+  {
+   "key": "F07",
+   "person": "Kaitlin Elliott",
+   "cn": "凯特琳·埃利奥特",
+   "year": 2025,
+   "occasion": "Scale · Human in the Loop #13",
+   "source": "https://scale.com/blog/hitl-ep13-ai-evals-in-practice",
+   "video": "https://www.youtube.com/watch?v=rpVcRSvX1n0&t=649s",
+   "quote": "In today’s world, taking nine months to test and validate it would just be impossible. We’d always be behind.",
+   "zh": "放在今天，花上九个月去测试和验证它，根本就不可能。我们会一直落后。",
+   "ask": "如果验证周期必须缩短，哪些测试可以自动化，哪些错误仍然必须由人把关？",
+   "context": "九个月的验证周期还能跟上吗",
+   "theme": "未来与选择",
+   "lang": "英文",
+   "anchor": "00:10:52",
+   "level": "原话时段",
+   "num": "34",
+   "near": [
+    [
+     "F05",
+     0.615
+    ],
+    [
+     "N08",
+     0.5854
+    ],
+    [
+     "E04",
+     0.5792
+    ]
+   ]
+  }
+ ],
+ "eval": [
+  {
+   "q": "读研申请被拒，还能因此遇到原先没考虑过的出路吗？",
+   "theme": "共鸣与鼓励",
+   "targets": [
+    "N09"
+   ],
+   "why": "要把申请落选和意外打开的新路径连起来，泛谈挫折使人成长不够。",
+   "hits": [
+    [
+     "N09",
+     0.5833
+    ],
+    [
+     "N33",
+     0.55489
+    ],
+    [
+     "E03",
+     0.5025
+    ],
+    [
+     "E01",
+     0.50173
+    ],
+    [
+     "E04",
+     0.49486
+    ],
+    [
+     "W01",
+     0.48478
+    ],
+    [
+     "N20",
+     0.47268
+    ],
+    [
+     "G01",
+     0.46351
+    ],
+    [
+     "E05",
+     0.46021
+    ],
+    [
+     "N21",
+     0.45554
+    ],
+    [
+     "N29",
+     0.45552
+    ],
+    [
+     "W06",
+     0.45521
+    ],
+    [
+     "P03",
+     0.45407
+    ],
+    [
+     "E07",
+     0.44825
+    ],
+    [
+     "N27",
+     0.44581
+    ],
+    [
+     "N03",
+     0.44223
+    ],
+    [
+     "F07",
+     0.44165
+    ],
+    [
+     "W04",
+     0.43741
+    ],
+    [
+     "N08",
+     0.43254
+    ],
+    [
+     "X01",
+     0.42526
+    ],
+    [
+     "N06",
+     0.42472
+    ],
+    [
+     "G04",
+     0.42338
+    ],
+    [
+     "N19",
+     0.42173
+    ],
+    [
+     "E08",
+     0.42056
+    ],
+    [
+     "N30",
+     0.4204
+    ],
+    [
+     "N11",
+     0.41505
+    ],
+    [
+     "N15",
+     0.41289
+    ],
+    [
+     "W03",
+     0.40997
+    ],
+    [
+     "N12",
+     0.39603
+    ],
+    [
+     "N10",
+     0.39357
+    ],
+    [
+     "N28",
+     0.3925
+    ],
+    [
+     "N22",
+     0.39249
+    ],
+    [
+     "F01",
+     0.39244
+    ],
+    [
+     "P02",
+     0.39153
+    ],
+    [
+     "N24",
+     0.38867
+    ],
+    [
+     "N26",
+     0.38781
+    ],
+    [
+     "E02",
+     0.38695
+    ],
+    [
+     "N01",
+     0.38322
+    ],
+    [
+     "N17",
+     0.3808
+    ],
+    [
+     "N23",
+     0.38069
+    ],
+    [
+     "N25",
+     0.37777
+    ],
+    [
+     "N02",
+     0.37693
+    ],
+    [
+     "N18",
+     0.37551
+    ],
+    [
+     "G02",
+     0.37035
+    ],
+    [
+     "N04",
+     0.36901
+    ],
+    [
+     "N31",
+     0.36805
+    ],
+    [
+     "F05",
+     0.36654
+    ],
+    [
+     "N32",
+     0.36435
+    ],
+    [
+     "N13",
+     0.35876
+    ],
+    [
+     "G06",
+     0.35734
+    ],
+    [
+     "E06",
+     0.35623
+    ],
+    [
+     "W05",
+     0.35473
+    ],
+    [
+     "G07",
+     0.35262
+    ],
+    [
+     "X02",
+     0.35035
+    ],
+    [
+     "W07",
+     0.34797
+    ],
+    [
+     "W02",
+     0.34789
+    ],
+    [
+     "G05",
+     0.34658
+    ],
+    [
+     "N07",
+     0.34135
+    ],
+    [
+     "P01",
+     0.32122
+    ],
+    [
+     "N16",
+     0.31715
+    ],
+    [
+     "F06",
+     0.31645
+    ],
+    [
+     "G03",
+     0.31622
+    ],
+    [
+     "F03",
+     0.31414
+    ],
+    [
+     "N14",
+     0.31197
+    ],
+    [
+     "F04",
+     0.30945
+    ],
+    [
+     "N05",
+     0.2659
+    ],
+    [
+     "F02",
+     0.25917
+    ]
+   ],
+   "rank": 1
+  },
+  {
+   "q": "一道题啃了两个月没进展，这段时间就白费了吗？",
+   "theme": "共鸣与鼓励",
+   "targets": [
+    "E02"
+   ],
+   "why": "要解释停滞期本身的价值。只说将来能做成，回答不了已经花掉的时间值不值。",
+   "hits": [
+    [
+     "W04",
+     0.49892
+    ],
+    [
+     "F07",
+     0.48368
+    ],
+    [
+     "E07",
+     0.481
+    ],
+    [
+     "E04",
+     0.47965
+    ],
+    [
+     "N09",
+     0.47752
+    ],
+    [
+     "E02",
+     0.47274
+    ],
+    [
+     "W06",
+     0.46338
+    ],
+    [
+     "E03",
+     0.45962
+    ],
+    [
+     "N33",
+     0.45601
+    ],
+    [
+     "F01",
+     0.4512
+    ],
+    [
+     "F06",
+     0.44221
+    ],
+    [
+     "N24",
+     0.41884
+    ],
+    [
+     "W01",
+     0.4143
+    ],
+    [
+     "G01",
+     0.41377
+    ],
+    [
+     "E01",
+     0.41195
+    ],
+    [
+     "P03",
+     0.4066
+    ],
+    [
+     "N13",
+     0.40478
+    ],
+    [
+     "E05",
+     0.40159
+    ],
+    [
+     "N27",
+     0.39512
+    ],
+    [
+     "G05",
+     0.39446
+    ],
+    [
+     "N10",
+     0.39319
+    ],
+    [
+     "F05",
+     0.39306
+    ],
+    [
+     "N15",
+     0.39106
+    ],
+    [
+     "G07",
+     0.39056
+    ],
+    [
+     "N03",
+     0.39055
+    ],
+    [
+     "N06",
+     0.39012
+    ],
+    [
+     "N18",
+     0.38988
+    ],
+    [
+     "X01",
+     0.38619
+    ],
+    [
+     "N28",
+     0.37865
+    ],
+    [
+     "N30",
+     0.37816
+    ],
+    [
+     "N11",
+     0.37489
+    ],
+    [
+     "P02",
+     0.37089
+    ],
+    [
+     "W03",
+     0.36875
+    ],
+    [
+     "N25",
+     0.36843
+    ],
+    [
+     "N19",
+     0.36759
+    ],
+    [
+     "N20",
+     0.36601
+    ],
+    [
+     "N29",
+     0.366
+    ],
+    [
+     "P01",
+     0.36548
+    ],
+    [
+     "E06",
+     0.36194
+    ],
+    [
+     "N23",
+     0.3588
+    ],
+    [
+     "E08",
+     0.35694
+    ],
+    [
+     "X02",
+     0.35468
+    ],
+    [
+     "G02",
+     0.35425
+    ],
+    [
+     "N16",
+     0.3533
+    ],
+    [
+     "N21",
+     0.35194
+    ],
+    [
+     "N31",
+     0.34716
+    ],
+    [
+     "F04",
+     0.34671
+    ],
+    [
+     "N01",
+     0.34396
+    ],
+    [
+     "W02",
+     0.34366
+    ],
+    [
+     "N04",
+     0.33912
+    ],
+    [
+     "N12",
+     0.33859
+    ],
+    [
+     "N08",
+     0.33318
+    ],
+    [
+     "N22",
+     0.33168
+    ],
+    [
+     "G04",
+     0.33111
+    ],
+    [
+     "N26",
+     0.32496
+    ],
+    [
+     "G06",
+     0.3249
+    ],
+    [
+     "F03",
+     0.3235
+    ],
+    [
+     "F02",
+     0.32225
+    ],
+    [
+     "N07",
+     0.32202
+    ],
+    [
+     "N02",
+     0.31776
+    ],
+    [
+     "G03",
+     0.31254
+    ],
+    [
+     "N14",
+     0.31179
+    ],
+    [
+     "N32",
+     0.2944
+    ],
+    [
+     "W05",
+     0.2867
+    ],
+    [
+     "W07",
+     0.28632
+    ],
+    [
+     "N17",
+     0.28033
+    ],
+    [
+     "N05",
+     0.25645
+    ]
+   ],
+   "rank": 6
+  },
+  {
+   "q": "毕业好多年还在怀疑自己选错行，想听听同样晚熟的人怎么说。",
+   "theme": "共鸣与鼓励",
+   "targets": [
+    "N24"
+   ],
+   "why": "需要讲述者亲历多年职业迷茫，后来才逐渐找到立足点。",
+   "hits": [
+    [
+     "N27",
+     0.53435
+    ],
+    [
+     "N23",
+     0.53406
+    ],
+    [
+     "N33",
+     0.5271
+    ],
+    [
+     "N29",
+     0.52547
+    ],
+    [
+     "N03",
+     0.50892
+    ],
+    [
+     "E01",
+     0.50423
+    ],
+    [
+     "N10",
+     0.49756
+    ],
+    [
+     "N01",
+     0.49475
+    ],
+    [
+     "E05",
+     0.49128
+    ],
+    [
+     "N15",
+     0.48233
+    ],
+    [
+     "N11",
+     0.48054
+    ],
+    [
+     "N06",
+     0.48034
+    ],
+    [
+     "E04",
+     0.47965
+    ],
+    [
+     "N24",
+     0.47461
+    ],
+    [
+     "N22",
+     0.47406
+    ],
+    [
+     "E03",
+     0.47003
+    ],
+    [
+     "N07",
+     0.46926
+    ],
+    [
+     "N18",
+     0.46323
+    ],
+    [
+     "G01",
+     0.45629
+    ],
+    [
+     "X01",
+     0.45365
+    ],
+    [
+     "N20",
+     0.45347
+    ],
+    [
+     "W04",
+     0.45297
+    ],
+    [
+     "N02",
+     0.44804
+    ],
+    [
+     "F01",
+     0.44796
+    ],
+    [
+     "N14",
+     0.44396
+    ],
+    [
+     "G07",
+     0.44278
+    ],
+    [
+     "N13",
+     0.44249
+    ],
+    [
+     "W02",
+     0.44202
+    ],
+    [
+     "F04",
+     0.44035
+    ],
+    [
+     "N28",
+     0.43799
+    ],
+    [
+     "N19",
+     0.43681
+    ],
+    [
+     "E02",
+     0.43598
+    ],
+    [
+     "N17",
+     0.42978
+    ],
+    [
+     "N26",
+     0.42898
+    ],
+    [
+     "W01",
+     0.428
+    ],
+    [
+     "E08",
+     0.4279
+    ],
+    [
+     "P03",
+     0.42592
+    ],
+    [
+     "N21",
+     0.42293
+    ],
+    [
+     "G04",
+     0.42276
+    ],
+    [
+     "N25",
+     0.42232
+    ],
+    [
+     "N09",
+     0.42182
+    ],
+    [
+     "P02",
+     0.41855
+    ],
+    [
+     "E07",
+     0.41821
+    ],
+    [
+     "N31",
+     0.41703
+    ],
+    [
+     "F05",
+     0.41664
+    ],
+    [
+     "N16",
+     0.41572
+    ],
+    [
+     "P01",
+     0.41098
+    ],
+    [
+     "W03",
+     0.40957
+    ],
+    [
+     "G06",
+     0.40744
+    ],
+    [
+     "N30",
+     0.40543
+    ],
+    [
+     "W06",
+     0.40269
+    ],
+    [
+     "W07",
+     0.40026
+    ],
+    [
+     "E06",
+     0.39758
+    ],
+    [
+     "W05",
+     0.39695
+    ],
+    [
+     "G02",
+     0.39434
+    ],
+    [
+     "G05",
+     0.39268
+    ],
+    [
+     "F03",
+     0.38362
+    ],
+    [
+     "N04",
+     0.38227
+    ],
+    [
+     "X02",
+     0.38086
+    ],
+    [
+     "N32",
+     0.37978
+    ],
+    [
+     "N12",
+     0.37125
+    ],
+    [
+     "F07",
+     0.36711
+    ],
+    [
+     "G03",
+     0.35782
+    ],
+    [
+     "N08",
+     0.3427
+    ],
+    [
+     "F06",
+     0.33688
+    ],
+    [
+     "F02",
+     0.28737
+    ],
+    [
+     "N05",
+     0.28179
+    ]
+   ],
+   "rank": 14
+  },
+  {
+   "q": "把谈恋爱变成给人打分，会不会让我们更轻易地放弃一段感情？",
+   "theme": "人生哲学",
+   "targets": [
+    "P01"
+   ],
+   "why": "要同时谈到量化伴侣关系和随时替换对方的倾向。",
+   "hits": [
+    [
+     "P01",
+     0.55265
+    ],
+    [
+     "N13",
+     0.51579
+    ],
+    [
+     "E05",
+     0.51116
+    ],
+    [
+     "N11",
+     0.50962
+    ],
+    [
+     "E01",
+     0.48545
+    ],
+    [
+     "E04",
+     0.48514
+    ],
+    [
+     "G04",
+     0.47953
+    ],
+    [
+     "W06",
+     0.4722
+    ],
+    [
+     "N33",
+     0.46542
+    ],
+    [
+     "G01",
+     0.45876
+    ],
+    [
+     "N23",
+     0.45676
+    ],
+    [
+     "N18",
+     0.4563
+    ],
+    [
+     "N21",
+     0.45543
+    ],
+    [
+     "N25",
+     0.45508
+    ],
+    [
+     "N20",
+     0.45445
+    ],
+    [
+     "N29",
+     0.45287
+    ],
+    [
+     "E08",
+     0.45218
+    ],
+    [
+     "E03",
+     0.45035
+    ],
+    [
+     "N12",
+     0.44797
+    ],
+    [
+     "F07",
+     0.44732
+    ],
+    [
+     "N08",
+     0.4441
+    ],
+    [
+     "N31",
+     0.43657
+    ],
+    [
+     "W05",
+     0.43647
+    ],
+    [
+     "N06",
+     0.43537
+    ],
+    [
+     "N22",
+     0.43124
+    ],
+    [
+     "W02",
+     0.42931
+    ],
+    [
+     "P02",
+     0.42891
+    ],
+    [
+     "N01",
+     0.42818
+    ],
+    [
+     "N19",
+     0.42778
+    ],
+    [
+     "W04",
+     0.41888
+    ],
+    [
+     "P03",
+     0.41589
+    ],
+    [
+     "N14",
+     0.41436
+    ],
+    [
+     "N15",
+     0.41293
+    ],
+    [
+     "N09",
+     0.41136
+    ],
+    [
+     "N28",
+     0.41127
+    ],
+    [
+     "N16",
+     0.40973
+    ],
+    [
+     "N07",
+     0.40404
+    ],
+    [
+     "N02",
+     0.40404
+    ],
+    [
+     "N03",
+     0.40267
+    ],
+    [
+     "F05",
+     0.39996
+    ],
+    [
+     "N26",
+     0.39951
+    ],
+    [
+     "G06",
+     0.39797
+    ],
+    [
+     "N30",
+     0.39794
+    ],
+    [
+     "X01",
+     0.39489
+    ],
+    [
+     "X02",
+     0.39269
+    ],
+    [
+     "E02",
+     0.39181
+    ],
+    [
+     "E06",
+     0.3909
+    ],
+    [
+     "N27",
+     0.38986
+    ],
+    [
+     "W01",
+     0.3894
+    ],
+    [
+     "G03",
+     0.38788
+    ],
+    [
+     "N10",
+     0.38778
+    ],
+    [
+     "N32",
+     0.38421
+    ],
+    [
+     "N17",
+     0.38381
+    ],
+    [
+     "F01",
+     0.38106
+    ],
+    [
+     "F04",
+     0.37575
+    ],
+    [
+     "G02",
+     0.37209
+    ],
+    [
+     "G07",
+     0.37061
+    ],
+    [
+     "G05",
+     0.36737
+    ],
+    [
+     "E07",
+     0.36501
+    ],
+    [
+     "N04",
+     0.36251
+    ],
+    [
+     "W03",
+     0.35679
+    ],
+    [
+     "F02",
+     0.35629
+    ],
+    [
+     "N24",
+     0.35443
+    ],
+    [
+     "F06",
+     0.35429
+    ],
+    [
+     "N05",
+     0.32097
+    ],
+    [
+     "W07",
+     0.31662
+    ],
+    [
+     "F03",
+     0.31324
+    ]
+   ],
+   "rank": 1
+  },
+  {
+   "q": "每天干劲十足，为什么到了晚上心里还是空落落的？",
+   "theme": "人生哲学",
+   "targets": [
+    "N07",
+    "N22"
+   ],
+   "why": "能区分投入时的兴奋和内心的满足，或把充实感与自己真正认同的目标联系起来。",
+   "hits": [
+    [
+     "N07",
+     0.54071
+    ],
+    [
+     "N16",
+     0.50888
+    ],
+    [
+     "N18",
+     0.50827
+    ],
+    [
+     "N22",
+     0.46086
+    ],
+    [
+     "N24",
+     0.45773
+    ],
+    [
+     "N04",
+     0.45149
+    ],
+    [
+     "E01",
+     0.44868
+    ],
+    [
+     "N31",
+     0.44742
+    ],
+    [
+     "N13",
+     0.44668
+    ],
+    [
+     "N12",
+     0.44591
+    ],
+    [
+     "N15",
+     0.43481
+    ],
+    [
+     "N33",
+     0.42552
+    ],
+    [
+     "E03",
+     0.42364
+    ],
+    [
+     "N19",
+     0.42334
+    ],
+    [
+     "F04",
+     0.42177
+    ],
+    [
+     "W04",
+     0.42082
+    ],
+    [
+     "N28",
+     0.4191
+    ],
+    [
+     "E04",
+     0.41649
+    ],
+    [
+     "P02",
+     0.41337
+    ],
+    [
+     "E05",
+     0.40983
+    ],
+    [
+     "N02",
+     0.4098
+    ],
+    [
+     "N27",
+     0.40696
+    ],
+    [
+     "G07",
+     0.40694
+    ],
+    [
+     "N03",
+     0.40209
+    ],
+    [
+     "N11",
+     0.39926
+    ],
+    [
+     "W05",
+     0.38762
+    ],
+    [
+     "N23",
+     0.38365
+    ],
+    [
+     "X01",
+     0.3804
+    ],
+    [
+     "N21",
+     0.38004
+    ],
+    [
+     "N20",
+     0.37816
+    ],
+    [
+     "E06",
+     0.3741
+    ],
+    [
+     "N29",
+     0.37081
+    ],
+    [
+     "F07",
+     0.36944
+    ],
+    [
+     "W03",
+     0.36898
+    ],
+    [
+     "F01",
+     0.36852
+    ],
+    [
+     "E02",
+     0.36738
+    ],
+    [
+     "P03",
+     0.36448
+    ],
+    [
+     "N14",
+     0.36129
+    ],
+    [
+     "N17",
+     0.35979
+    ],
+    [
+     "N01",
+     0.35891
+    ],
+    [
+     "E07",
+     0.35743
+    ],
+    [
+     "P01",
+     0.35355
+    ],
+    [
+     "G01",
+     0.35162
+    ],
+    [
+     "N10",
+     0.35063
+    ],
+    [
+     "N32",
+     0.34904
+    ],
+    [
+     "W07",
+     0.34851
+    ],
+    [
+     "N09",
+     0.3485
+    ],
+    [
+     "F06",
+     0.34836
+    ],
+    [
+     "N26",
+     0.34749
+    ],
+    [
+     "N06",
+     0.34745
+    ],
+    [
+     "W06",
+     0.34682
+    ],
+    [
+     "W02",
+     0.3368
+    ],
+    [
+     "N25",
+     0.33572
+    ],
+    [
+     "X02",
+     0.33568
+    ],
+    [
+     "G02",
+     0.32907
+    ],
+    [
+     "G03",
+     0.32655
+    ],
+    [
+     "N30",
+     0.32219
+    ],
+    [
+     "F05",
+     0.31221
+    ],
+    [
+     "G06",
+     0.30995
+    ],
+    [
+     "E08",
+     0.30087
+    ],
+    [
+     "G05",
+     0.30077
+    ],
+    [
+     "W01",
+     0.29917
+    ],
+    [
+     "N08",
+     0.29037
+    ],
+    [
+     "F03",
+     0.28517
+    ],
+    [
+     "G04",
+     0.28394
+    ],
+    [
+     "N05",
+     0.2593
+    ],
+    [
+     "F02",
+     0.25059
+    ]
+   ],
+   "rank": 1
+  },
+  {
+   "q": "一份职业能给人哪些工资单上看不出来的东西？",
+   "theme": "人生哲学",
+   "targets": [
+    "P02"
+   ],
+   "why": "要指出劳动带来的非金钱回报，例如尊严或目标感。单纯设想不用上班的未来不够。",
+   "hits": [
+    [
+     "P02",
+     0.59638
+    ],
+    [
+     "F06",
+     0.45828
+    ],
+    [
+     "P03",
+     0.45532
+    ],
+    [
+     "N28",
+     0.44696
+    ],
+    [
+     "N20",
+     0.44663
+    ],
+    [
+     "W06",
+     0.44604
+    ],
+    [
+     "E04",
+     0.43913
+    ],
+    [
+     "G01",
+     0.4365
+    ],
+    [
+     "G03",
+     0.433
+    ],
+    [
+     "W04",
+     0.43254
+    ],
+    [
+     "W03",
+     0.42991
+    ],
+    [
+     "X01",
+     0.4257
+    ],
+    [
+     "G07",
+     0.42205
+    ],
+    [
+     "N02",
+     0.4202
+    ],
+    [
+     "W01",
+     0.4166
+    ],
+    [
+     "N29",
+     0.41163
+    ],
+    [
+     "F04",
+     0.41056
+    ],
+    [
+     "E03",
+     0.39648
+    ],
+    [
+     "E01",
+     0.3953
+    ],
+    [
+     "W05",
+     0.39478
+    ],
+    [
+     "E07",
+     0.39074
+    ],
+    [
+     "N26",
+     0.38923
+    ],
+    [
+     "N19",
+     0.38593
+    ],
+    [
+     "N18",
+     0.38521
+    ],
+    [
+     "N09",
+     0.38449
+    ],
+    [
+     "N11",
+     0.38294
+    ],
+    [
+     "F01",
+     0.38186
+    ],
+    [
+     "N30",
+     0.37983
+    ],
+    [
+     "G05",
+     0.37227
+    ],
+    [
+     "N10",
+     0.36998
+    ],
+    [
+     "W07",
+     0.36892
+    ],
+    [
+     "N32",
+     0.36828
+    ],
+    [
+     "G06",
+     0.36471
+    ],
+    [
+     "F05",
+     0.36361
+    ],
+    [
+     "N23",
+     0.3627
+    ],
+    [
+     "N33",
+     0.35795
+    ],
+    [
+     "E05",
+     0.35731
+    ],
+    [
+     "N22",
+     0.35638
+    ],
+    [
+     "F03",
+     0.35533
+    ],
+    [
+     "N15",
+     0.35316
+    ],
+    [
+     "N06",
+     0.34915
+    ],
+    [
+     "N01",
+     0.34848
+    ],
+    [
+     "E08",
+     0.34846
+    ],
+    [
+     "N21",
+     0.34779
+    ],
+    [
+     "N04",
+     0.34699
+    ],
+    [
+     "N03",
+     0.34578
+    ],
+    [
+     "E06",
+     0.34472
+    ],
+    [
+     "G02",
+     0.34448
+    ],
+    [
+     "N12",
+     0.34406
+    ],
+    [
+     "P01",
+     0.34348
+    ],
+    [
+     "F02",
+     0.33778
+    ],
+    [
+     "F07",
+     0.33569
+    ],
+    [
+     "W02",
+     0.3354
+    ],
+    [
+     "X02",
+     0.33247
+    ],
+    [
+     "N25",
+     0.32924
+    ],
+    [
+     "N24",
+     0.3233
+    ],
+    [
+     "N13",
+     0.3228
+    ],
+    [
+     "E02",
+     0.32017
+    ],
+    [
+     "N16",
+     0.31831
+    ],
+    [
+     "N08",
+     0.31778
+    ],
+    [
+     "N07",
+     0.30882
+    ],
+    [
+     "N05",
+     0.30313
+    ],
+    [
+     "N17",
+     0.29537
+    ],
+    [
+     "N31",
+     0.29361
+    ],
+    [
+     "N27",
+     0.2858
+    ],
+    [
+     "G04",
+     0.2845
+    ],
+    [
+     "N14",
+     0.25995
+    ]
+   ],
+   "rank": 1
+  },
+  {
+   "q": "刚进实验室，组会上想问个基础问题，又怕暴露自己太菜。",
+   "theme": "给年轻人的话",
+   "targets": [
+    "N10"
+   ],
+   "why": "要触及在众人面前发问时，必须让大家知道自己有知识盲区的顾虑。",
+   "hits": [
+    [
+     "E03",
+     0.5702
+    ],
+    [
+     "E04",
+     0.55019
+    ],
+    [
+     "E05",
+     0.52441
+    ],
+    [
+     "F01",
+     0.52043
+    ],
+    [
+     "E07",
+     0.5158
+    ],
+    [
+     "N13",
+     0.51195
+    ],
+    [
+     "W04",
+     0.50449
+    ],
+    [
+     "N10",
+     0.49865
+    ],
+    [
+     "N23",
+     0.49051
+    ],
+    [
+     "N09",
+     0.48773
+    ],
+    [
+     "N29",
+     0.487
+    ],
+    [
+     "N27",
+     0.48453
+    ],
+    [
+     "P03",
+     0.4835
+    ],
+    [
+     "N06",
+     0.48149
+    ],
+    [
+     "G04",
+     0.48001
+    ],
+    [
+     "N32",
+     0.47352
+    ],
+    [
+     "N02",
+     0.47134
+    ],
+    [
+     "N11",
+     0.46865
+    ],
+    [
+     "E02",
+     0.46743
+    ],
+    [
+     "F07",
+     0.46604
+    ],
+    [
+     "N20",
+     0.46588
+    ],
+    [
+     "N04",
+     0.46517
+    ],
+    [
+     "W07",
+     0.46353
+    ],
+    [
+     "E06",
+     0.4607
+    ],
+    [
+     "G02",
+     0.46061
+    ],
+    [
+     "N33",
+     0.45289
+    ],
+    [
+     "N03",
+     0.45252
+    ],
+    [
+     "G01",
+     0.45194
+    ],
+    [
+     "X02",
+     0.44999
+    ],
+    [
+     "G06",
+     0.44842
+    ],
+    [
+     "N22",
+     0.44567
+    ],
+    [
+     "N28",
+     0.44456
+    ],
+    [
+     "N30",
+     0.44427
+    ],
+    [
+     "F05",
+     0.44362
+    ],
+    [
+     "N19",
+     0.44101
+    ],
+    [
+     "W06",
+     0.44028
+    ],
+    [
+     "W02",
+     0.43747
+    ],
+    [
+     "N14",
+     0.43712
+    ],
+    [
+     "W01",
+     0.43585
+    ],
+    [
+     "N26",
+     0.43209
+    ],
+    [
+     "N24",
+     0.43147
+    ],
+    [
+     "P01",
+     0.43099
+    ],
+    [
+     "X01",
+     0.43099
+    ],
+    [
+     "E01",
+     0.42975
+    ],
+    [
+     "F04",
+     0.42139
+    ],
+    [
+     "N17",
+     0.42092
+    ],
+    [
+     "G07",
+     0.42039
+    ],
+    [
+     "N07",
+     0.41805
+    ],
+    [
+     "N18",
+     0.41662
+    ],
+    [
+     "W03",
+     0.41261
+    ],
+    [
+     "N01",
+     0.40295
+    ],
+    [
+     "G05",
+     0.39544
+    ],
+    [
+     "E08",
+     0.39541
+    ],
+    [
+     "N15",
+     0.39445
+    ],
+    [
+     "N21",
+     0.39052
+    ],
+    [
+     "P02",
+     0.39017
+    ],
+    [
+     "W05",
+     0.38892
+    ],
+    [
+     "N08",
+     0.38875
+    ],
+    [
+     "F03",
+     0.38756
+    ],
+    [
+     "F06",
+     0.37744
+    ],
+    [
+     "G03",
+     0.37034
+    ],
+    [
+     "N31",
+     0.35855
+    ],
+    [
+     "N16",
+     0.35631
+    ],
+    [
+     "N12",
+     0.35393
+    ],
+    [
+     "N25",
+     0.34949
+    ],
+    [
+     "N05",
+     0.34065
+    ],
+    [
+     "F02",
+     0.32046
+    ]
+   ],
+   "rank": 8
+  },
+  {
+   "q": "拿刚学的知识给同学补课，对我自己有什么好处？",
+   "theme": "给年轻人的话",
+   "targets": [
+    "N23"
+   ],
+   "why": "要讲清教别人和加深自己理解之间的关系。",
+   "hits": [
+    [
+     "N23",
+     0.53318
+    ],
+    [
+     "N03",
+     0.5027
+    ],
+    [
+     "N29",
+     0.48512
+    ],
+    [
+     "G07",
+     0.47427
+    ],
+    [
+     "N19",
+     0.4634
+    ],
+    [
+     "P02",
+     0.46212
+    ],
+    [
+     "E05",
+     0.4609
+    ],
+    [
+     "P01",
+     0.4592
+    ],
+    [
+     "X02",
+     0.45824
+    ],
+    [
+     "N11",
+     0.45205
+    ],
+    [
+     "N28",
+     0.45044
+    ],
+    [
+     "N22",
+     0.44538
+    ],
+    [
+     "W05",
+     0.44329
+    ],
+    [
+     "E01",
+     0.44147
+    ],
+    [
+     "N26",
+     0.43642
+    ],
+    [
+     "N20",
+     0.43553
+    ],
+    [
+     "N10",
+     0.42503
+    ],
+    [
+     "P03",
+     0.42117
+    ],
+    [
+     "N14",
+     0.41599
+    ],
+    [
+     "G01",
+     0.41472
+    ],
+    [
+     "N07",
+     0.41338
+    ],
+    [
+     "W02",
+     0.40692
+    ],
+    [
+     "F04",
+     0.40535
+    ],
+    [
+     "N17",
+     0.40512
+    ],
+    [
+     "W04",
+     0.40452
+    ],
+    [
+     "N02",
+     0.40396
+    ],
+    [
+     "N09",
+     0.40327
+    ],
+    [
+     "G02",
+     0.40169
+    ],
+    [
+     "G03",
+     0.4
+    ],
+    [
+     "G04",
+     0.39981
+    ],
+    [
+     "E06",
+     0.39942
+    ],
+    [
+     "N24",
+     0.39884
+    ],
+    [
+     "N06",
+     0.39586
+    ],
+    [
+     "N18",
+     0.39576
+    ],
+    [
+     "W03",
+     0.39484
+    ],
+    [
+     "N27",
+     0.39197
+    ],
+    [
+     "F01",
+     0.39035
+    ],
+    [
+     "N25",
+     0.3897
+    ],
+    [
+     "W01",
+     0.38882
+    ],
+    [
+     "E03",
+     0.38657
+    ],
+    [
+     "X01",
+     0.3807
+    ],
+    [
+     "W06",
+     0.37874
+    ],
+    [
+     "E04",
+     0.37809
+    ],
+    [
+     "N33",
+     0.37425
+    ],
+    [
+     "E07",
+     0.3698
+    ],
+    [
+     "N04",
+     0.36442
+    ],
+    [
+     "N01",
+     0.36326
+    ],
+    [
+     "N30",
+     0.36094
+    ],
+    [
+     "N32",
+     0.36044
+    ],
+    [
+     "N15",
+     0.35875
+    ],
+    [
+     "N12",
+     0.35157
+    ],
+    [
+     "G06",
+     0.3495
+    ],
+    [
+     "E02",
+     0.34466
+    ],
+    [
+     "E08",
+     0.34386
+    ],
+    [
+     "N21",
+     0.33449
+    ],
+    [
+     "N16",
+     0.33202
+    ],
+    [
+     "G05",
+     0.32448
+    ],
+    [
+     "N13",
+     0.32173
+    ],
+    [
+     "F05",
+     0.32051
+    ],
+    [
+     "F06",
+     0.31843
+    ],
+    [
+     "N05",
+     0.31831
+    ],
+    [
+     "F07",
+     0.31782
+    ],
+    [
+     "N31",
+     0.30671
+    ],
+    [
+     "F03",
+     0.3047
+    ],
+    [
+     "W07",
+     0.3039
+    ],
+    [
+     "F02",
+     0.2938
+    ],
+    [
+     "N08",
+     0.28997
+    ]
+   ],
+   "rank": 1
+  },
+  {
+   "q": "第一次创业，原型还很粗糙，迟迟不敢给真实用户看。",
+   "theme": "给年轻人的话",
+   "targets": [
+    "N13",
+    "N21"
+   ],
+   "why": "能点出过分珍惜创意会拖延现实检验，或直接回应开头做得不够好就不敢行动的顾虑。",
+   "hits": [
+    [
+     "X01",
+     0.50242
+    ],
+    [
+     "F04",
+     0.49099
+    ],
+    [
+     "N06",
+     0.48525
+    ],
+    [
+     "E04",
+     0.46879
+    ],
+    [
+     "E05",
+     0.46567
+    ],
+    [
+     "N32",
+     0.46544
+    ],
+    [
+     "W07",
+     0.4526
+    ],
+    [
+     "G02",
+     0.45204
+    ],
+    [
+     "N13",
+     0.44982
+    ],
+    [
+     "G06",
+     0.43395
+    ],
+    [
+     "F05",
+     0.43204
+    ],
+    [
+     "N21",
+     0.42722
+    ],
+    [
+     "W04",
+     0.42612
+    ],
+    [
+     "N28",
+     0.42432
+    ],
+    [
+     "F01",
+     0.42304
+    ],
+    [
+     "E03",
+     0.42179
+    ],
+    [
+     "G05",
+     0.42161
+    ],
+    [
+     "E01",
+     0.41477
+    ],
+    [
+     "P02",
+     0.41295
+    ],
+    [
+     "N33",
+     0.41234
+    ],
+    [
+     "E06",
+     0.41217
+    ],
+    [
+     "N10",
+     0.41081
+    ],
+    [
+     "N25",
+     0.40643
+    ],
+    [
+     "E02",
+     0.40593
+    ],
+    [
+     "N22",
+     0.40546
+    ],
+    [
+     "P03",
+     0.40502
+    ],
+    [
+     "F07",
+     0.39869
+    ],
+    [
+     "W05",
+     0.39678
+    ],
+    [
+     "N31",
+     0.39621
+    ],
+    [
+     "N27",
+     0.39609
+    ],
+    [
+     "N24",
+     0.39381
+    ],
+    [
+     "N17",
+     0.39337
+    ],
+    [
+     "G01",
+     0.38892
+    ],
+    [
+     "N11",
+     0.3881
+    ],
+    [
+     "G07",
+     0.38789
+    ],
+    [
+     "F06",
+     0.38674
+    ],
+    [
+     "N09",
+     0.38154
+    ],
+    [
+     "N26",
+     0.38115
+    ],
+    [
+     "E08",
+     0.38109
+    ],
+    [
+     "E07",
+     0.38042
+    ],
+    [
+     "W01",
+     0.3801
+    ],
+    [
+     "W02",
+     0.37481
+    ],
+    [
+     "N23",
+     0.37474
+    ],
+    [
+     "X02",
+     0.37392
+    ],
+    [
+     "N03",
+     0.37361
+    ],
+    [
+     "N29",
+     0.37236
+    ],
+    [
+     "P01",
+     0.37234
+    ],
+    [
+     "F03",
+     0.37147
+    ],
+    [
+     "N01",
+     0.36909
+    ],
+    [
+     "W06",
+     0.36902
+    ],
+    [
+     "G03",
+     0.3683
+    ],
+    [
+     "N02",
+     0.36745
+    ],
+    [
+     "W03",
+     0.36575
+    ],
+    [
+     "N20",
+     0.36416
+    ],
+    [
+     "N04",
+     0.36089
+    ],
+    [
+     "N18",
+     0.35497
+    ],
+    [
+     "F02",
+     0.35432
+    ],
+    [
+     "G04",
+     0.35383
+    ],
+    [
+     "N30",
+     0.34705
+    ],
+    [
+     "N05",
+     0.34292
+    ],
+    [
+     "N15",
+     0.33083
+    ],
+    [
+     "N08",
+     0.32809
+    ],
+    [
+     "N19",
+     0.32477
+    ],
+    [
+     "N07",
+     0.31907
+    ],
+    [
+     "N14",
+     0.31155
+    ],
+    [
+     "N16",
+     0.30823
+    ],
+    [
+     "N12",
+     0.30669
+    ]
+   ],
+   "rank": 9
+  },
+  {
+   "q": "AI 产业里，做应用的公司还能分到多少利润，还是都让底层模型厂商赚走了？",
+   "theme": "未来与选择",
+   "targets": [
+    "F02"
+   ],
+   "why": "要比较基础模型与配套系统分别能获取多少价值。只谈 AI 的总体经济收益不够。",
+   "hits": [
+    [
+     "F02",
+     0.58642
+    ],
+    [
+     "F04",
+     0.49987
+    ],
+    [
+     "P02",
+     0.48005
+    ],
+    [
+     "F01",
+     0.47945
+    ],
+    [
+     "G03",
+     0.46609
+    ],
+    [
+     "N32",
+     0.45437
+    ],
+    [
+     "F06",
+     0.44854
+    ],
+    [
+     "G02",
+     0.44361
+    ],
+    [
+     "G07",
+     0.43657
+    ],
+    [
+     "F03",
+     0.43046
+    ],
+    [
+     "E04",
+     0.42413
+    ],
+    [
+     "F05",
+     0.42248
+    ],
+    [
+     "P01",
+     0.41111
+    ],
+    [
+     "W02",
+     0.41005
+    ],
+    [
+     "N28",
+     0.40955
+    ],
+    [
+     "G06",
+     0.40465
+    ],
+    [
+     "P03",
+     0.40312
+    ],
+    [
+     "E03",
+     0.39228
+    ],
+    [
+     "X01",
+     0.39155
+    ],
+    [
+     "N20",
+     0.38485
+    ],
+    [
+     "W07",
+     0.38292
+    ],
+    [
+     "N11",
+     0.37974
+    ],
+    [
+     "N04",
+     0.37708
+    ],
+    [
+     "N19",
+     0.37434
+    ],
+    [
+     "E07",
+     0.36465
+    ],
+    [
+     "N30",
+     0.36255
+    ],
+    [
+     "W06",
+     0.35832
+    ],
+    [
+     "E06",
+     0.35732
+    ],
+    [
+     "N10",
+     0.35716
+    ],
+    [
+     "W04",
+     0.35633
+    ],
+    [
+     "G01",
+     0.35588
+    ],
+    [
+     "G04",
+     0.3558
+    ],
+    [
+     "N26",
+     0.35539
+    ],
+    [
+     "E08",
+     0.35155
+    ],
+    [
+     "N33",
+     0.34645
+    ],
+    [
+     "W03",
+     0.34102
+    ],
+    [
+     "F07",
+     0.3378
+    ],
+    [
+     "E05",
+     0.33344
+    ],
+    [
+     "X02",
+     0.33277
+    ],
+    [
+     "N15",
+     0.32887
+    ],
+    [
+     "N29",
+     0.32712
+    ],
+    [
+     "W05",
+     0.32584
+    ],
+    [
+     "N03",
+     0.32396
+    ],
+    [
+     "N01",
+     0.32258
+    ],
+    [
+     "N17",
+     0.32204
+    ],
+    [
+     "E01",
+     0.3173
+    ],
+    [
+     "N22",
+     0.31362
+    ],
+    [
+     "N21",
+     0.31321
+    ],
+    [
+     "N25",
+     0.30973
+    ],
+    [
+     "N13",
+     0.30743
+    ],
+    [
+     "N09",
+     0.30507
+    ],
+    [
+     "W01",
+     0.30409
+    ],
+    [
+     "N05",
+     0.30307
+    ],
+    [
+     "G05",
+     0.30032
+    ],
+    [
+     "N23",
+     0.29672
+    ],
+    [
+     "E02",
+     0.29117
+    ],
+    [
+     "N06",
+     0.28904
+    ],
+    [
+     "N14",
+     0.28744
+    ],
+    [
+     "N31",
+     0.27277
+    ],
+    [
+     "N27",
+     0.2676
+    ],
+    [
+     "N18",
+     0.26716
+    ],
+    [
+     "N16",
+     0.26616
+    ],
+    [
+     "N24",
+     0.25328
+    ],
+    [
+     "N02",
+     0.25267
+    ],
+    [
+     "N07",
+     0.23756
+    ],
+    [
+     "N08",
+     0.23413
+    ],
+    [
+     "N12",
+     0.21351
+    ]
+   ],
+   "rank": 1
+  },
+  {
+   "q": "新工具出来后，选课题时该回头看看哪些曾经被放弃的设想？",
+   "theme": "未来与选择",
+   "targets": [
+    "E07",
+    "E01"
+   ],
+   "why": "要点出条件改变后，原来不可行的尝试可能重新值得做。只建议保持好奇或坚持不懈不够。",
+   "hits": [
+    [
+     "W06",
+     0.5743
+    ],
+    [
+     "E05",
+     0.5105
+    ],
+    [
+     "P03",
+     0.50675
+    ],
+    [
+     "E04",
+     0.50248
+    ],
+    [
+     "E07",
+     0.49984
+    ],
+    [
+     "N20",
+     0.49611
+    ],
+    [
+     "N09",
+     0.48325
+    ],
+    [
+     "G01",
+     0.48244
+    ],
+    [
+     "E03",
+     0.47939
+    ],
+    [
+     "E01",
+     0.47143
+    ],
+    [
+     "N19",
+     0.46756
+    ],
+    [
+     "F01",
+     0.46215
+    ],
+    [
+     "N31",
+     0.45649
+    ],
+    [
+     "E06",
+     0.45223
+    ],
+    [
+     "N29",
+     0.44486
+    ],
+    [
+     "G06",
+     0.44021
+    ],
+    [
+     "W04",
+     0.43639
+    ],
+    [
+     "N27",
+     0.43513
+    ],
+    [
+     "N15",
+     0.43491
+    ],
+    [
+     "N02",
+     0.43384
+    ],
+    [
+     "N33",
+     0.43279
+    ],
+    [
+     "N26",
+     0.43224
+    ],
+    [
+     "N06",
+     0.43102
+    ],
+    [
+     "G02",
+     0.42919
+    ],
+    [
+     "N13",
+     0.42801
+    ],
+    [
+     "N03",
+     0.42765
+    ],
+    [
+     "G04",
+     0.42459
+    ],
+    [
+     "E02",
+     0.42423
+    ],
+    [
+     "N30",
+     0.4226
+    ],
+    [
+     "F07",
+     0.41144
+    ],
+    [
+     "N10",
+     0.41056
+    ],
+    [
+     "N08",
+     0.40565
+    ],
+    [
+     "N21",
+     0.40269
+    ],
+    [
+     "F05",
+     0.40199
+    ],
+    [
+     "N11",
+     0.40036
+    ],
+    [
+     "P01",
+     0.39912
+    ],
+    [
+     "W03",
+     0.39838
+    ],
+    [
+     "N04",
+     0.39836
+    ],
+    [
+     "N17",
+     0.39746
+    ],
+    [
+     "F02",
+     0.39705
+    ],
+    [
+     "G07",
+     0.3961
+    ],
+    [
+     "X02",
+     0.39281
+    ],
+    [
+     "W05",
+     0.3927
+    ],
+    [
+     "N14",
+     0.38965
+    ],
+    [
+     "N23",
+     0.38743
+    ],
+    [
+     "N24",
+     0.38734
+    ],
+    [
+     "X01",
+     0.38005
+    ],
+    [
+     "W02",
+     0.37913
+    ],
+    [
+     "G05",
+     0.37705
+    ],
+    [
+     "N32",
+     0.37482
+    ],
+    [
+     "N18",
+     0.37457
+    ],
+    [
+     "P02",
+     0.3734
+    ],
+    [
+     "F06",
+     0.37319
+    ],
+    [
+     "N22",
+     0.36703
+    ],
+    [
+     "N01",
+     0.36603
+    ],
+    [
+     "N28",
+     0.36542
+    ],
+    [
+     "W01",
+     0.36525
+    ],
+    [
+     "N25",
+     0.36314
+    ],
+    [
+     "E08",
+     0.35998
+    ],
+    [
+     "G03",
+     0.3567
+    ],
+    [
+     "N16",
+     0.34471
+    ],
+    [
+     "F03",
+     0.34422
+    ],
+    [
+     "N05",
+     0.33631
+    ],
+    [
+     "W07",
+     0.32825
+    ],
+    [
+     "N12",
+     0.32503
+    ],
+    [
+     "F04",
+     0.31778
+    ],
+    [
+     "N07",
+     0.2706
+    ]
+   ],
+   "rank": 5
+  },
+  {
+   "q": "明知道算力需求会涨，为什么现在就把机房备齐也可能亏惨？",
+   "theme": "未来与选择",
+   "targets": [
+    "F05"
+   ],
+   "why": "要把需求方向看对和建设采购时点误判区分开，并指出时间错配会造成损失。",
+   "hits": [
+    [
+     "F01",
+     0.5292
+    ],
+    [
+     "W07",
+     0.52101
+    ],
+    [
+     "F05",
+     0.49144
+    ],
+    [
+     "N04",
+     0.4828
+    ],
+    [
+     "E07",
+     0.47834
+    ],
+    [
+     "P03",
+     0.47191
+    ],
+    [
+     "G04",
+     0.45915
+    ],
+    [
+     "E05",
+     0.45063
+    ],
+    [
+     "E01",
+     0.4396
+    ],
+    [
+     "E02",
+     0.43072
+    ],
+    [
+     "F04",
+     0.42625
+    ],
+    [
+     "G01",
+     0.42461
+    ],
+    [
+     "N33",
+     0.42316
+    ],
+    [
+     "N28",
+     0.42295
+    ],
+    [
+     "N11",
+     0.42189
+    ],
+    [
+     "N20",
+     0.41777
+    ],
+    [
+     "N10",
+     0.41751
+    ],
+    [
+     "E06",
+     0.41499
+    ],
+    [
+     "F06",
+     0.41364
+    ],
+    [
+     "G07",
+     0.41212
+    ],
+    [
+     "W03",
+     0.40494
+    ],
+    [
+     "P02",
+     0.40408
+    ],
+    [
+     "E04",
+     0.40197
+    ],
+    [
+     "G06",
+     0.40172
+    ],
+    [
+     "E03",
+     0.40071
+    ],
+    [
+     "W02",
+     0.39912
+    ],
+    [
+     "X01",
+     0.39849
+    ],
+    [
+     "N30",
+     0.3974
+    ],
+    [
+     "G03",
+     0.3971
+    ],
+    [
+     "W04",
+     0.39275
+    ],
+    [
+     "G02",
+     0.38896
+    ],
+    [
+     "N27",
+     0.3888
+    ],
+    [
+     "X02",
+     0.38633
+    ],
+    [
+     "N07",
+     0.38513
+    ],
+    [
+     "N01",
+     0.38181
+    ],
+    [
+     "P01",
+     0.37992
+    ],
+    [
+     "N03",
+     0.37986
+    ],
+    [
+     "N32",
+     0.37777
+    ],
+    [
+     "N16",
+     0.37661
+    ],
+    [
+     "N19",
+     0.37432
+    ],
+    [
+     "W05",
+     0.37273
+    ],
+    [
+     "N13",
+     0.37206
+    ],
+    [
+     "N24",
+     0.37041
+    ],
+    [
+     "F02",
+     0.36993
+    ],
+    [
+     "N31",
+     0.36803
+    ],
+    [
+     "N18",
+     0.3676
+    ],
+    [
+     "N02",
+     0.36579
+    ],
+    [
+     "W01",
+     0.36432
+    ],
+    [
+     "N15",
+     0.36426
+    ],
+    [
+     "F07",
+     0.36316
+    ],
+    [
+     "N09",
+     0.36197
+    ],
+    [
+     "N29",
+     0.36156
+    ],
+    [
+     "N17",
+     0.36042
+    ],
+    [
+     "N25",
+     0.35478
+    ],
+    [
+     "N23",
+     0.3541
+    ],
+    [
+     "N26",
+     0.35258
+    ],
+    [
+     "F03",
+     0.35238
+    ],
+    [
+     "N22",
+     0.33543
+    ],
+    [
+     "N14",
+     0.33341
+    ],
+    [
+     "N06",
+     0.32697
+    ],
+    [
+     "W06",
+     0.3254
+    ],
+    [
+     "N21",
+     0.32023
+    ],
+    [
+     "N12",
+     0.31
+    ],
+    [
+     "G05",
+     0.3081
+    ],
+    [
+     "N08",
+     0.30071
+    ],
+    [
+     "E08",
+     0.29465
+    ],
+    [
+     "N05",
+     0.28434
+    ]
+   ],
+   "rank": 3
+  }
+ ]
+}

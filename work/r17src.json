@@ -1,0 +1,82 @@
+[
+  {
+    "who": "Boris Cherny",
+    "date": "2026-12-20",
+    "original": "Usually, I remember that I did it.",
+    "zh": "一般来说，我还是记得这事是我干的。",
+    "context": "他在公司群里表扬一项新功能，同事提醒他，前一天晚上给机器人布置这个任务的就是他本人。",
+    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/",
+    "locator": "Lex Fridman #507，00:45:09 起讲经过，00:45:42 段末是包袱。",
+    "video": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=2709s"
+  },
+  {
+    "who": "Boris Cherny",
+    "date": "2026-12-20",
+    "original": "the more that I automate, the more work there is.",
+    "zh": "我自动化得越多，活儿就越多。",
+    "context": "他本来盘算着让 AI 包办编程，自己就能回家做味噌，后来发现了一条新规律。",
+    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/",
+    "locator": "Lex Fridman #507，01:54:28 讲做味噌的打算，下一段给出答案。",
+    "video": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=6868s"
+  },
+  {
+    "who": "Ankur Moitra",
+    "date": "2026-10-26",
+    "original": "If I don’t signal brand value, I don’t know what I’m doing.",
+    "zh": "我要是连个门面都没撑起来，那我也不知道自己是干嘛的了。",
+    "context": "主持人说酒店门童除了开门，还能彰显酒店的档次。这位数学家一听，觉得自己和门童有不少共同点。",
+    "url": "https://lexfridman.com/math-ai-crisis-transcript",
+    "locator": "Lex Fridman #503，00:21:49 解释门童的作用，00:22:23 接话。",
+    "video": "https://www.youtube.com/watch?v=ZAzWPE9CItg&t=1309s"
+  },
+  {
+    "who": "David Heinemeier Hansson（DHH）",
+    "date": "2026-08-26",
+    "original": "“I only use 5%.” Yeah, well, we all use a different 5%.",
+    "zh": "“我只用到了 5%。”对，咱们每个人用的那 5% 都不一样。",
+    "context": "谈到能不能自己重写一套办公软件时，DHH 讲了这个有关微软 Office 的老笑话。",
+    "url": "https://lexfridman.com/dhh-2-transcript",
+    "locator": "Lex Fridman #501，00:25:21 段末。",
+    "video": "https://www.youtube.com/watch?v=NYFGCESmikA&t=1521s"
+  },
+  {
+    "who": "Peter Steinberger",
+    "date": "2026-02-11",
+    "original": "Isn’t, isn’t it funny how they completely blunder AI, and yet everybody’s buying Mac Minis?",
+    "zh": "你说好不好笑，苹果把 AI 搞砸了，结果大家都在买 Mac mini。",
+    "context": "OpenClaw 的开发者调侃苹果，自己家的 AI 被嫌弃，卖给别人跑 AI 的电脑倒是抢手。",
+    "url": "https://lexfridman.com/peter-steinberger-transcript",
+    "locator": "Lex Fridman #491，01:57:12。个人调侃，无销量统计。",
+    "video": "https://www.youtube.com/watch?v=YFjfBk8HI5o&t=7032s"
+  },
+  {
+    "who": "黄仁勋",
+    "date": "2026-01-21",
+    "original": "you would probably think the two of us are typists.",
+    "zh": "你大概会以为，我俩都是打字员。",
+    "context": "他请观众想象一下，假如只看监控里他和贝莱德 CEO 拉里·芬克上班时的动作，会猜他们是干什么的？",
+    "url": "https://blogs.nvidia.com/blog/davos-wef-blackrock-ceo-larry-fink-jensen-huang/",
+    "locator": "英伟达达沃斯现场报道，页内搜 typists。视频为论坛官方全场。",
+    "video": "https://www.youtube.com/watch?v=hoDYYCyxMuE"
+  },
+  {
+    "who": "陶哲轩",
+    "date": "2025-06-14",
+    "original": "I sometimes joke that basically AI has to go through grad school",
+    "zh": "我有时开玩笑说，AI 也得去读个研。",
+    "context": "数学家只爱发表做对的题，走过的弯路又不好意思写。要让 AI 补上这段，陶哲轩连交作业、找老师答疑都替它安排好了。",
+    "url": "https://lexfridman.com/terence-tao-transcript/",
+    "locator": "Lex Fridman #472，02:04:16 这一段的后半句，节选。",
+    "video": "https://www.youtube.com/watch?v=HUkBz-cdB-k&t=7456s"
+  },
+  {
+    "who": "Anthropic 前沿红队（研究报告）",
+    "date": "2025-06-27",
+    "original": "If Anthropic were deciding today to expand into the in-office vending market, we would not hire Claudius.",
+    "zh": "如果 Anthropic 今天决定进军办公室零售业，我们不会录用 Claudius。",
+    "context": "AI 店长给公司员工打七五折。有同事提醒它，你的顾客里有 99% 都是公司员工。",
+    "url": "https://www.anthropic.com/research/project-vend-1",
+    "locator": "Claude’s performance review 第一段，略去脚注序号。99% 是员工的说法。",
+    "video": ""
+  }
+]

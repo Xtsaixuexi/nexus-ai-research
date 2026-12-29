@@ -1,0 +1,6 @@
+# Preserve the snapshot byte for byte, including Windows launchers and UTF-8 BOMs.
+* -text
+*.jpg binary
+*.png binary
+*.mp3 binary
+*.mp4 binary

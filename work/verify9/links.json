@@ -1,0 +1,52 @@
+[
+  {
+    "ticker": "MSFT",
+    "quarter": "2022Q2",
+    "annualUrl": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+    "nineMonthsUrl": "https://www.sec.gov/Archives/edgar/data/789019/000156459022015675/msft-10q_20220331.htm",
+    "fiscalYearCapex": 23886,
+    "nineMonthCapex": 17015,
+    "quarterCapex": 6871,
+    "unit": "USD millions"
+  },
+  {
+    "ticker": "MSFT",
+    "quarter": "2026Q2",
+    "annualUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+    "nineMonthsUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
+    "fiscalYearCapex": 115948,
+    "nineMonthCapex": 80146,
+    "quarterCapex": 35802,
+    "unit": "USD millions"
+  },
+  {
+    "ticker": "META",
+    "quarter": "2025Q4",
+    "annualUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+    "nineMonthsUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/meta-20250930.htm",
+    "fiscalYearCapex": 69691,
+    "nineMonthCapex": 48308,
+    "quarterCapex": 21383,
+    "unit": "USD millions"
+  },
+  {
+    "ticker": "GOOGL",
+    "quarter": "2024Q4",
+    "annualUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+    "nineMonthsUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000118/goog-20240930.htm",
+    "fiscalYearCapex": 52535,
+    "nineMonthCapex": 38259,
+    "quarterCapex": 14276,
+    "unit": "USD millions"
+  },
+  {
+    "ticker": "AMZN",
+    "quarter": "2023Q4",
+    "annualUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+    "nineMonthsUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000018/amzn-20230930.htm",
+    "fiscalYearCapex": 52729,
+    "nineMonthCapex": 38141,
+    "quarterCapex": 14588,
+    "unit": "USD millions"
+  }
+]

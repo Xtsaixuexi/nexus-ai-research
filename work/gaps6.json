@@ -1,0 +1,196 @@
+{
+ "names": {
+  "dohmke": "Thomas Dohmke",
+  "finn": "Chelsea Finn",
+  "pachocki": "Jakub Pachocki",
+  "sidor": "Szymon Sidor",
+  "andrewing": "Andrew Ng",
+  "handley": "Mark Handley",
+  "stein": "Greg Steinbrecher",
+  "borth": "Damian Borth",
+  "zoubin": "Zoubin Ghahramani"
+ },
+ "entries": [
+  {
+   "id": "y25ghai",
+   "date": "2025-03-13",
+   "show": "No Priors",
+   "hosts": [
+    "sarah",
+    "elad"
+   ],
+   "guests": [
+    "dohmke"
+   ],
+   "topic": "编程智能体",
+   "q": "代码补全变成多步代理后，每次合格交付究竟要花多少？",
+   "what": "GitHub 时任 CEO Thomas Dohmke 谈到 Copilot 如何改变开发流程，逐步引入 Agent Mode，以及 AI 对软件定价和接口选择的影响。",
+   "ask": "把本地仓库里的同一批小改动交给代码补全和代理两种流程。计入审查、测试与返工，比较每次测试通过且被接受的变更所需时间和费用。",
+   "cue": "10:40 代理模式 · 32:17 软件定价 · 39:16 接口选择",
+   "url": "https://podcasts.apple.com/us/podcast/copilot-agent-mode-and-the-new-world-of-dev/id1668002688?i=1000699013575",
+   "alt": "https://www.youtube.com/watch?v=XqvNnl2AJko&t=640s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y25finn",
+   "date": "2025-03-20",
+   "show": "No Priors",
+   "hosts": [
+    "elad"
+   ],
+   "guests": [
+    "finn"
+   ],
+   "topic": "机器人与泛化",
+   "q": "相同数量的机器人演示，环境多样性能带来多少迁移收益？",
+   "what": "Chelsea Finn 与 Elad Gil 讨论 Physical Intelligence 的模型架构、训练资料多样性与机器人泛化问题，还比较了机器人和自动驾驶的发展路径。",
+   "ask": "用轻量二维模拟器固定示范条数，比较单一和多样环境训练的小策略。在未见过的物体摆放和摩擦条件下记录完成率。",
+   "cue": "05:13 架构 · 07:39 训练数据多样性 · 本期由 Gil 单独采访",
+   "url": "https://podcasts.apple.com/ng/podcast/the-robotics-revolution-with-physical/id1668002688?i=1000700093570",
+   "alt": "https://www.youtube.com/watch?v=AzqsJk1f12k&t=459s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y25agi5",
+   "date": "2025-08-15",
+   "show": "OpenAI",
+   "hosts": [
+    "andrew"
+   ],
+   "guests": [
+    "pachocki",
+    "sidor"
+   ],
+   "topic": "自动科研与评测",
+   "q": "竞赛分数接近上限后，怎样分辨模型会不会识别自己解不出的题？",
+   "what": "Pachocki 和 Sidor 与 Andrew Mayne 讨论科研自动化、竞赛结果能说明什么、基准饱和，以及识别模型无法求解的问题。",
+   "ask": "从公开题库选一批答案可查的题，并构造缺少必要信息的版本。按类型统计答对率、应当放弃却作答的比例和可解题误拒率。",
+   "cue": "第 5 期 · 06:30 科研自动化 · 14:30 测试饱和 · 21:45 识别能力边界",
+   "url": "https://podcasts.apple.com/us/podcast/defining-agi-and-the-road-ahead-episode-5/id1820330260?i=1000722105229",
+   "alt": "https://www.youtube.com/watch?v=yBzStBK6Z8c&t=870s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y25ng",
+   "date": "2025-08-21",
+   "show": "No Priors",
+   "hosts": [
+    "sarah",
+    "elad"
+   ],
+   "guests": [
+    "andrewing"
+   ],
+   "topic": "创业与开发效率",
+   "q": "AI 加快写代码后，小团队的交付瓶颈移到了哪里？",
+   "what": "吴恩达与两位主持讨论智能体、AI 辅助编程与项目管理。他还谈到精简团队的价值，以及非工程岗学习编程的理由。",
+   "ask": "选同一项目中范围接近的功能，分开记录需求澄清、编程、评审和验收的时间。编程时间降低时，总交付时间是否同步下降？",
+   "cue": "09:05 编程方式 · 11:35 项目管理 · 28:21 小团队价值",
+   "url": "https://podcasts.apple.com/us/podcast/how-agentic-ai-is-transforming-the-startup-landscape/id1668002688?i=1000722935598",
+   "alt": "https://www.youtube.com/watch?v=SYisFbhR7xs&t=695s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y26mrc",
+   "date": "2026-05-06",
+   "show": "OpenAI",
+   "hosts": [
+    "andrew"
+   ],
+   "guests": [
+    "handley",
+    "stein"
+   ],
+   "topic": "训练基础设施",
+   "q": "为什么少量慢连接会抬高整轮训练的成本？",
+   "what": "Mark Handley 和 Greg Steinbrecher 讨论多台 GPU 同步训练时的等待成本，说明多路径可靠连接协议 MRC 如何应对部分网络路径的故障。",
+   "ask": "用普通电脑模拟一批必须互相等待的工作节点，固定平均通信延迟、改变极慢通信的出现频率。比较每轮耗时的第 95 百分位和总空等时长。",
+   "cue": "第 18 期 · 10:05 等待与故障 · 15:19 MRC · 18:59 绕行故障",
+   "url": "https://podcasts.apple.com/us/podcast/why-ai-needs-a-new-kind-of-supercomputer-network-episode-18/id1820330260?i=1000766434809",
+   "alt": "https://www.youtube.com/watch?v=TiW96H5HmAw&t=605s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y26borth",
+   "date": "2026-07-27",
+   "show": "TWIML",
+   "hosts": [
+    "samc"
+   ],
+   "guests": [
+    "borth"
+   ],
+   "topic": "模型再利用",
+   "q": "从已经训练好的模型中学习，怎样排除重复权重带来的虚高成绩？",
+   "what": "Damian Borth 讲解把已训练的神经网络权重作为学习资料的思路，讨论权重对称性、模型库筛选和跨架构迁移的难点。",
+   "ask": "生成一批极小网络的训练快照，在随机切分和按初始模型分组切分下，分别用权重统计量预测验证准确率。比较两种切分的误差。",
+   "cue": "第 772 期 · 10:50 权重空间 · 17:17 对称性 · 22:59 模型筛选",
+   "url": "https://twimlai.com/podcast/twimlai/why-models-are-ais-next-training-dataset",
+   "alt": "https://www.youtube.com/watch?v=sVeEc3H6bA4&t=650s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y26uncert",
+   "date": "2026-08-26",
+   "show": "Google DeepMind",
+   "hosts": [
+    "hannah"
+   ],
+   "guests": [
+    "zoubin"
+   ],
+   "topic": "推理与不确定性",
+   "q": "模型说自己有九成把握时，十次真的能答对九次吗？",
+   "what": "Hannah Fry 与 Zoubin Ghahramani 讨论信心和正确率的差别、贝叶斯方法，以及在现实场景中如何理解模型的不确定性。",
+   "ask": "保存一批有标准答案的问题、回答与概率。按信心分箱画出实际正确率，再对照两个主题，检验同一置信阈值能否控制错误率。",
+   "cue": "07:45 正确率与信心 · 16:10 贝叶斯方法 · 26:30 现实应用",
+   "url": "https://podcasts.apple.com/gb/podcast/the-mathematics-of-ai-uncertainty/id1476316441?i=1000786073670",
+   "alt": "https://www.youtube.com/watch?v=tBjgCj_dGZM&t=465s",
+   "kind": "访谈"
+  }
+ ],
+ "ratings": {
+  "y25ghai": [
+   "tool",
+   "21222",
+   "计入人工审查和修正时间后，代理模式的节省幅度可能改变。",
+   "有分章和厂商一手说明。可在小仓库上试做对照，定价与真实使用量需另查当期记录。"
+  ],
+  "y25finn": [
+   "world",
+   "21211",
+   "在示范总量相同的条件下，环境覆盖范围可能影响策略在陌生条件下的表现。",
+   "可定位到训练数据讨论。简化仿真能检验部分假设，实际机械臂的感知误差和执行成本还需单独实验。"
+  ],
+  "y25agi5": [
+   "auto",
+   "22211",
+   "在高正确率的常规题之外，加入信息不完备的题目能检验模型是否会合理停下。",
+   "章节明确，改写题目与核对回答可以在本机完成。竞赛和缺失信息题仍无法覆盖开放科研的全部难度。"
+  ],
+  "y25ng": [
+   "jobs",
+   "21122",
+   "团队交付的收益还取决于需求沟通和验收速度。",
+   "有章节与明确组织建议。个人可先记录项目耗时，比较团队大小的效果还需要可比的组织样本。"
+  ],
+  "y26mrc": [
+   "cost",
+   "21221",
+   "在同步任务里，最慢的一批传输可能比平均速度更能解释总设备空闲成本。",
+   "有协议和故障章节。模拟可以验证同步等待机制，不能估计真实集群的节省比例，也不能直接推断小模型推理费用。"
+  ],
+  "y26borth": [
+   "cost",
+   "22211",
+   "模型库里同一训练过程的多个快照可能让随机切分高估跨模型迁移能力。",
+   "有明确章节点，极小网络实验可用 CPU 完成。其结果仍无法确定大规模预训练节省多少。"
+  ],
+  "y26uncert": [
+   "search",
+   "22221",
+   "一个主题上校准好的置信度，在另一个主题上仍可能过度自信。",
+   "可按视频章节核对讨论，分箱统计与跨主题对照只需表格或脚本。小样本分箱波动要报告。"
+  ]
+ }
+}
