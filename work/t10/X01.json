@@ -1,0 +1,78 @@
+{
+ "key": "X01",
+ "person": "Jensen Huang",
+ "show": "Stanford SIEPR Economic Summit",
+ "date": "2024-03-07",
+ "url": "https://www.youtube.com/watch?v=cEg8cOx7UZk",
+ "source": "https://www.youtube.com/watch?v=cEg8cOx7UZk",
+ "focus": 2278,
+ "start": 2281,
+ "end": 2287.84,
+ "en": "Greatness is not intelligence. Greatness comes from character. And character isn’t formed out of smart people. It’s formed out of people who suffered.",
+ "frames": [
+  {
+   "jpg": "X01_0.jpg",
+   "at": 2281.02,
+   "stop": 2281.07,
+   "width": 854
+  },
+  {
+   "jpg": "X01_1.jpg",
+   "at": 2282.01,
+   "stop": 2282.08,
+   "width": 854
+  },
+  {
+   "jpg": "X01_2.jpg",
+   "at": 2282.92,
+   "stop": 2282.96,
+   "width": 854
+  },
+  {
+   "jpg": "X01_3.jpg",
+   "at": 2284.16,
+   "stop": 2284.19,
+   "width": 854
+  },
+  {
+   "jpg": "X01_4.jpg",
+   "at": 2285.03,
+   "stop": 2285.1,
+   "width": 854
+  },
+  {
+   "jpg": "X01_5.jpg",
+   "at": 2286.42,
+   "stop": 2286.48,
+   "width": 854
+  },
+  {
+   "jpg": "X01_6.jpg",
+   "at": 2287.31,
+   "stop": 2287.38,
+   "width": 854
+  }
+ ],
+ "title": "Keynote by NVIDIA CEO Jensen Huang at 2024 SIEPR Economic Summit - YouTube",
+ "duration": 3320.801,
+ "cues": 420,
+ "align": {
+  "cost": 4,
+  "total": 23,
+  "cue": 2273,
+  "begin": 2278.63,
+  "end": 2287.84,
+  "match": "greatness is not intelligence as you know greatness comes from character and character isnt isnt formed out of smart people its formed out of people who suffered"
+ },
+ "override": true,
+ "keep": true,
+ "times": [
+  2281,
+  2281.95,
+  2282.91,
+  2284.1,
+  2285,
+  2286.41,
+  2287.29
+ ]
+}

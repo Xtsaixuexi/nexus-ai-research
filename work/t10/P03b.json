@@ -1,0 +1,83 @@
+{
+ "person": "Vinciane Beauchene",
+ "show": "TED 演讲 · Will AI take your job in the next 10 years? Wrong question",
+ "date": "2026-03-22",
+ "url": "https://www.youtube.com/watch?v=lX2V8p-hByE",
+ "source": "https://www.ted.com/talks/vinciane_beauchene_will_ai_take_your_job_in_the_next_10_years_wrong_question?view=transcript",
+ "start": 390,
+ "end": 398,
+ "en": "And we need to stop asking what AI can't do and focus on where humans make a difference and why.",
+ "zh": "别再追问人工智能做不到什么了。我们得去看，人在哪些地方能带来改变，为什么能做到。",
+ "theme": "人的价值在哪里",
+ "anchor": "TED 演讲官方英文字幕 06:29.716 至下一条字幕 06:40.276。连续摘录。日期为 YouTube 发布日，画面需按视频复核。",
+ "focus": 390,
+ "key": "P03b",
+ "keep": true,
+ "source_start": 389,
+ "source_end": 401,
+ "frames": [
+  {
+   "jpg": "P03b_0.jpg",
+   "at": 401.54,
+   "stop": 401.57,
+   "width": 1280
+  },
+  {
+   "jpg": "P03b_1.jpg",
+   "at": 401.76,
+   "stop": 401.78,
+   "width": 1280
+  },
+  {
+   "jpg": "P03b_2.jpg",
+   "at": 402,
+   "stop": 402.03,
+   "width": 1280
+  },
+  {
+   "jpg": "P03b_3.jpg",
+   "at": 402.22,
+   "stop": 402.25,
+   "width": 1280
+  },
+  {
+   "jpg": "P03b_4.jpg",
+   "at": 402.43,
+   "stop": 402.45,
+   "width": 1280
+  },
+  {
+   "jpg": "P03b_5.jpg",
+   "at": 402.66,
+   "stop": 402.69,
+   "width": 1280
+  },
+  {
+   "jpg": "P03b_6.jpg",
+   "at": 402.88,
+   "stop": 402.91,
+   "width": 1280
+  }
+ ],
+ "title": "Will AI Take Your Job in the Next 10 Years? Wrong Question | Vinciane Beauchene | TED - YouTube",
+ "duration": 737.181,
+ "cues": 100,
+ "align": {
+  "cost": 0,
+  "total": 20,
+  "cue": 393,
+  "begin": 393,
+  "end": 403,
+  "match": "and we need to stop asking what ai cant do and focus on where humans make a difference and why"
+ },
+ "override": true,
+ "times": [
+  401.54,
+  401.76,
+  402,
+  402.22,
+  402.43,
+  402.66,
+  402.88
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "person": "Jensen Huang",
+ "show": "Lex Fridman Podcast #494",
+ "date": "2026-03-23",
+ "url": "https://www.youtube.com/watch?v=vif8NQcjVf0",
+ "source": "https://lexfridman.com/jensen-huang-transcript/",
+ "start": 8127,
+ "end": 8135,
+ "en": "And our life experience, our tolerance for pain, our determination, those are different words than intelligence.",
+ "zh": "我们的人生阅历、承受痛苦的能力、我们的决心，都和智力是不同的概念。",
+ "theme": "智力之外的能力",
+ "anchor": "官网转写 02:15:15–02:15:50 的受访者段落。原句约 02:15:27–02:15:34，按词序估计，非逐词时间。黄仁勋区分智力和其他让人走得长远的品质。",
+ "focus": 8131,
+ "key": "W03",
+ "keep": true,
+ "source_start": 8115,
+ "source_end": 8150,
+ "frames": [
+  {
+   "jpg": "W03_0.jpg",
+   "at": 8130.12,
+   "stop": 8130.21,
+   "width": 640
+  },
+  {
+   "jpg": "W03_1.jpg",
+   "at": 8131.5,
+   "stop": 8131.56,
+   "width": 640
+  },
+  {
+   "jpg": "W03_2.jpg",
+   "at": 8132.92,
+   "stop": 8133.01,
+   "width": 640
+  },
+  {
+   "jpg": "W03_3.jpg",
+   "at": 8134.27,
+   "stop": 8134.37,
+   "width": 640
+  },
+  {
+   "jpg": "W03_4.jpg",
+   "at": 8135.73,
+   "stop": 8135.88,
+   "width": 640
+  },
+  {
+   "jpg": "W03_5.jpg",
+   "at": 8137.09,
+   "stop": 8137.17,
+   "width": 640
+  },
+  {
+   "jpg": "W03_6.jpg",
+   "at": 8138.44,
+   "stop": 8138.59,
+   "width": 640
+  }
+ ],
+ "title": "Jensen Huang: NVIDIA - The $4 Trillion Company & the AI Revolution | Lex Fridman Podcast #494 - YouTube",
+ "duration": 8758.381,
+ "cues": 1033,
+ "align": {
+  "cost": 2,
+  "total": 16,
+  "cue": 8129,
+  "begin": 8129.53,
+  "end": 8139,
+  "match": "and our life experience our tolerance for pain our determination those are those are different words than intelligence"
+ }
+}

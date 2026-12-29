@@ -1,0 +1,111 @@
+{
+ "person": "Gina Raimondo",
+ "show": "TED 演讲 · A plan to stop AI from automating our decline",
+ "date": "2026-04-17",
+ "url": "https://www.youtube.com/watch?v=9g6t1ql67ic",
+ "source": "https://www.ted.com/talks/gina_raimondo_a_plan_to_stop_ai_from_automating_our_decline?view=transcript",
+ "start": 218,
+ "end": 226,
+ "en": "Every one of you know, a job is more than a paycheck. It's dignity, it's purpose, it's pride. Without purposeful work, a society unravels.",
+ "zh": "大家都知道，工作给人的远不止薪水，还有尊严、目标和自豪感。如果人们找不到工作的意义，社会就会瓦解。",
+ "theme": "当工作不只是一份薪水",
+ "anchor": "TED 演讲官方英文字幕 03:37.314 至下一条字幕 03:48.291。连续摘录。日期为 YouTube 发布日，画面需按视频复核。",
+ "focus": 216,
+ "key": "P02h",
+ "keep": true,
+ "source_start": 217,
+ "source_end": 229,
+ "frames": [
+  {
+   "jpg": "P02h_0.jpg",
+   "at": 220.2,
+   "stop": 220.24,
+   "width": 1920
+  },
+  {
+   "jpg": "P02h_1.jpg",
+   "at": 221.82,
+   "stop": 221.84,
+   "width": 1920
+  },
+  {
+   "jpg": "P02h_2.jpg",
+   "at": 223.91,
+   "stop": 223.95,
+   "width": 1920
+  },
+  {
+   "jpg": "P02h_3.jpg",
+   "at": 225.24,
+   "stop": 225.27,
+   "width": 1920
+  },
+  {
+   "jpg": "P02h_4.jpg",
+   "at": 226.44,
+   "stop": 226.48,
+   "width": 1920
+  },
+  {
+   "jpg": "P02h_5.jpg",
+   "at": 228.1,
+   "stop": 228.19,
+   "width": 1920
+  },
+  {
+   "jpg": "P02h_6.jpg",
+   "at": 229.1,
+   "stop": 229.15,
+   "width": 1920
+  },
+  {
+   "jpg": "P02h_7.jpg",
+   "at": 229.48,
+   "stop": 229.51,
+   "width": 1920
+  },
+  {
+   "jpg": "P02h_8.jpg",
+   "at": 229.83,
+   "stop": 229.86,
+   "width": 1920
+  },
+  {
+   "jpg": "P02h_9.jpg",
+   "at": 230.26,
+   "stop": 230.29,
+   "width": 1920
+  },
+  {
+   "jpg": "P02h_10.jpg",
+   "at": 230.65,
+   "stop": 230.68,
+   "width": 1920
+  }
+ ],
+ "title": "A Plan to Stop AI from Automating Our Decline | Gina Raimondo | TED - YouTube",
+ "duration": 951.501,
+ "cues": 122,
+ "align": {
+  "cost": 0,
+  "total": 24,
+  "cue": 218,
+  "begin": 219.96,
+  "end": 230.75,
+  "match": "every one of you know a job is more than a paycheck its dignity its purpose its pride without purposeful work a society unravels"
+ },
+ "override": true,
+ "times": [
+  220.2,
+  221.82,
+  223.91,
+  225.24,
+  226.44,
+  228.1,
+  229.1,
+  229.48,
+  229.83,
+  230.26,
+  230.65
+ ]
+}
