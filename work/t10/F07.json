@@ -1,0 +1,70 @@
+{
+ "person": "Kaitlin Elliott",
+ "show": "Scale · Human in the Loop #13",
+ "url": "https://www.youtube.com/watch?v=rpVcRSvX1n0",
+ "date": "2025-09-16",
+ "source": "https://scale.com/blog/hitl-ep13-ai-evals-in-practice",
+ "org": "Morgan Stanley",
+ "key": "F07",
+ "start": 652.14,
+ "focus": 651,
+ "end": 659.35,
+ "en": "In today’s world, taking nine months to test and validate it would just be impossible. We’d always be behind.",
+ "frames": [
+  {
+   "jpg": "F07_0.jpg",
+   "at": 652.6,
+   "stop": 652.7,
+   "width": 1280
+  },
+  {
+   "jpg": "F07_1.jpg",
+   "at": 653.67,
+   "stop": 653.74,
+   "width": 1280
+  },
+  {
+   "jpg": "F07_2.jpg",
+   "at": 654.7,
+   "stop": 654.75,
+   "width": 1280
+  },
+  {
+   "jpg": "F07_3.jpg",
+   "at": 655.76,
+   "stop": 655.81,
+   "width": 1280
+  },
+  {
+   "jpg": "F07_4.jpg",
+   "at": 656.81,
+   "stop": 656.87,
+   "width": 1280
+  },
+  {
+   "jpg": "F07_5.jpg",
+   "at": 657.87,
+   "stop": 657.92,
+   "width": 1280
+  },
+  {
+   "jpg": "F07_6.jpg",
+   "at": 659.05,
+   "stop": 659.17,
+   "width": 1280
+  }
+ ],
+ "title": "How Morgan Stanley deploys AI that actually works - YouTube",
+ "duration": 1891.261,
+ "cues": 252,
+ "align": {
+  "cost": 2,
+  "total": 17,
+  "cue": 651,
+  "begin": 652.14,
+  "end": 659.35,
+  "match": "in todays world taking nine months to test and validate it would just be impossible wed always be behind"
+ },
+ "override": true,
+ "keep": true
+}

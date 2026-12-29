@@ -1,0 +1,74 @@
+{
+ "person": "Sal Khan",
+ "show": "TED 演讲 · How AI could save (not destroy) education",
+ "date": "2023-05-01",
+ "url": "https://www.youtube.com/watch?v=hJP5GqnTrNo",
+ "source": "https://www.ted.com/talks/sal_khan_how_ai_could_save_not_destroy_education?view=transcript",
+ "start": 915,
+ "end": 923,
+ "en": "perhaps the most poetic use case is if AI, artificial intelligence, can be used to enhance HI, human intelligence, human potential and human purpose.",
+ "zh": "也许，人工智能最有诗意的用途，是增进人的智慧，激发人的潜能，让人更清楚自己为何努力。",
+ "theme": "教育与人的潜能",
+ "anchor": "TED 演讲官方英文字幕 15:13.784 至下一条字幕 15:26.088。略去句首的 and，其余连续摘录。日期为 YouTube 发布日，画面需按视频复核。",
+ "focus": 914,
+ "key": "G07b",
+ "keep": true,
+ "source_start": 913,
+ "source_end": 927,
+ "frames": [
+  {
+   "jpg": "G07b_0.jpg",
+   "at": 918.17,
+   "stop": 918.21,
+   "width": 640
+  },
+  {
+   "jpg": "G07b_1.jpg",
+   "at": 919.86,
+   "stop": 919.9,
+   "width": 640
+  },
+  {
+   "jpg": "G07b_2.jpg",
+   "at": 921.55,
+   "stop": 921.58,
+   "width": 640
+  },
+  {
+   "jpg": "G07b_3.jpg",
+   "at": 923.24,
+   "stop": 923.27,
+   "width": 640
+  },
+  {
+   "jpg": "G07b_4.jpg",
+   "at": 924.93,
+   "stop": 924.96,
+   "width": 640
+  },
+  {
+   "jpg": "G07b_5.jpg",
+   "at": 926.62,
+   "stop": 926.65,
+   "width": 640
+  },
+  {
+   "jpg": "G07b_6.jpg",
+   "at": 928.31,
+   "stop": 928.34,
+   "width": 640
+  }
+ ],
+ "title": "How AI Could Save (Not Destroy) Education | Sal Khan | TED - YouTube",
+ "duration": 936.941,
+ "cues": 132,
+ "align": {
+  "cost": 0,
+  "total": 24,
+  "cue": 917,
+  "begin": 917.48,
+  "end": 929,
+  "match": "perhaps the most poetic use case is if ai artificial intelligence can be used to enhance hi human intelligence human potential and human purpose"
+ },
+ "override": true
+}

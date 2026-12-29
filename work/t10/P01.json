@@ -1,0 +1,74 @@
+{
+ "person": "Esther Perel",
+ "show": "TED Intersections 对谈 · Why the future is human ... plus AI",
+ "date": "2026-10-06",
+ "url": "https://www.youtube.com/watch?v=oyRxhiAC9u8",
+ "source": "https://www.ted.com/talks/sal_khan_and_esther_perel_why_the_future_is_human_plus_ai?view=transcript",
+ "start": 975.44,
+ "end": 985,
+ "en": "I think that we, at this moment, are optimizing intimacy into something that is manageable, measurable and disposable.",
+ "zh": "我想，我们此刻正把亲密关系「优化」成一种能管理、能衡量、也能随手丢弃的东西。",
+ "theme": "当亲密关系也被优化",
+ "anchor": "TED Intersections 对谈官方英文字幕 16:15.095 至下一条字幕 16:25.772。连续摘录。YouTube 标题为 Why We’re Optimizing the Wrong Things，与 Sal Khan 对谈，摘自 Esther Perel 谈爱与 AI 的回答。日期为 YouTube 发布日，画面需按视频复核。",
+ "focus": 974,
+ "key": "P01",
+ "keep": true,
+ "source_start": 975,
+ "source_end": 986,
+ "frames": [
+  {
+   "jpg": "P01_0.jpg",
+   "at": 976.03,
+   "stop": 976.61,
+   "width": 1280
+  },
+  {
+   "jpg": "P01_1.jpg",
+   "at": 977.43,
+   "stop": 977.49,
+   "width": 1280
+  },
+  {
+   "jpg": "P01_2.jpg",
+   "at": 978.84,
+   "stop": 978.91,
+   "width": 1280
+  },
+  {
+   "jpg": "P01_3.jpg",
+   "at": 980.23,
+   "stop": 980.29,
+   "width": 1280
+  },
+  {
+   "jpg": "P01_4.jpg",
+   "at": 981.63,
+   "stop": 981.69,
+   "width": 1280
+  },
+  {
+   "jpg": "P01_5.jpg",
+   "at": 983.03,
+   "stop": 983.09,
+   "width": 1280
+  },
+  {
+   "jpg": "P01_6.jpg",
+   "at": 984.45,
+   "stop": 984.48,
+   "width": 1280
+  }
+ ],
+ "title": "Why We’re Optimizing the Wrong Things | Esther Perel and Sal Khan | TED Intersections - YouTube",
+ "duration": 1247.441,
+ "cues": 181,
+ "align": {
+  "cost": 0,
+  "total": 18,
+  "cue": 971,
+  "begin": 975.44,
+  "end": 985,
+  "match": "i think that we at this moment are optimizing intimacy into something that is manageable measurable and disposable"
+ },
+ "override": true
+}

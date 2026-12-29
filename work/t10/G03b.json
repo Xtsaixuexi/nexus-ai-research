@@ -1,0 +1,74 @@
+{
+ "person": "Andrew Ng",
+ "show": "TED 演讲 · How AI could empower any business",
+ "date": "2022-10-13",
+ "url": "https://www.youtube.com/watch?v=reUZRyXxUs4",
+ "source": "https://www.ted.com/talks/andrew_ng_how_ai_could_empower_any_business?view=transcript",
+ "start": 627,
+ "end": 635,
+ "en": "And it's only by democratizing access to AI that we can ensure that this wealth is spread far and wide across society.",
+ "zh": "只有让人人都能用上人工智能，才能让这份财富惠及社会各个角落。",
+ "theme": "人工智能创造的财富归谁",
+ "anchor": "TED 演讲官方英文字幕 10:27.247 至下一条字幕 10:36.131。连续摘录。日期为 YouTube 发布日，画面需按视频复核。",
+ "focus": 627,
+ "key": "G03b",
+ "keep": true,
+ "source_start": 627,
+ "source_end": 637,
+ "frames": [
+  {
+   "jpg": "G03b_0.jpg",
+   "at": 630.54,
+   "stop": 630.57,
+   "width": 1280
+  },
+  {
+   "jpg": "G03b_1.jpg",
+   "at": 631.86,
+   "stop": 631.89,
+   "width": 1280
+  },
+  {
+   "jpg": "G03b_2.jpg",
+   "at": 633.18,
+   "stop": 633.2,
+   "width": 1280
+  },
+  {
+   "jpg": "G03b_3.jpg",
+   "at": 634.5,
+   "stop": 634.53,
+   "width": 1280
+  },
+  {
+   "jpg": "G03b_4.jpg",
+   "at": 635.82,
+   "stop": 635.85,
+   "width": 1280
+  },
+  {
+   "jpg": "G03b_5.jpg",
+   "at": 637.14,
+   "stop": 637.17,
+   "width": 1280
+  },
+  {
+   "jpg": "G03b_6.jpg",
+   "at": 638.46,
+   "stop": 638.49,
+   "width": 1280
+  }
+ ],
+ "title": "How AI Could Empower Any Business | Andrew Ng | TED - YouTube",
+ "duration": 676.781,
+ "cues": 87,
+ "align": {
+  "cost": 0,
+  "total": 22,
+  "cue": 630,
+  "begin": 630,
+  "end": 639,
+  "match": "and its only by democratizing access to ai that we can ensure that this wealth is spread far and wide across society"
+ },
+ "override": true
+}
