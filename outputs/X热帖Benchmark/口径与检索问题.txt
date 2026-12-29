@@ -1,0 +1,23 @@
+﻿样本窗口采用 2026-11-23 至 12-22 的 UTC 发帖日期。主候选来自 What is the latest.ai 和 GeekXiao 12 月 1–22 日日报中的 X 链接，另按领域补入公开帖子，包括 11 月 26 日的 Karpathy。日期从 X ID 提取。主候选限 12 月，11 月没有系统覆盖，不能据此比较月份。按 ID 去重。候选、热度样本和重点精读是三层不同口径。
+679 条候选的 6 组主题相关度用 BAAI/bge-small-en-v1.5 在 CPU 上精确全量计算，FP32 向量归一化后点积，取分块最大值，无关键词预筛。输入优先用日报的英文摘要，手动补入的帖子用前 1000 字符。分数为语义相似度，不代表真伪或热度。分数榜只对应下列固定问题。未批量转载原文。
+72 条定向核对样本结合主题检索、公开榜单和定向选例，包含对照样本。用 X 官方 oEmbed 核对作者与链接，用 FxTwitter 读文本与互动，用帖号时间交叉校验发帖时间。读取时点与第三方计数实际刷新时间可能不同。原帖若已删除、限流或需登录，可查复核页。未核实样本没有补零。
+36 条精读按研究与创作兴趣挑选。高热定义为至少 100 万浏览或至少 1 万赞，其余达到 10 万浏览或 1000 赞为活跃，剩余为小众。阈值由本项目设定。浏览不等于独立读者。每千浏览收藏 = 收藏数 ÷ 浏览 × 1000，分母很小时波动较大。不同年龄的帖子未按发布时长校正。互动不能证明事实或预测成功。财报有企业公告的以公告为准。没有把市场观点当成交易建议。
+关系表仅在回复或引用字段能指向对应 ID 时标为直接关系。同题对读是编辑选择。图上的个人评论和原帖摘要分开。图片默认署名再想一步，操作图标无互动数，时间采用原帖日期。所有材料留在本机，没有自动任务。
+
+金融研究
+Financial analysis AI agents, investment research, interpreting financial statements, digging into company filings, spreadsheets, checking earnings data for hallucinations.
+
+算力生意
+Capital spending, cash flow, financing risks, electricity and GPU rental prices, utilization of AI data centers and AI infrastructure investment.
+
+低算力研究
+I have only one consumer GPU or a laptop. How can I study AI using open weight models like Meta, small models, quantization, local inference and low cost training?
+
+自动科研
+AI for science, autonomous research, hypothesis testing, machine learning experiments, evaluation benchmarks, measuring progress, testing and reproducing scientific results.
+
+编程与智能体
+AI programming assistants, coding agent tools for software engineers, test driven development, code review, how to check autonomous agent mistakes.
+
+人生与未来
+Advice for people starting their career and PhD students, how to pick meaningful research, learning, failure, human judgment, motivation, future of jobs in the AI era.

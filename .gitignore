@@ -1,0 +1,20 @@
+# Only curated historical inputs and source in work are tracked
+/work/
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+*.zip
+*.part
+*.tmp
+*.bak
+*.previous.*
+*.writing.*
+.DS_Store
+Thumbs.db
+.venv/

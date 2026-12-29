@@ -1,0 +1,205 @@
+﻿以下正文为原创评论，配图内的来源栏为中文摘要。未经代发。
+
+01  零成交的冠军
+
+AI 开店比赛里，卖了 11 单的那组输给了 0 单的。
+
+一组亏了 1,013 美元，一组亏了 447。
+
+我特别想看第四个选手。领完启动资金，把电脑关了。
+
+相关材料
+https://x.com/andonlabs/status/2129017340528660765
+https://andonlabs.com/evals/mmm-bench
+
+
+02  谁在租这批卡
+
+看到「GPU 租金跌了 10%」，我第一反应是，能不能把那份合同给我也签一份？
+
+我只租一张，今晚用，明早还。
+
+这跟一家要几千张卡同时开工的公司，可能都算不上在逛同一个市场。
+
+相关材料
+https://x.com/SemiAnalysis_/status/2128883383258239007
+https://x.com/elonmusk/status/2129238004443009475
+https://elonmuskarchive.org/de/posts/2129238004443009475
+
+
+03  抽屉里的半篇论文
+
+读完 Noam Brown 那条长帖，我最想翻的是以前的项目文件夹。
+
+尤其是那种写了一半，最后一条备注只有六个字的。
+
+「这条路走不通。」
+
+相关材料
+https://x.com/polynoamial/status/2135017304492564807
+https://www.techmeme.com/261221/p20
+
+
+04  今晚跑得完吗
+
+想给本地模型排行榜加一列。
+
+同一份年报，找到去年那笔减值，报出数字和页码。我点开原文，确认它答对了。
+
+从按回车到这一步，几分钟？
+
+相关材料
+https://x.com/rasbt/status/2134631401547002050
+https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html
+
+
+05  差了四亿美元
+
+推上写负 240 亿美元。翻到甲骨文公告，负 244 亿。
+
+要是跟朋友吃饭聊这家公司，我也会随口说 240 亿。
+
+往 Excel 里填的时候，麻烦把负号后面的 240 改回 244。
+
+相关材料
+https://x.com/Fiscal_ai/status/2132593729819287687
+https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx
+
+
+06  给下一个人留什么
+
+以前看一个开源项目，我会先找快速开始。
+
+现在还特别想找一段，叫「怎么知道你改坏了」。
+
+写得出这一段的人，估计自己踩过不少坑。
+
+相关材料
+https://x.com/ClaudeDevs/status/2133677663692947473
+https://claude.dev/blog/rethinking-claude-code-best-practices/
+
+
+07  隔一个月再打分
+
+我想拿报销这件小事考考 AI。
+
+月初说，打车上限 80。月中改成 60，月底再把两张 75 的票一起交给它。
+
+这回我挺希望它问，分别是哪天坐的车？
+
+相关材料
+https://x.com/AIatMeta/status/2131450635992412449
+https://go.meta.me/psival
+
+
+08  最想点开的那个格子
+
+要是把中国的产业做成一张地图，我可能会先点开老家。
+
+看看小时候每天路过、一直不知道做什么的那家厂，到底在给谁供货。
+
+当然，这一格也可能得老老实实写「查不到」。
+
+相关材料
+https://x.com/karpathy/status/2125779541952246039
+
+
+09  关掉窗口以后
+
+用 AI 学东西，我想给自己加个小测。
+
+今天讲到我连连点头的那道题，下周再发我一次。
+
+别带聊天记录。
+
+相关材料
+https://x.com/AnthropicAI/status/2128191064435802542
+https://www.anthropic.com/research/wellbeing-ai-use
+
+
+10  选研究方向
+
+有个问题，我想在读博前问自己一遍。
+
+假如这个方向明年突然不火了，我还想弄明白里面的哪件事？
+
+能写出具体的那件事，我心里会踏实点。
+
+相关材料
+https://x.com/NeelNanda5/status/2134011578966216936
+https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development
+
+
+11  第一句别急着写代码
+
+要做个财报助手，我希望 AI 先问一句。
+
+「去年那笔利润，你要去年年报里的原数，还是今年年报里重述后的数？」
+
+这句话问得早，后面能少改好几张表。
+
+相关材料
+https://x.com/trq212/status/2132202069406994826
+
+
+12  第 111 种语言
+
+语音产品说支持上百种语言。轮到我选，可能只关心它能不能念对我家的地址。
+
+尤其那个连本地人都要纠正外卖小哥两次的地名。
+
+相关材料
+https://x.com/boson_ai/status/2128319561967550897
+https://www.boson.ai/blog/higgs-multilingual
+
+
+13  同一句话放在哪一页
+
+我想出一份挺省钱的长文测试。
+
+把「上一版作废」这五个字，分别放在文件的第一页、正中间和最后一页。
+
+然后看看 AI 会把哪份报价发给客户。
+
+相关材料
+https://x.com/Kimi_Moonshot/status/2135195945151471724
+https://kimi.ai/blog/kimi-k3-2-flash
+
+
+14  一张卡能跑
+
+我对「一张显卡就能跑」有一点私心。
+
+晚上把论文和代码丢进去，早上起来能看到三个值得重新做的实验。
+
+要是还能告诉我有两个早就有人做过了，那更好。
+
+相关材料
+https://x.com/AIatMeta/status/2134035004175028414
+https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+
+
+15  我会在日历上圈哪天
+
+技术发布会的日期很好找。
+
+要是我给一家做 AI 的公司写传记，还想在日历上圈一天。
+
+第一个客户用自己的钱，续了第二年的那天。
+
+相关材料
+https://x.com/eladgil/status/2133665154470683001
+https://blog.eladgil.com/p/ai-10x-in-2027
+
+
+16  预测得留底稿
+
+要是请 AI 帮忙研究一家公司，我希望有个按钮。
+
+财报出来前按一下，把它最看好什么、哪件事发生就算它看错，原封不动地存下来。
+
+下个季度，我们只读旧答案。
+
+相关材料
+https://x.com/OpenAI/status/2135014448427565210
+https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596

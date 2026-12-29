@@ -1,0 +1,122 @@
+[
+  {
+    "from_doi": "10.1038/s41586-023-06924-6",
+    "from_title": "Mathematical discoveries from program search with large language models",
+    "from_date": "2023-12-14",
+    "to_doi": "10.1038/s41467-026-74003-1",
+    "to_title": "Discovering expert-level Nash equilibrium algorithms with large language models",
+    "to_date": "2026-06-04",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13396352/pdf/#page=10",
+    "cue": "原刊 PDF 第 10 页参考文献 20 · Relationship to AI-for-science systems / FunSearch",
+    "why": "LegoNE 作者明确比较两种搜索机制。FunSearch 在具体实例上运行程序并评分，LegoNE 用形式化分析给出近似纳什均衡算法的最坏情况保证。",
+    "limit": "论文明确比较了评估方法，未说明复用了 FunSearch 的模型或代码。"
+  },
+  {
+    "from_doi": "10.1038/s41586-023-06747-5",
+    "from_title": "Solving olympiad geometry without human demonstrations",
+    "from_date": "2024-01-17",
+    "to_doi": "10.1038/s41467-026-74003-1",
+    "to_title": "Discovering expert-level Nash equilibrium algorithms with large language models",
+    "to_date": "2026-06-04",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13396352/pdf/#page=10",
+    "cue": "原刊 PDF 第 10 页参考文献 17 · Relationship to AI-for-science systems / AlphaGeometry",
+    "why": "作者将 AlphaGeometry 的证明成功与否，和 LegoNE 返回的连续误差上界并列，说明验证器反馈怎样改变搜索。",
+    "limit": "正文同时引用两代 AlphaGeometry，不能把两代的成果全部归于初代论文。"
+  },
+  {
+    "from_doi": "10.1126/science.abq1158",
+    "from_title": "Competition-level code generation with AlphaCode",
+    "from_date": "2022-12-08",
+    "to_doi": "10.1038/s41586-025-09833-y",
+    "to_title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+    "to_date": "2025-11-12",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12999475/pdf/#page=7",
+    "cue": "原刊 PDF 第 7 页参考文献 16 · proof network / encoder–decoder transformer",
+    "why": "AlphaProof 在介绍 30 亿参数的编码器与解码器证明网络时引用 AlphaCode。网络读取 Lean 状态，提出证明策略并估计预期回报。",
+    "limit": "同一句还引用文献 15。引用可定位到网络设计，无法据此断定继承了 AlphaCode 的权重或训练数据。"
+  },
+  {
+    "from_doi": "10.1126/science.abq1158",
+    "from_title": "Competition-level code generation with AlphaCode",
+    "from_date": "2022-12-08",
+    "to_doi": "10.1038/s41586-023-06924-6",
+    "to_title": "Mathematical discoveries from program search with large language models",
+    "to_date": "2023-12-14",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10794145/pdf/#page=7",
+    "cue": "原刊 PDF 第 7 页参考文献 11 · solving code competitions / Li, Y.",
+    "why": "FunSearch 把 AlphaCode 列为语言模型解决编程竞赛题的先例，再把程序生成用于搜索有独立评分函数的开放问题。",
+    "limit": "这是研究背景引用，未证明两者共享训练数据或算法实现。"
+  },
+  {
+    "from_doi": "10.1038/s41586-022-05172-4",
+    "from_title": "Discovering faster matrix multiplication algorithms with reinforcement learning",
+    "from_date": "2022-10-05",
+    "to_doi": "10.1038/s41586-023-06924-6",
+    "to_title": "Mathematical discoveries from program search with large language models",
+    "to_date": "2023-12-14",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10794145/pdf/#page=11",
+    "cue": "原刊 PDF 第 11 页参考文献 89 · matrix multiplication / Fawzi",
+    "why": "FunSearch 在讨论算法发现时引用 AlphaTensor 的矩阵乘法搜索。两项工作都有可量化的优化目标，FunSearch以程序得分筛选候选。",
+    "limit": "这里介绍强化学习的先例，无法推定 FunSearch 使用了 AlphaTensor 的强化学习训练流程。"
+  },
+  {
+    "from_doi": "10.1038/s41586-023-06004-9",
+    "from_title": "Faster sorting algorithms discovered using deep reinforcement learning",
+    "from_date": "2023-06-07",
+    "to_doi": "10.1038/s41586-023-06924-6",
+    "to_title": "Mathematical discoveries from program search with large language models",
+    "to_date": "2023-12-14",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10794145/pdf/#page=11",
+    "cue": "原刊 PDF 第 11 页参考文献 90 · sorting / Mankowitz",
+    "why": "FunSearch 将 AlphaDev 的排序优化列为自动发现更快算法的先例，和矩阵乘法并列介绍。",
+    "limit": "这是不同搜索方法的对照，不能推定 FunSearch 使用了 AlphaDev 的指令集或策略网络。"
+  },
+  {
+    "from_doi": "10.1038/s41586-022-05172-4",
+    "from_title": "Discovering faster matrix multiplication algorithms with reinforcement learning",
+    "from_date": "2022-10-05",
+    "to_doi": "10.1038/s41586-025-09833-y",
+    "to_title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+    "to_date": "2025-11-12",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12999475/pdf/#page=7",
+    "cue": "原刊 PDF 第 7 页参考文献 7 · 正文第 2 页 · matrix multiplication",
+    "why": "AlphaProof 以 AlphaTensor 发现矩阵乘法算法为例，说明 AlphaZero 系列怎样从棋类扩展至有明确反馈的算法搜索，再引出 Lean 证明。",
+    "limit": "两者都承接 AlphaZero 的思路，不能由此认定 AlphaProof 是 AlphaTensor 的后续版本。"
+  },
+  {
+    "from_doi": "10.1038/s41586-023-06004-9",
+    "from_title": "Faster sorting algorithms discovered using deep reinforcement learning",
+    "from_date": "2023-06-07",
+    "to_doi": "10.1038/s41586-025-09833-y",
+    "to_title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+    "to_date": "2025-11-12",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12999475/pdf/#page=7",
+    "cue": "原刊 PDF 第 7 页参考文献 6 · 正文第 2 页 · sorting",
+    "why": "AlphaProof 引用 AlphaDev 的排序优化，作为强化学习已用于基础算法发现的先例。后文把交互环境换成 Lean 证明器。",
+    "limit": "属于背景引用，没有证据表明排序任务本身提升了证明能力。"
+  },
+  {
+    "from_doi": "10.1038/s41586-022-05172-4",
+    "from_title": "Discovering faster matrix multiplication algorithms with reinforcement learning",
+    "from_date": "2022-10-05",
+    "to_doi": "10.1038/s41467-026-74003-1",
+    "to_title": "Discovering expert-level Nash equilibrium algorithms with large language models",
+    "to_date": "2026-06-04",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13396352/pdf/#page=10",
+    "cue": "原刊 PDF 第 10 页参考文献 19 · matrix multiplication decompositions",
+    "why": "LegoNE 以 AlphaTensor 的矩阵乘法分解为对照，区分具体规模下的算法优化与对一类博弈给出统一的最坏情况保证。",
+    "limit": "评估目标和任务不同，论文未据此给两个系统的算法发现能力排名。"
+  },
+  {
+    "from_doi": "10.1038/s41586-023-06004-9",
+    "from_title": "Faster sorting algorithms discovered using deep reinforcement learning",
+    "from_date": "2023-06-07",
+    "to_doi": "10.1038/s41467-026-74003-1",
+    "to_title": "Discovering expert-level Nash equilibrium algorithms with large language models",
+    "to_date": "2026-06-04",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13396352/#:~:text=faster%20sorting%20routines",
+    "cue": "正文检索 faster sorting routines · 参考文献 38 · Mankowitz",
+    "why": "LegoNE 将 AlphaDev 发现更快排序程序列为用学习方法探索底层算法空间的先例，随后讨论如何评价最坏情况。",
+    "limit": "引用说明研究者关注过这类优化，无法推出双方团队有合作关系。"
+  }
+]
