@@ -1,0 +1,42 @@
+[
+  {
+    "speaker": "In Young Cho",
+    "start": 2623,
+    "cue": "43:43–44:53 原站文字稿问答段",
+    "en": "machine learning in a financial context is just really, really hard.",
+    "zh": "把机器学习用到金融里，真的非常难。",
+    "context": "随后她用大量噪声中寻找少量有用数据说明原因。",
+    "url": "https://www.youtube.com/watch?v=g7dUgMneyEI",
+    "source": "https://signalsandthreads.com/finding-signal-in-the-noise/"
+  },
+  {
+    "speaker": "Sylvain Gugger",
+    "start": 3690,
+    "cue": "1:01:30–1:02:38 原站文字稿问答段",
+    "en": "We still don’t know why neural nets generalize so well.",
+    "zh": "我们仍不清楚，神经网络的泛化能力为什么这么好。",
+    "context": "该段谈到泛化、实验直觉和复现纪律。",
+    "url": "https://www.youtube.com/watch?v=da2GO5XYJ4U",
+    "source": "https://signalsandthreads.com/the-uncertain-art-of-accelerating-ml-models/"
+  },
+  {
+    "speaker": "Marie Myers",
+    "start": 440,
+    "cue": "07:20–09:38 节目章节",
+    "en": "That number needs to be correct irrespective of who asked the model, where in the world.",
+    "zh": "无论世界上哪个人来问，模型给出的数字都必须正确。",
+    "context": "财务系统的可信度要求，不能视为已实现零差错。",
+    "url": "https://www.youtube.com/watch?v=ihG5aqe9boY",
+    "source": "https://www.cxotalk.com/episode/hpes-cfo-making-agentic-ai-work-in-finance"
+  },
+  {
+    "speaker": "Kaitlin Elliott",
+    "start": null,
+    "cue": "Scale 原站文字稿，检索 piloted the application",
+    "en": "We piloted the application for nine months.",
+    "zh": "我们把这款应用试用了九个月。",
+    "context": "她谈的是早期一次试点，不能将九个月当作通用上线周期。",
+    "url": "https://www.youtube.com/watch?v=rpVcRSvX1n0",
+    "source": "https://scale.com/blog/hitl-ep13-ai-evals-in-practice"
+  }
+]

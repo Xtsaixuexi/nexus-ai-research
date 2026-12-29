@@ -1,0 +1,83 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>再想一步 · 热点选题台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;background:#f5f7f6;color:#172d2c}a{color:#126859;text-decoration:none}a:hover{text-decoration:underline}header{background:#fff;border-bottom:1px solid #dee7e5}.wrap{width:min(1390px,94%);margin:auto}.row,header .wrap,nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header .wrap{padding:16px 0;justify-content:space-between}.logo{font-weight:750;font-size:19px;letter-spacing:.4px}.logo i{font-style:normal;display:inline-grid;place-items:center;background:#103e37;color:#d1f6d4;width:35px;height:35px;border-radius:11px;margin-right:10px}nav{gap:16px;font-size:14px}h1,h2,h3,p{margin:0 0 10px}h1{letter-spacing:.1px;line-height:1.36;font-size:clamp(22px,2vw,32px)}h2{font-size:19px}h3{font-size:16px}.sub,small{font-size:13px;color:#5f7775}.row{margin:12px 0}.separate{justify-content:space-between}button,.btn,input,select{background:white;border:1px solid #d5e2df;color:#174c45;font:inherit;font-size:14px;padding:8px 13px;border-radius:10px;cursor:pointer}input{cursor:text;min-width:0;width:100%}button:hover,.btn:hover{background:#eff9f6;text-decoration:none}button.on,.fill{background:#0d483e;color:white;border-color:#0d483e}.layout{display:grid;grid-template-columns:290px minmax(0,1fr) minmax(290px,355px);align-items:start;gap:18px;margin:16px 0 28px}.card{background:white;border-radius:18px;padding:22px;border:1px solid #e2e7e3;min-width:0}aside.card{padding:16px}.piece{margin-top:7px;padding:12px 10px;width:100%;text-align:left;border-color:transparent;line-height:1.5;color:#233936;background:#fafbf9}.piece.chosen{background:#e3f5ec;border-color:#addcc9;color:#10493b}.piece b{font-size:15px;font-weight:620;display:block;margin-top:5px}.piece small{display:block;color:#536966}#list{max-height:74vh;overflow-y:auto;padding-right:4px}#chips{margin-top:24px}#chips button{padding:6px 12px;font-weight:560}#chips .sub{margin-left:auto}.eyebrow{color:#00725c;font-size:13px;letter-spacing:1px;font-weight:650;margin:0 0 8px}.idea{background:#edf7f2;padding:15px;border-radius:12px;font-size:17px}.script{font-size:17px;line-height:1.96;white-space:pre-wrap}.opening{font-size:19px;font-weight:600;line-height:1.75}.line{border-top:1px solid #e5ebe7;margin:20px 0 16px}.measure{font-size:13px;background:#f4f7fa;border-radius:10px;margin-top:14px;padding:12px;color:#43576e}.measure b{color:#152e50;font-size:17px}.aside{padding:16px}.proof{padding:12px 14px;border-left:3px solid #edb069;background:#fff8ef;color:#6d4924;font-size:14px;margin:13px 0}.links a{display:block;font-size:14px;margin:5px 0;overflow-wrap:anywhere}#cover{display:block;width:100%;height:auto;border:1px solid #e2e8e6;border-radius:12px}#style{display:flex;gap:5px}#style button{font-size:13px;padding:6px 10px}#status{color:#067255;font-size:13px}.btn.fill:hover,.fill:hover{background:#206851}#coverTip{font-size:12px;color:#a64720}#author{margin-top:10px}label{font-size:13px}.footer{font-size:13px;color:#627676;padding:0 0 27px}a:focus-visible,button:focus-visible{outline:3px solid #57bbae}.small{font-size:13px;padding:6px 9px}.sticky{position:sticky;top:15px}#jump{display:none}
+@media(max-width:1120px){.layout{grid-template-columns:243px minmax(0,1fr) 282px;gap:12px}.card{padding:16px}.script{font-size:16px}#chips .sub{display:none}}
+@media(max-width:945px){.layout{grid-template-columns:minmax(0,1fr) 300px}aside.card:first-child{grid-column:1/-1;position:static}#list{display:flex;overflow-x:auto;gap:8px;max-height:none}.piece{flex:0 0 201px}.piece b{font-size:14px}#jump{display:inline-block}}
+@media(max-width:700px){.layout{display:block}.layout>*{margin-bottom:15px}.sticky{position:static}#chips button{font-size:13px;padding:5px 9px}.wrap{width:92%}nav{font-size:13px}header .wrap{gap:12px}.card{border-radius:13px}.piece{flex-basis:195px}#chips{gap:5px;margin-top:14px}.script{line-height:1.8}.opening{font-size:17px}.card .row{gap:6px}}
+</style></head>
+<body><header><div class="wrap"><div class="logo"><i>↗</i>再想一步　<small>热点选题台</small></div><nav><a href="../AI前沿总览.html#analysis">数据分析</a><a href="首发六条拍摄单.md">首发拍摄单</a><a href="30期文案与证据.md">全部文案</a><a href="../观点帖工作室/观点帖模板.html">观点帖工作室</a><a href="../AI前沿总览.html">前沿总览 ↗</a></nav></div></header>
+<div class="wrap"><div id="chips" class="row"></div><div class="layout">
+<aside class="card sticky"><div class="row separate" style="margin-top:0"><h2 style="margin:0">选题清单</h2><span id="amount" class="sub"></span></div><input type="search" placeholder="搜人名、公司或研究问题" aria-label="搜索选题" id="query"><div id="list"></div></aside>
+<main class="card" id="main"></main>
+<aside class="card sticky aside"><div class="row separate" style="margin:0 0 12px"><h3 style="margin:0">观点图</h3><small>1080 × 1440</small></div><canvas id="cover" width="1080" height="1440"></canvas><div id="style" class="row"></div><label for="author">图片署名</label><input id="author" maxlength="16" placeholder="选填，默认使用栏目名" style="margin-top:4px"><div id="coverTip" role="status"></div><div class="row"><button class="fill" id="png">保存图片 ↓</button><a class="btn" id="srt" download>字幕 ↓</a><a class="btn" id="txt" download>口播 ↓</a></div><p class="sub">字幕按每秒约 4.4 个中文字符估时，录音后按实际停顿校正。</p></aside>
+</div><div class="footer">编辑于 2026.12.23　·　中文原创观点，未当作嘉宾原话。题旁为材料日期或本地复算日期。计数只代表采样区间。推荐顺序是编辑选择，不承诺播放量。</div></div>
+<script id="library" type="application/json">@@STORIES@@</script>
+<script>
+'use strict';
+const $=s=>document.querySelector(s),A=JSON.parse($('#library').textContent),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),canvas=$('#cover'),ctx=canvas.getContext('2d'),themes=[['#ffffff','#101a25','#546473','#146cbe','#edf6ff','#d6e4ef'],['#0b1520','#f2f7fa','#acbccd','#80d3ff','#12273a','#2e4156'],['#fffaf0','#282922','#626453','#a34f21','#f8edd9','#e6d7be']],names=['日间','夜间','纸张']
+let mode=0,kind='全部',sel=A.find(v=>v.no===location.hash.slice(1))||A[0],overflow=false;
+function font(n,b=450){ctx.font=b+' '+n+'px "Segoe UI", "Microsoft YaHei", sans-serif'}
+function write(t,x,y,n,c,b=450){font(n,b);ctx.fillStyle=c;ctx.fillText(t,x,y)}
+function ln(x,y,a,b,c,l=2){ctx.strokeStyle=c;ctx.lineWidth=l;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(a,b);ctx.stroke()}
+function circle(x,y,r,c){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fill()}
+function box(x,y,w,h,r,c){ctx.fillStyle=c;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill()}
+function fit(t,n,b,w,max){
+ let lines=[]
+ for(;n>26;n-=2){font(n,b);lines=[''];let words=t.match(/[A-Za-z0-9]+(?:[.\/\-][A-Za-z0-9]+)*%?|./gu)||[];
+ for(let i=0;i<words.length;i++){let item=words[i],prev=lines.at(-1);if(!prev&&!item.trim())continue
+ let punct=/^[，。、？！：”）％]/.test(words[i+1]||'')?words[i+1]:''
+ if(ctx.measureText(prev+item+punct).width>w&&prev){if(item.trim())lines.push(item);else lines.push('')}else lines[lines.length-1]+=item}
+ if(lines.length<=max&&lines.every(q=>ctx.measureText(q).width<=w)){if(lines.length>1&&ctx.measureText(lines.at(-1)).width<w*.18&&n>46&&max<4)continue;break}}
+ if(n<=26||lines.length>max)overflow=true
+ return {n,b,lines}
+}
+function para(row,x,y,c,lh){row.lines.forEach((t,i)=>write(t.trim(),x,y+lh*i,row.n,c,row.b));return y+row.lines.length*lh}
+function draw(){
+ let v=sel,[bg,ink,mut,blue,pale,line]=themes[mode],author=$('#author').value.trim()||'再想一步'
+ overflow=false;ctx.textBaseline='alphabetic';box(0,0,1080,1440,0,bg)
+ circle(132,132,62,blue);ln(105,159,157,107,bg,9);ln(111,107,157,107,bg,9);ln(157,103,157,151,bg,9)
+ let av=fit(author,48,700,630,1);write(author,222,126,av.n,ink,700);write(v.lane+'   ·   原创手记',223,180,32,mut,500)
+ for(let i=0;i<3;i++)circle(950+i*20,115,5,mut)
+ let title=fit(v.title,77,700,936,2),text=fit(v.thought,58,460,936,4)
+ let ht=title.lines.length*title.n*1.31,hh=text.lines.length*text.n*1.52
+ let y=244+Math.max(0,(588-ht-hh)*.35)
+ para(title,72,y+title.n,ink,title.n*1.31);y+=ht+58
+ let end=para(text,72,y+text.n,ink,text.n*1.52)-text.n*.52
+ if(end>904)overflow=true
+ let q=fit(v.fact,42,450,858,4);box(70,917,940,342,29,line);box(72,919,936,338,27,pale)
+ let pf=fit(v.proof,35,650,856,1);write(v.proof,111,991,pf.n,blue,650)
+ para(q,111,1052+(4-q.lines.length)*12,ink,q.n*1.35)
+ ln(71,1312,1009,1312,line,2);write(v.date.replaceAll('-','.'),74,1372,32,mut);write('N°  '+v.no+'  /  30',810,1372,31,mut,600)
+ $('#coverTip').textContent=overflow?'文字可能超出版面，请缩短署名。':'';$('#png').disabled=overflow
+}
+const sections=['全部','先拍这 6 条','X 热帖','技术前沿','AI 与金融','研究手记']
+function candidates(){let q=$('#query').value.trim().toLowerCase();return A.filter(v=>(kind==='全部'||(kind===sections[1]?v.pick:v.lane===kind))&&[v.title,v.proof,v.hook,v.thought,v.body].join(' ').toLowerCase().includes(q))}
+function list(){
+ let arr=candidates();$('#amount').textContent=arr.length+' / '+A.length
+ $('#chips').innerHTML=sections.map((v,i)=>`<button data-filter="${i}" class="${kind===v?'on':''}">${v}</button>`).join('')+'<span class="sub">30 篇原创　·　每篇 27–39 秒　·　2026.12.23</span>'
+ $('#list').innerHTML=arr.map(t=>`<button class="piece ${t===sel?'chosen':''}" data-key="${t.no}"><small>${t.no}　${t.lane}　·　${t.sec} 秒</small><b>${esc(t.title)}</b>${t.observed?`<small style="margin-top:5px">浏览 +${t.observed.views.toLocaleString('zh-CN')} · 收藏 ${t.observed.saves>0?'+':''}${t.observed.saves}</small>`:''}</button>`).join('')||'<p class="sub">没有匹配，试试清空筛选。</p>'
+}
+function cards(){
+ let t=sel,x=t.observed,src=t.sources.map(r=>`<a href="${esc(r.url)}" target="_blank" rel="noreferrer">${esc(r.title)} ↗</a>`).join('')
+ $('#main').innerHTML=`<div class="eyebrow">${t.lane}　/　${t.date}　/　${t.no}</div><h1>${esc(t.title)}</h1>${t.pick?`<div class="sub">推荐理由　${esc(t.pick)}</div>`:''}
+ <div class="line"></div><div class="row separate"><h3 style="margin:0">开场与口播　<small>约 ${t.sec} 秒</small></h3><button class="small" data-copy="script">复制口播</button></div><p class="opening">${esc(t.hook)}</p><p class="script">${esc(t.body)}</p>
+ <div class="row separate"><h3 style="margin:0">一句想法</h3><button data-copy="idea" class="small">复制观点</button></div><div class="idea">${esc(t.thought)}</div>
+ ${x?`<div class="measure">原帖 @${esc(x.handle)}　·　${x.hours.toFixed(2)} 小时观测<br>新增浏览 <b>${x.views.toLocaleString('zh-CN')}</b>　净收藏 <b>${x.saves>0?'+':''}${x.saves}</b><br>${x.start.slice(0,16).replace('T',' ')} — ${x.end.slice(11,16)} UTC</div>`:''}
+ ${t.alt?`<details class="measure"><summary style="cursor:pointer;font-weight:600;color:#0d5c50">换个开场 · 镜头怎么拍</summary><p class="opening" style="font-size:16px;margin-top:10px">${esc(t.alt)}</p><p>${esc(t.cam)}</p><p>${esc(t.ending)}</p></details>`:''}<div class="line"></div><h3>原始材料</h3><div class="links">${src}</div><p class="proof">${esc(t.caveat)}</p><div class="row"><button data-next="-1">← 上一条</button><button data-next="1">下一条 →</button><a class="btn" href="#cover" id="jump">查看观点图 ↓</a><span id="status" role="status"></span></div>`
+ $('#srt').href='字幕/'+t.no+'.srt';$('#txt').href='口播/'+t.no+'.txt';$('#style').innerHTML=names.map((v,i)=>`<button class="${i===mode?'on':''}" data-theme="${i}">${v}</button>`).join('')
+ draw()
+}
+function choose(v,scroll=false){if(!v){list();return}sel=v;mode=(Number(sel.no)-1)%3;history.replaceState(null,'','#'+sel.no);list();cards();let b=$('.chosen');if(b){let l=$('#list');if(l.scrollHeight>l.clientHeight)l.scrollTop=Math.max(0,b.offsetTop-l.offsetTop-42);if(l.scrollWidth>l.clientWidth)l.scrollLeft=b.offsetLeft-l.offsetLeft}
+ if(scroll&&innerWidth<945)$('#main').scrollIntoView({block:'start'})}
+$('#query').oninput=()=>choose(candidates()[0])
+$('#author').oninput=draw
+$('#png').onclick=()=>{let a=document.createElement('a');a.href=canvas.toDataURL('image/png');a.download=sel.no+'-观点图.png';a.click()}
+document.addEventListener('click',async ev=>{let v=ev.target.closest('button');if(!v)return;let d=v.dataset
+if(d.filter!=null){kind=sections[d.filter];$('#query').value='';choose(candidates()[0]);$('#list').scrollTop=0}
+if(d.key)choose(A.find(z=>z.no===d.key),true)
+if(d.next){let arr=candidates();if(arr.length)choose(arr[(arr.indexOf(sel)+Number(d.next)+arr.length)%arr.length],true)}
+if(d.theme!=null){mode=+d.theme;cards()}
+if(d.copy){let text=d.copy==='script'?sel.hook+'\n\n'+sel.body:sel.thought;try{await navigator.clipboard.writeText(text);$('#status').textContent='已复制'}catch{let area=document.createElement('textarea');area.value=text;$('#status').replaceChildren(area);area.select()}}})
+window.onhashchange=()=>{let item=A.find(v=>v.no===location.hash.slice(1));if(item){kind='全部';$('#query').value='';choose(item)}}
+choose(sel)
+</script></body></html>

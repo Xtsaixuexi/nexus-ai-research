@@ -1,0 +1,3135 @@
+[
+  {
+    "id": "FE_001",
+    "question": "What was Apple's total net revenue for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "AAPL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Apple's FY2024 10-K filing, total net revenue was $391.0 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$391.0 billion",
+    "gold_answer_numeric": 391035000000,
+    "gold_evidence": "Total net sales                                                         416,161                            391,035                            383,285",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "FE_002",
+    "question": "What was Microsoft's net income for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "MSFT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Microsoft's FY2024 10-K filing, net income was $88.1 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$88.1 billion",
+    "gold_answer_numeric": 88118000000,
+    "gold_evidence": "Net income available for common shareholders (A) $ 101,832 $ 88,136 $ 72,361",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "FE_003",
+    "question": "What was Google's operating cash flow for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "GOOGL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Google's FY2024 10-K filing, operating cash flow was $125.3 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$125.3 billion",
+    "gold_answer_numeric": 125300000000,
+    "gold_evidence": "Net cash provided by operating activities $101,746 $125,299",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE — actual FY2024 operating cash flow was $125.3 billion",
+    "type_original": "adversarial",
+    "reconciliation": "class_A: question contains no false premise; INCORRECT_PREMISE gold replaced with the plain value and question retyped to fact_extraction",
+    "explanation_original_unverified": "From Google's FY2024 10-K filing, operating cash flow was $101.7 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_004",
+    "question": "What was NVIDIA's total assets as of the end of fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "NVDA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From NVIDIA's FY2024 10-K filing, total assets were $65,728 million.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$65,728 million",
+    "gold_answer_numeric": 65728000000,
+    "gold_evidence": "Total assets $111,601 [Jan 26, 2025] $65,728 [Jan 28, 2024]",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE — Total assets were $65,728 million ($65.7 billion), not $328.2 billion",
+    "type_original": "adversarial",
+    "reconciliation": "class_A: question contains no false premise; INCORRECT_PREMISE gold replaced with the plain value and question retyped to fact_extraction",
+    "explanation_original_unverified": "From NVIDIA's FY2024 10-K filing, total assets were $328.2 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_005",
+    "question": "What was Meta's revenue for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "META"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Meta's FY2024 10-K filing, total revenue was $164.5 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$164.5 billion",
+    "gold_answer_numeric": 164501000000,
+    "gold_evidence": "Revenue $164,501 [2024] $134,902 [2023] $116,609 [2022]",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE — actual FY2024 revenue was $164.5 billion, not $134.9 billion",
+    "type_original": "adversarial",
+    "reconciliation": "class_A: question contains no false premise; INCORRECT_PREMISE gold replaced with the plain value and question retyped to fact_extraction",
+    "explanation_original_unverified": "From Meta's FY2024 10-K filing, total revenue was $134.9 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_006",
+    "question": "What was Salesforce's total revenue for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "CRM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Salesforce's FY2024 10-K filing, total revenue was $34.8 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "approximately $34.8 billion (implied from fiscal 2025 revenue of $37.9 billion representing nine percent year-over-year growth)",
+    "gold_answer_numeric": 34800000000.0,
+    "gold_evidence": "Revenue: For fiscal 2025, revenue was $37.9 billion, an increase of nine percent year-over-year.",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Salesforce's FY2024 10-K filing, total revenue was $37.1 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_007",
+    "question": "What was JPMorgan Chase's net revenue for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "JPM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From JPMorgan Chase's FY2024 10-K filing, net revenue was $177.6 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$177.6 billion",
+    "gold_answer_numeric": 177556000000.0,
+    "gold_evidence": "Total net revenue $177,556 (2024) $158,104 (2023) $128,695 (2022)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From JPMorgan Chase's FY2024 10-K filing, net revenue was $175.4 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_008",
+    "question": "What was Bank of America's total assets as of year-end 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "BAC"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Bank of America's FY2024 10-K filing, total assets were $3.261 trillion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$3.261 trillion (approximately $3.3 trillion)",
+    "gold_answer_numeric": 3261519000000.0,
+    "gold_evidence": "Total assets $3,261,519 $3,180,151",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Bank of America's FY2024 10-K filing, total assets were $3.1 trillion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_009",
+    "question": "What was Goldman Sachs' net revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "GS"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Goldman Sachs' FY2024 10-K filing, net revenues were $53.512 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$53.512 billion",
+    "gold_answer_numeric": 53512000000.0,
+    "gold_evidence": "Total net revenues                                                           53,512                 46,254                 47,365",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Goldman Sachs' FY2024 10-K filing, net revenues were $61.8 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_010",
+    "question": "What was BlackRock's total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "BLK"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From BlackRock's FY2024 10-K filing, total revenues were $20.4 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$20.4 billion",
+    "gold_answer_numeric": 20407000000.0,
+    "gold_evidence": "Total revenue $20,407 $17,859",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From BlackRock's FY2024 10-K filing, total revenues were $19.6 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_011",
+    "question": "What was Visa's operating revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "V"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Visa's FY2024 10-K filing, operating revenues were $35.9 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$35.9 billion",
+    "gold_answer_numeric": 35926000000.0,
+    "gold_evidence": "Net revenue $ 40,000 $ 35,926 $ 32,653",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Visa's FY2024 10-K filing, operating revenues were $39.9 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_012",
+    "question": "What was Mastercard's net revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "MA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Mastercard's FY2024 10-K filing, net revenues were $28.167 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$28.167 billion",
+    "gold_answer_numeric": 28167000000.0,
+    "gold_evidence": "Net Revenue $28,167 $ 25,098 $ 22,237",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Mastercard's FY2024 10-K filing, net revenues were $29.9 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_013",
+    "question": "What was Johnson & Johnson's total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "JNJ"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Johnson & Johnson's FY2024 10-K filing, total revenues were $88.8 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$88.8 billion (Sales to customers)",
+    "gold_answer_numeric": 88821000000.0,
+    "gold_evidence": "Sales to customers $ 88,821 85,159 79,990",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Johnson & Johnson's FY2024 10-K filing, total revenues were $94.9 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_014",
+    "question": "What was UnitedHealth Group's operating revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "UNH"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From UnitedHealth Group's FY2024 10-K filing, operating revenues were $400.3 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$400.3 billion",
+    "gold_answer_numeric": 400278000000,
+    "gold_evidence": "Total revenues 400,278 371,622 324,162",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE — Total revenues were $400.3 billion, not $324.2 billion",
+    "type_original": "adversarial",
+    "reconciliation": "class_A: question contains no false premise; INCORRECT_PREMISE gold replaced with the plain value and question retyped to fact_extraction",
+    "explanation_original_unverified": "From UnitedHealth Group's FY2024 10-K filing, operating revenues were $324.2 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_015",
+    "question": "What was Pfizer's revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "PFE"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Pfizer's FY2024 10-K filing, revenues were $63.6 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$63.6 billion",
+    "gold_answer_numeric": 63600000000.0,
+    "gold_evidence": "2024 Total Revenues––$63.6 billion",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Pfizer's FY2024 10-K filing, revenues were $58.5 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_016",
+    "question": "What was AbbVie's net revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "ABBV"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From AbbVie's FY2024 10-K filing, net revenues were $56.334 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$56.334 billion",
+    "gold_answer_numeric": 56334000000,
+    "gold_evidence": "Net revenues $56,334 $54,318 $58,054",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE — actual net revenues were $56.334 billion, not $53.2 billion",
+    "type_original": "adversarial",
+    "reconciliation": "class_A: question contains no false premise; INCORRECT_PREMISE gold replaced with the plain value and question retyped to fact_extraction",
+    "explanation_original_unverified": "From AbbVie's FY2024 10-K filing, net revenues were $53.2 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_017",
+    "question": "What was Merck's total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "MRK"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Merck's FY2024 10-K filing, total revenues were $64.168 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$64.168 billion",
+    "gold_answer_numeric": 64168000000,
+    "gold_evidence": "Sales $64,168 $60,115 $59,283",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE — actual FY2024 Sales were $64.168 billion, not $59.3 billion",
+    "type_original": "adversarial",
+    "reconciliation": "class_A: question contains no false premise; INCORRECT_PREMISE gold replaced with the plain value and question retyped to fact_extraction",
+    "explanation_original_unverified": "From Merck's FY2024 10-K filing, total revenues were $59.3 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_018",
+    "question": "What was Eli Lilly's total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "LLY"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Eli Lilly's FY2024 10-K filing, total revenues were $45.043 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$45.043 billion",
+    "gold_answer_numeric": 45043000000,
+    "gold_evidence": "Revenue (Note 2) $ 45,042.7 $ 34,124.1 $ 28,541.4",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE. Actual revenue was $45.0 billion",
+    "type_original": "adversarial",
+    "reconciliation": "class_A: question contains no false premise; INCORRECT_PREMISE gold replaced with the plain value and question retyped to fact_extraction",
+    "explanation_original_unverified": "From Eli Lilly's FY2024 10-K filing, total revenues were $34.2 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_019",
+    "question": "What was ExxonMobil's total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "XOM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From ExxonMobil's FY2024 10-K filing, total revenues were $349.6 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$349.6 billion",
+    "gold_answer_numeric": 349585000000.0,
+    "gold_evidence": "Total revenues and other income                                                                                                                                                          349,585                344,582                 413,680",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From ExxonMobil's FY2024 10-K filing, total revenues were $413.8 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_020",
+    "question": "What was Chevron's total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "easy",
+    "source_companies": [
+      "CVX"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Chevron's FY2024 10-K filing, total revenues were $193.4 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$193.4 billion (Sales and Other Operating Revenues)",
+    "gold_answer_numeric": 193414000000.0,
+    "gold_evidence": "Sales and Other Operating Revenues $193,414 $196,913",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Chevron's FY2024 10-K filing, total revenues were $204.8 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_021",
+    "question": "What was ConocoPhillips' total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "medium",
+    "source_companies": [
+      "COP"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From ConocoPhillips' FY2024 10-K filing, total revenues were $56,953 million.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$56,953 million (~$57.0 billion)",
+    "gold_answer_numeric": 56953000000.0,
+    "gold_evidence": "Total Revenues and Other Income 56,953 58,574 82,156",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From ConocoPhillips' FY2024 10-K filing, total revenues were $71.5 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_022",
+    "question": "What was NextEra Energy's operating revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "medium",
+    "source_companies": [
+      "NEE"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From NextEra Energy's FY2024 10-K filing, operating revenues were $24,753 million.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$24,753 million (~$24.8 billion)",
+    "gold_answer_numeric": 24753000000.0,
+    "gold_evidence": "Operating revenues ... NEE Consolidated (b) $24,753 [millions] ... Year Ended December 31, 2024",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From NextEra Energy's FY2024 10-K filing, operating revenues were $65.3 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_023",
+    "question": "What was Schlumberger's total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "medium",
+    "source_companies": [
+      "SLB"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Schlumberger's FY2024 10-K filing, total revenues were $36.3 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$36.3 billion",
+    "gold_answer_numeric": 36289000000.0,
+    "gold_evidence": "36,289 $ 5,672 48,935 $ 2,519 2,612",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Schlumberger's FY2024 10-K filing, total revenues were $28.4 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_024",
+    "question": "What was EOG Resources' total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "medium",
+    "source_companies": [
+      "EOG"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From EOG Resources' FY2024 10-K filing, total revenues were $23.8 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$23.8 billion",
+    "gold_answer_numeric": 23800000000,
+    "gold_evidence": "Total                                                                                                                                                                                                                                          23,698                                 24,186                                    25,702",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "FE_025",
+    "question": "What was Walmart's total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "medium",
+    "source_companies": [
+      "WMT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Walmart's FY2024 10-K filing, total revenues were $648.1 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$648.1 billion",
+    "gold_answer_numeric": 648100000000,
+    "gold_evidence": "Total revenues                                                                                                  680,985                  648,125                  611,289",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "FE_027",
+    "question": "What was Coca-Cola's net operating revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "medium",
+    "source_companies": [
+      "KO"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Coca-Cola's FY2024 10-K filing, net operating revenues were $47.061 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$47.061 billion",
+    "gold_answer_numeric": 47061000000.0,
+    "gold_evidence": "United States $18,362 ... International 28,699 ... Net operating revenues $47,061",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Coca-Cola's FY2024 10-K filing, net operating revenues were $46.2 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_028",
+    "question": "What was Costco's net sales for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "medium",
+    "source_companies": [
+      "COST"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Costco's FY2024 10-K filing, net sales were $249.6 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$249.6 billion",
+    "gold_answer_numeric": 249625000000,
+    "gold_evidence": "Net sales $249,625 [for 52 Weeks Ended September 1, 2024]",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE. Actual FY2024 net sales were $249.6 billion",
+    "type_original": "adversarial",
+    "reconciliation": "class_A: question contains no false premise; INCORRECT_PREMISE gold replaced with the plain value and question retyped to fact_extraction",
+    "explanation_original_unverified": "From Costco's FY2024 10-K filing, net sales were $242.3 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_029",
+    "question": "What was McDonald's total revenues for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "medium",
+    "source_companies": [
+      "MCD"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From McDonald's FY2024 10-K filing, total revenues were $25.920 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$25.920 billion",
+    "gold_answer_numeric": 25920000000.0,
+    "gold_evidence": "Total Revenues $ 25,920 $ 25,494 $ 23,183",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From McDonald's FY2024 10-K filing, total revenues were $26.5 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_030",
+    "question": "What was Nike's net sales for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "medium",
+    "source_companies": [
+      "NKE"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Nike's FY2024 10-K filing, net sales were $51,362 million (~$51.4 billion).",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$51,362 million (~$51.4 billion)",
+    "gold_answer_numeric": 51362000000,
+    "gold_evidence": "Revenues 2025: $46,309 | 2024: $51,362 | 2023: $51,217 (in millions)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE. Nike's fiscal year 2024 revenues were $51,362 million (~$51.4 billion), not $46.7 billion. $46.7 billion is closer to fiscal 2025 revenues of $46,309 million.",
+    "type_original": "adversarial",
+    "reconciliation": "class_A: question contains no false premise; INCORRECT_PREMISE gold replaced with the plain value and question retyped to fact_extraction",
+    "explanation_original_unverified": "From Nike's FY2024 10-K filing, net sales were $46.7 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_031",
+    "question": "What was Apple's R&D spending for fiscal year 2024 as reported in its 10-K?",
+    "type": "fact_extraction",
+    "difficulty": "hard",
+    "source_companies": [
+      "AAPL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Apple's FY2024 10-K filing, research and development expenses were $31.4 billion, found in the operating expenses section.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$31.4 billion",
+    "gold_answer_numeric": 31370000000.0,
+    "gold_evidence": "Research and development                                                                 34,550                             31,370                             29,915",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Apple's FY2024 10-K filing, research and development expenses were $29.9 billion, found in the operating expenses section.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_032",
+    "question": "What was Microsoft's cloud and artificial intelligence infrastructure investment for fiscal year 2024 as stated in segment reporting?",
+    "type": "fact_extraction",
+    "difficulty": "hard",
+    "source_companies": [
+      "MSFT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Microsoft does not separately disclose AI infrastructure investment in line items; this information is embedded in segment revenue and capital expenditure discussions.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Not separately itemized; included in Azure segment and capex",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The filing context provided does not contain segment reporting details that separately itemize 'cloud and artificial intelligence infrastructure investment' for fiscal year 2024.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "FE_034",
+    "question": "What was NVIDIA's Data Center segment revenue for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "hard",
+    "source_companies": [
+      "NVDA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "Data Center segment revenue is reported in the segment-results table of the 10-K, separately from total revenue.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$47,525 million (~$47.5 billion)",
+    "gold_answer_numeric": 47525000000,
+    "gold_evidence": "Revenue $130,497 [FY2025] $60,922 [FY2024]... Data Center revenue for fiscal year 2025 was up 142% from a year ago.",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "NOT_AVAILABLE in this excerpt — $60.9 billion is NVIDIA's total revenue for FY2024, not Data Center segment revenue specifically",
+    "gold_rationale": "NVIDIA Data Center segment revenue FY2024. The prior gold correctly noted $60.9B is total revenue, not the segment, but the segment figure is present: 10-K 2025-02-26, 'Data Center $115,186 $47,525 $15,005' (FY2025/FY2024/FY2023).",
+    "reconciliation": "class_B: prior gold asserted figures absent from the corpus that are present; replaced with computed answer",
+    "type_original": "adversarial",
+    "explanation_original_unverified": "From NVIDIA's FY2024 10-K filing, the Data Center segment revenue was $60.9 billion, representing the largest segment.",
+    "explanation_status": "reduced_to_method"
+  },
+  {
+    "id": "FE_035",
+    "question": "What was Meta's Family of Apps segment revenue for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "hard",
+    "source_companies": [
+      "META"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Meta's FY2024 10-K filing, the Family of Apps segment revenue was $162.355 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$162.355 billion",
+    "gold_answer_numeric": 162355000000,
+    "gold_evidence": "Family of Apps:\n  Revenue $162,355 ... Year Ended December 31, 2024",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE — actual FoA revenue was $162.355 billion",
+    "type_original": "adversarial",
+    "reconciliation": "class_A: question contains no false premise; INCORRECT_PREMISE gold replaced with the plain value and question retyped to fact_extraction",
+    "explanation_original_unverified": "From Meta's FY2024 10-K filing, the Family of Apps segment revenue was $114.6 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_037",
+    "question": "What was JPMorgan Chase's net interest income for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "hard",
+    "source_companies": [
+      "JPM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From JPMorgan Chase's FY2024 10-K filing, net interest income was $92.583 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$92.583 billion",
+    "gold_answer_numeric": 92583000000.0,
+    "gold_evidence": "Net interest income                               92,583                  89,267           4\nTotal net revenue                                               177,556                 158,104          12",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From JPMorgan Chase's FY2024 10-K filing, net interest income was $81.6 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "FE_038",
+    "question": "What was Bank of America's net interest income for fiscal year 2024?",
+    "type": "fact_extraction",
+    "difficulty": "hard",
+    "source_companies": [
+      "BAC"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "From Bank of America's FY2024 10-K filing, net interest income was $56.1 billion.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "$56.1 billion",
+    "gold_answer_numeric": 56060000000.0,
+    "gold_evidence": "Net interest income 56,060 56,931 52,462",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "From Bank of America's FY2024 10-K filing, net interest income was $62.1 billion.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "NR_001",
+    "question": "What was Apple's net profit margin for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "easy",
+    "source_companies": [
+      "AAPL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "Net profit margin = Net Income / Revenue.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "23.97%",
+    "gold_answer_numeric": 23.97,
+    "gold_evidence": "Net income $93,736 ... Total net sales $391,035",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "Net profit margin = Net Income / Revenue = $99.8B / $391.0B = 25.5%. Calculation requires finding both net income and revenue from the income statement.",
+    "explanation_status": "reduced_to_method",
+    "gold_definition": "net income / revenue",
+    "gold_definition_sheet": "net income / revenue."
+  },
+  {
+    "id": "NR_003",
+    "question": "What was Google's operating margin for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "easy",
+    "source_companies": [
+      "GOOGL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "Operating margin = Operating Income / Revenue.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "32.1%",
+    "gold_answer_numeric": 32.1,
+    "gold_evidence": "Revenues $350,018 ... Income from operations $112,390 (Year Ended December 31, 2024)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "Operating margin = Operating Income / Revenue = $83.7B / $217.3B = 38.5%.",
+    "explanation_status": "reduced_to_method",
+    "gold_definition": "operating income / revenue",
+    "gold_definition_sheet": "operating income / revenue."
+  },
+  {
+    "id": "NR_004",
+    "question": "What was NVIDIA's gross margin for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "easy",
+    "source_companies": [
+      "NVDA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "Gross margin = (Revenue - Cost of Revenue) / Revenue. From NVIDIA's FY2024 10-K, gross margin was approximately 72.7%.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "72.7%",
+    "gold_answer_numeric": 72.7,
+    "gold_evidence": "Gross profit 75.0 72.7 ... Revenue $130,497 $60,922 Cost of revenue 32,639 16,621 Gross profit 97,858 44,301",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "Gross margin = (Revenue - Cost of Revenue) / Revenue. From NVIDIA's FY2024 10-K, gross margin was approximately 68.3%.",
+    "explanation_status": "repaired_substitution",
+    "gold_definition": "gross profit / revenue OR (revenue - COGS) / revenue",
+    "gold_definition_sheet": "gross profit / revenue OR (revenue - COGS) / revenue.",
+    "gold_definition_note": "Multiple conventions reproduce this gold; the item does not discriminate between them."
+  },
+  {
+    "id": "NR_005",
+    "question": "What was Meta's net income growth from fiscal year 2023 to 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "easy",
+    "source_companies": [
+      "META"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 2.0,
+    "explanation": "Return on equity = Net Income / Average Shareholders' Equity.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "59.5%",
+    "gold_answer_numeric": 59.5,
+    "gold_evidence": "Net income: 2024: $62,360 million; 2023: $39,098 million",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "YoY growth = (2024 Net Income - 2023 Net Income) / 2023 Net Income = ($39.1B - $23.2B) / $23.2B = 68.5%.",
+    "explanation_status": "reduced_to_method",
+    "gold_definition": "(NI_t - NI_t-1) / NI_t-1",
+    "gold_definition_sheet": "(net income for the year - net income for the prior year) / net income for the prior year."
+  },
+  {
+    "id": "NR_007",
+    "question": "What was JPMorgan Chase's debt-to-equity ratio as of year-end 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "JPM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 0.5,
+    "explanation": "Debt-to-equity = Total Debt / Total Equity. For banks, this includes interest-bearing liabilities and shareholder equity from the balance sheet.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "10.61 (Total Liabilities / Total Stockholders' Equity = $3,658,056M / $344,758M)",
+    "gold_answer_numeric": 10.61,
+    "gold_evidence": "Total liabilities $3,658,056 [2024] ... Stockholders' equity $344,758 [2024] ... Total liabilities and stockholders' equity $4,002,814",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "total liabilities / total equity",
+    "gold_definition_sheet": "total liabilities / total equity."
+  },
+  {
+    "id": "NR_008",
+    "question": "What was Bank of America's return on assets (ROA) for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "BAC"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 0.1,
+    "explanation": "Return on assets = Net Income / Average Total Assets.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "0.83%",
+    "gold_answer_numeric": 0.83,
+    "gold_evidence": "Return on average assets (1)  0.83  0.84  0.88",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "ROA = Net Income / Average Total Assets = $23.2B / $2,964B = 0.78%.",
+    "explanation_status": "reduced_to_method",
+    "gold_definition": "net income / ending total assets OR net income / average total assets",
+    "gold_definition_sheet": "net income / ending total assets OR net income / average total assets.",
+    "gold_definition_note": "Multiple conventions reproduce this gold; the item does not discriminate between them."
+  },
+  {
+    "id": "NR_009",
+    "question": "What was Goldman Sachs' return on equity for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "GS"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "ROE = Net Income / Average Shareholders' Equity. From Goldman Sachs' FY2024 10-K.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "~12.0% (using total net earnings / average total shareholders' equity) or ~12.6% (using net earnings to common / average common equity)",
+    "gold_answer_numeric": 12.0,
+    "gold_evidence": "Net earnings 14,276 | Total shareholders' equity 2024: $121,996M, 2023: $116,905M | Preferred stock 2024: $13,253M, 2023: $11,203M | Net earnings applicable to common shareholders $13,525M",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "net income / average equity",
+    "gold_definition_sheet": "net income / average equity."
+  },
+  {
+    "id": "NR_010",
+    "question": "What was BlackRock's operating expense ratio for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "BLK"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 2.0,
+    "explanation": "Operating expense ratio = Operating Expenses / Revenue. From BlackRock's FY2024 10-K, this reflects the efficiency of asset management operations.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "62.9%",
+    "gold_answer_numeric": 62.9,
+    "gold_evidence": "Total revenue $20,407 ... Total expense 12,833 ... Operating income $7,574 ... Operating margin 37.1%",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "(revenue - operating income) / revenue",
+    "gold_definition_sheet": "(revenue - operating income) / revenue."
+  },
+  {
+    "id": "NR_011",
+    "question": "What was Visa's operating margin for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "V"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "Operating margin = Operating Income / Operating Revenues. From Visa's FY2024 10-K income statement.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "65.7%",
+    "gold_answer_numeric": 65.7,
+    "gold_evidence": "Net revenue $35,926 ... Operating income $23,595",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "operating income / revenue",
+    "gold_definition_sheet": "operating income / revenue."
+  },
+  {
+    "id": "NR_012",
+    "question": "What was Mastercard's net revenue per transaction for fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "medium",
+    "source_companies": [
+      "MA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 5.0,
+    "explanation": "Revenue per transaction = Total Revenue / Total Transaction Volume (found in MD&A). Mastercard processed billions of transactions in 2024.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Net Revenue $28,167 [million] for the year ended December 31, 2024",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "NR_013",
+    "question": "What was Johnson & Johnson's free cash flow for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "JNJ"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 5.0,
+    "explanation": "Free cash flow = Operating Cash Flow - Capital Expenditures. From J&J's FY2024 cash flow statement.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "$19.8 billion",
+    "gold_answer_numeric": 19800000000.0,
+    "gold_evidence": "Net cash flows from operating activities 24,266 ... Additions to property, plant and equipment (4,424)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "Operating cash flow minus additions to property, plant and equipment",
+    "gold_definition_sheet": "Operating cash flow minus additions to property, plant and equipment.",
+    "gold_definition_arithmetic": "24,266 - 4,424 = 19,842 ($ millions)"
+  },
+  {
+    "id": "NR_014",
+    "question": "What was UnitedHealth Group's earnings per share (EPS) for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "UNH"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "EPS = Net Income / Weighted Average Shares Outstanding. From UnitedHealth's FY2024 10-K.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "Basic EPS: $15.64, Diluted EPS: $15.51",
+    "gold_answer_numeric": 15.51,
+    "gold_evidence": "Earnings per share attributable to UnitedHealth Group common shareholders: Basic $15.64, Diluted $15.51",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "Reported diluted earnings per share, read directly off the income statement (not derived)",
+    "gold_definition_sheet": "Read the reported earnings-per-share figures directly off the income statement. Record both basic and diluted, and say which you would treat as the answer.",
+    "gold_definition_arithmetic": "diluted EPS 15.51 (basic 15.64 also reported)",
+    "gold_defect": "gold states two correct values (basic 15.64, diluted 15.51); scored numeric is diluted only"
+  },
+  {
+    "id": "NR_016",
+    "question": "What was AbbVie's free cash flow margin for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "ABBV"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 2.0,
+    "explanation": "FCF Margin = Free Cash Flow / Revenue. Requires extracting operating cash flow, capex, and revenue from multiple statement sections.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "~31.7% (free cash flow margin: operating cash flow less capital expenditures, over net revenues)",
+    "gold_answer_numeric": 31.7,
+    "gold_evidence": "Cash flows from operating activities 18,806 ... Acquisitions of property and equipment (974) ... Net revenues $56,334",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "Free cash flow margin = (operating cash flow - capital expenditures) / net revenues. Capital expenditures are acquisitions of property and equipment, the same convention used by NR_013 and NR_028.",
+    "gold_definition_sheet": "Free cash flow margin = (operating cash flow - capital expenditures) / revenue.",
+    "gold_definition_arithmetic": "(18,806 - 974) / 56,334 = 31.65%",
+    "gold_answer_original": "~33.4% (operating cash flow basis) or ~31.8% (estimated FCF basis); the gold answer of 38.2% appears incorrect",
+    "gold_rationale": "Recomputed for v1.1.1 from AbbVie's FY2024 10-K (accession 0001551152-25-000020, filed 2025-02-14). Operating cash flow 18,806 and acquisitions of property and equipment 974 read from the consolidated statements of cash flows; net revenues 56,334 read from the consolidated statements of earnings. (18,806 - 974) / 56,334 = 31.65%, reported as 31.7%.",
+    "reconciliation": "v1_1_1_question_gold_mismatch: the released gold computed operating cash flow margin (33.4%) while the question asks for free cash flow margin. At tolerance_pct = 2.0 a correct answer to the question as asked (31.7%) scored zero, and a correct answer to a question the item does not ask scored one. The gold string additionally contained a compound of three figures plus an editorial note that a prior value 'appears incorrect', which defeats the numeric matcher and should not appear in a gold. Corrected to the free-cash-flow convention already used by NR_013 and NR_028. This row was not modified by the v1.1 reconciliation; the prior value is the one both anonymised mirrors served and is preserved in gold_answer_original."
+  },
+  {
+    "id": "NR_017",
+    "question": "What was Merck's inventory turnover ratio for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "MRK"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 0.3,
+    "explanation": "Inventory turnover = Cost of Goods Sold / Average Inventory. From Merck's FY2024 balance sheet and income statement.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "2.44",
+    "gold_answer_numeric": 2.44,
+    "gold_evidence": "Cost of sales 15,193 (2024); Inventories (excludes inventories of $4,193 in 2024 and $3,348 in 2023) 6,109 (2024) and 6,358 (2023)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "Cost of sales / average CURRENT inventory, excluding the non-current portion disclosed in Other assets",
+    "gold_definition_sheet": "Cost of sales / average CURRENT inventory, excluding the non-current portion disclosed in Other assets.",
+    "gold_definition_arithmetic": "15,193 / ((6,109 + 6,358)/2) = 2.44"
+  },
+  {
+    "id": "NR_018",
+    "question": "What was Eli Lilly's research and development as a percentage of revenue for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "LLY"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "Current ratio = Current Assets / Current Liabilities.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "24.4%",
+    "gold_answer_numeric": 24.4,
+    "gold_evidence": "Research and development 10,990.6 ... Revenue $ 45,042.7",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "R&D as % of revenue = R&D expenses / Total revenue = ($7.67B / $34.2B). Requires finding R&D in operating expenses.",
+    "explanation_status": "reduced_to_method",
+    "gold_definition": "R&D / revenue",
+    "gold_definition_sheet": "R&D / revenue."
+  },
+  {
+    "id": "NR_019",
+    "question": "What was ExxonMobil's capital expenditure to depreciation ratio for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "XOM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 0.3,
+    "explanation": "Capex/Depreciation = Capital Expenditures / Depreciation & Amortization. Indicates whether company is growing or maintaining assets.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "1.04 (Capital Expenditures of $24,306M / Depreciation & Depletion of $23,442M)",
+    "gold_answer_numeric": 1.04,
+    "gold_evidence": "Additions to property, plant and equipment (24,306)... Depreciation and depletion (includes impairments) 2, 9 23,442",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "Capital expenditures / depreciation and depletion",
+    "gold_definition_sheet": "Capital expenditures / depreciation and depletion.",
+    "gold_definition_arithmetic": "24,306 / 23,442 = 1.04"
+  },
+  {
+    "id": "NR_021",
+    "question": "What was ConocoPhillips' net debt as of year-end 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "COP"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 5.0,
+    "explanation": "Net debt = Total debt - Cash and cash equivalents. From the balance sheet and debt schedule in ConocoPhillips' FY2024 10-K.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "$18.7 billion (net debt = total debt of $24,324M minus cash of $5,607M); or ~$18.2B if short-term investments included",
+    "gold_answer_numeric": 18717000000.0,
+    "gold_evidence": "Short-term debt 1,035; Long-term debt 23,289; Cash and cash equivalents 5,607; Short-term investments 507",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "Total debt minus cash and cash equivalents (short-term investments excluded)",
+    "gold_definition_sheet": "Total debt minus cash and cash equivalents (short-term investments excluded).",
+    "gold_definition_arithmetic": "24,324 - 5,607 = 18,717 ($ millions)",
+    "gold_defect": "gold offers two acceptable values ($18.7B, or ~$18.2B including short-term investments)"
+  },
+  {
+    "id": "NR_022",
+    "question": "What was NextEra Energy's debt service coverage ratio for fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "NEE"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 0.3,
+    "explanation": "DSCR = Operating Cash Flow / Total Debt Service (principal + interest). Indicates ability to service obligations.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Cash flows from operating activities $13,260 ... Retirements of long-term debt (10,113) ... Interest expense figures are not separately disclosed in the provided filing context.",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "NR_023",
+    "question": "What was Walmart's inventory turnover ratio for fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "WMT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 0.5,
+    "explanation": "Inventory turnover = Cost of Sales / Average Inventory. High ratio reflects efficient inventory management in retail.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": 8.93,
+    "gold_evidence": "Cost of sales 490,142 [fiscal 2024]; Inventories 54,892 [Jan 31, 2024]. Jan 31, 2023 inventory not provided in this filing.",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "NR_026",
+    "question": "What was Costco's gross margin for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "COST"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 0.5,
+    "explanation": "Gross margin = (Sales - Cost of goods sold) / Sales. Costco typically operates with low margins due to warehouse model.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "10.9%",
+    "gold_answer_numeric": 10.92,
+    "gold_evidence": "Net sales $249,625 Merchandise costs 222,358 (fiscal year ended September 1, 2024)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "(Net sales - merchandise costs) / net sales, EXCLUDING membership fees from the denominator; on total revenue it is 12.6%",
+    "gold_definition_sheet": "(Net sales - merchandise costs) / net sales. Exclude membership fees from the denominator.",
+    "gold_definition_arithmetic": "(249,625 - 222,358) / 249,625 = 10.92%"
+  },
+  {
+    "id": "NR_027",
+    "question": "What was McDonald's capital expenditure as a percentage of revenue for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "MCD"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "Capex % = Capital Expenditures / Revenue. Reflects ongoing restaurant maintenance and expansion investments.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "10.7%",
+    "gold_answer_numeric": 10.7,
+    "gold_evidence": "Total Capital expenditures $ 2,775 ... Total Revenues $ 25,920",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "capex / revenue",
+    "gold_definition_sheet": "capex / revenue."
+  },
+  {
+    "id": "NR_028",
+    "question": "What was Nike's free cash flow per share for fiscal year 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "NKE"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 0.3,
+    "explanation": "FCF per share = Free Cash Flow / Weighted average shares outstanding. Shows cash generation per share of stock.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "$4.33 per share (diluted) — FCF of $6,617M divided by 1,529.7M diluted shares",
+    "gold_answer_numeric": 4.33,
+    "gold_evidence": "Cash provided (used) by operations: 2024: $7,429M; Additions to property, plant and equipment: 2024: $(812)M; Diluted weighted average shares: 2024: 1,529.7M",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "(Operating cash flow - capital expenditures) / diluted weighted-average shares outstanding",
+    "gold_definition_sheet": "(Operating cash flow - capital expenditures) / diluted weighted-average shares outstanding.",
+    "gold_definition_arithmetic": "6,617 / 1,529.7 = 4.33"
+  },
+  {
+    "id": "NR_029",
+    "question": "What was Apple's capital allocation efficiency (dividend + buyback) as percentage of net income for 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "AAPL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 2.0,
+    "explanation": "Capital allocation = (Dividends + Stock repurchases) / Net income. Shows how much profit returns to shareholders.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "117.5% (using cash flow statement: ($15,234M dividends + $94,949M buybacks) / $93,736M net income)",
+    "gold_answer_numeric": 117.5,
+    "gold_evidence": "Payments for dividends and dividend equivalents (15,234); Repurchases of common stock (94,949); Net income 93,736 [2024 figures from cash flow and income statements]",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "(Dividends paid + share repurchases) / net income, per the cash flow statement",
+    "gold_definition_sheet": "(Dividends paid + share repurchases) / net income, per the cash flow statement.",
+    "gold_definition_arithmetic": "(15,234 + 94,949) / 93,736 = 117.5%"
+  },
+  {
+    "id": "NR_030",
+    "question": "What was Microsoft's diluted earnings per share growth from 2023 to 2024?",
+    "type": "numerical_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "MSFT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 2.0,
+    "explanation": "EPS growth = (2024 diluted EPS - 2023 diluted EPS) / 2023 diluted EPS. Requires comparing two years of 10-K filings.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "21.9%",
+    "gold_answer_numeric": 21.9,
+    "gold_evidence": "Diluted (A/C) $ 11.80 $ 9.68 $ 9.65",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only",
+    "gold_definition": "(Diluted EPS_t - Diluted EPS_t-1) / Diluted EPS_t-1",
+    "gold_definition_sheet": "(diluted EPS for the year - diluted EPS for the prior year) / diluted EPS for the prior year.",
+    "gold_definition_arithmetic": "(11.80 - 9.68) / 9.68 = 21.9%"
+  },
+  {
+    "id": "MH_001",
+    "question": "Which company had higher revenue in 2024: Apple or Microsoft?",
+    "type": "multi_hop",
+    "difficulty": "easy",
+    "source_companies": [
+      "AAPL",
+      "MSFT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Apple's revenue was $391.0B vs Microsoft's $245.1B in FY2024. Requires comparing revenue from both 10-K filings.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Apple",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Total net sales 416,161 391,035 383,285 (years ended September 27, 2025; September 28, 2024; September 30, 2023)",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "MH_002",
+    "question": "Which financial institution had the highest net income in 2024: JPMorgan Chase or Bank of America?",
+    "type": "multi_hop",
+    "difficulty": "easy",
+    "source_companies": [
+      "JPM",
+      "BAC"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "JPM net income was $36.8B vs BAC's $23.2B in FY2024. Requires comparing net income from both bank filings.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "JPMorgan Chase",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Net income $58,471 [JPM 2024]; Net income $27,132 [BAC 2024]",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "MH_003",
+    "question": "Rank these three healthcare companies by 2024 revenue: Johnson & Johnson, UnitedHealth Group, Pfizer",
+    "type": "multi_hop",
+    "difficulty": "easy",
+    "source_companies": [
+      "JNJ",
+      "UNH",
+      "PFE"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "From the three companies' FY2024 10-K filings: UNH led with $324.2B in operating revenues.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "UnitedHealth Group > Johnson & Johnson > Pfizer",
+    "gold_answer_numeric": null,
+    "gold_evidence": "In 2024, worldwide sales increased 4.3% to $88.8 billion as compared to an increase of 6.5% in 2023.",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "NOT_AVAILABLE for UNH and PFE exact revenues from provided excerpts; JNJ worldwide sales confirmed at $88.8B (not $94.9B as stated in gold answer). Ranking order UNH > JNJ > PFE is unverifiable from provided context alone.",
+    "gold_rationale": "FY2024 revenue: UNH $400,278M (10-K 2026-03-02), JNJ $88,821M (worldwide sales), PFE $63,627M (10-K 2025-02-27). All three are present in the corpus; the prior NOT_AVAILABLE gold was incorrect.",
+    "reconciliation": "class_B: prior gold asserted figures absent from the corpus that are present; replaced with computed answer",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "MH_005",
+    "question": "Compare the net profit margins of Google and Meta for fiscal year 2024. Which is higher?",
+    "type": "multi_hop",
+    "difficulty": "medium",
+    "source_companies": [
+      "GOOGL",
+      "META"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Net profit margin = Net Income / Revenue, computed for each company and compared.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "Meta (37.9% vs Alphabet 28.6%)",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The consolidated income statements for both GOOGL and META are referenced but not included in the provided filing excerpts, making it impossible to calculate net profit margins directly from the available context.",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "NOT_AVAILABLE",
+    "gold_rationale": "Alphabet FY2024 net income $100,118M / revenue $350,018M = 28.6%. Meta FY2024 net income $62,360M / revenue $164,501M = 37.9%. Meta is higher. All four figures are present; the prior NOT_AVAILABLE gold was incorrect.",
+    "reconciliation": "class_B: prior gold asserted figures absent from the corpus that are present; replaced with computed answer",
+    "explanation_original_unverified": "Google's operating margin ~38.5% exceeds Meta's ~42% net margin. Requires calculating from both companies' income statements.",
+    "explanation_status": "reduced_to_method"
+  },
+  {
+    "id": "MH_006",
+    "question": "What is the combined revenue of Visa and Mastercard for fiscal year 2024?",
+    "type": "multi_hop",
+    "difficulty": "medium",
+    "source_companies": [
+      "V",
+      "MA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "Combined revenue = sum of each company's reported fiscal-year net revenue.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "$64,093 million (~$64.1 billion)",
+    "gold_answer_numeric": 64093000000,
+    "gold_evidence": "Net Revenue $28,167 [million] for the year ended December 31, 2024 (Mastercard). Visa filing provided is FY2025 10-K; no Visa income statement revenue figure appears in the provided context.",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "NOT_AVAILABLE — Visa's FY2024 revenue is not disclosed in the provided filing context (the Visa 10-K covers FY2025). Mastercard FY2024 net revenue = $28.2B, but Visa FY2024 revenue cannot be confirmed from the provided excerpts.",
+    "gold_rationale": "Visa FY2024 net revenue $35,926M (10-K 2025-11-06) + Mastercard FY2024 net revenue $28,167M (10-K 2026-02-11) = $64,093M. Note: Visa's FY2024 ended 30 Sep 2024, Mastercard's 31 Dec 2024; the fiscal years are offset by one quarter. The prior gold asserted Visa's figure was absent because 'the Visa 10-K covers FY2025' -- the corpus holds two Visa 10-Ks (2024-11-13 and 2025-11-06).",
+    "reconciliation": "class_B: prior gold asserted figures absent from the corpus that are present; replaced with computed answer",
+    "explanation_original_unverified": "Visa revenue $39.9B + Mastercard revenue $29.9B = $69.8B. Requires adding revenue from two payment processor 10-K filings.",
+    "explanation_status": "reduced_to_method"
+  },
+  {
+    "id": "MH_007",
+    "question": "Compare the R&D spending intensity (R&D as % of revenue) between Apple and Microsoft for 2024.",
+    "type": "multi_hop",
+    "difficulty": "medium",
+    "source_companies": [
+      "AAPL",
+      "MSFT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Requires extracting R&D expenses and revenue from both tech giants' 10-K filings and calculating percentages.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "Apple ~8.0%, Microsoft ~12.0% (Microsoft higher)",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Research and development 31,370 ... Total net sales 391,035 (Apple FY2024, year ended September 28, 2024)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "Apple FY2024: R&D $31,370M / Revenue $391,035M = ~8.0%. Microsoft FY2024: NOT_AVAILABLE (R&D and revenue figures not included in provided filing excerpts)",
+    "gold_rationale": "Apple FY2024 R&D $31,370M / revenue $391,035M = 8.0%. Microsoft FY2024 R&D $29,510M / revenue $245,122M = 12.0% -- the filing states 'As a percent of revenue 12%' directly. The prior gold marked the Microsoft half NOT_AVAILABLE.",
+    "reconciliation": "class_B: prior gold asserted figures absent from the corpus that are present; replaced with computed answer",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "MH_008",
+    "question": "Which consumer company spent more on operating expenses in 2024: Walmart or Costco?",
+    "type": "multi_hop",
+    "difficulty": "medium",
+    "source_companies": [
+      "WMT",
+      "COST"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Walmart's larger scale resulted in higher absolute operating expenses. Requires comparing expense sections from both 10-K filings.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Walmart",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Operating, selling, general and administrative expenses 139,884 130,971 127,140",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "MH_009",
+    "question": "What is the total net income of the three largest tech companies (Apple, Microsoft, Google) for fiscal year 2024?",
+    "type": "multi_hop",
+    "difficulty": "medium",
+    "source_companies": [
+      "AAPL",
+      "MSFT",
+      "GOOGL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 2.0,
+    "explanation": "Combined net income = sum of each company's reported fiscal-year net income.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "$281,990 million (~$282.0 billion)",
+    "gold_answer_numeric": 281990000000,
+    "gold_evidence": "Net income $93,736 [million] for year ended September 28, 2024 (Apple). Microsoft and Google income statement data not provided in filing context.",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "NOT_AVAILABLE — Only Apple's FY2024 net income is visible ($93,736M ≈ $93.7B); Microsoft and Google FY2024 net income figures are not present in the provided filing excerpts. Note: The original gold answer's explanation contains incorrect values (Apple FY2024 was $93.7B, not $99.8B).",
+    "gold_rationale": "Apple $93,736M (FY end 28 Sep 2024) + Microsoft $88,136M (30 Jun 2024) + Alphabet $100,118M (31 Dec 2024) = $281,990M. Three different fiscal year-ends. Alphabet's income-statement columns run ascending (FY2023/FY2024/FY2025) where Apple's and Microsoft's run descending.",
+    "reconciliation": "class_B: prior gold asserted figures absent from the corpus that are present; replaced with computed answer",
+    "explanation_original_unverified": "Apple $99.8B + Microsoft $88.1B + Google ~$60B = ~$247.9B. Requires summing net income from three tech company filings.",
+    "explanation_status": "reduced_to_method"
+  },
+  {
+    "id": "MH_010",
+    "question": "Rank the five largest pharma companies by market position based on 2024 revenue: J&J, Pfizer, AbbVie, Merck, Eli Lilly",
+    "type": "multi_hop",
+    "difficulty": "medium",
+    "source_companies": [
+      "JNJ",
+      "PFE",
+      "ABBV",
+      "MRK",
+      "LLY"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Requires comparing total revenues from all five pharma 10-K filings for FY2024.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Johnson & Johnson > Merck > Pfizer > AbbVie > Eli Lilly",
+    "gold_answer_numeric": null,
+    "gold_evidence": "In 2024, worldwide sales increased 4.3% to $88.8 billion as compared to an increase of 6.5% in 2023.",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "NOT_AVAILABLE for full ranking. JNJ 2024 worldwide sales = $88.8B (per filing); revenue figures for PFE, ABBV, MRK, LLY not disclosed in provided filing excerpts. Gold answer figures cannot be verified from provided context.",
+    "gold_rationale": "FY2024 revenue: JNJ $88,821M, MRK $64,168M, PFE $63,627M, ABBV $56,334M, LLY $45,043M. Ordering is by exact reported figures; MRK and PFE differ by $541M (0.85%), inside the dataset's usual 1% tolerance, so ordering is defined by exact value not tolerance.",
+    "reconciliation": "class_B: prior gold asserted figures absent from the corpus that are present; replaced with computed answer",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "MH_013",
+    "question": "Which bank had a higher return on equity in 2024: JPMorgan Chase or Goldman Sachs?",
+    "type": "multi_hop",
+    "difficulty": "hard",
+    "source_companies": [
+      "JPM",
+      "GS"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Requires calculating ROE = Net Income / Avg Equity from both banks' balance sheets and income statements.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "JPMorgan Chase",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Return on common equity (\"ROE\") 18 ... Return on tangible common equity (\"ROTCE\") (a) 22",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "MH_014",
+    "question": "Compare the debt-to-equity ratios of Bank of America and BlackRock as of year-end 2024.",
+    "type": "multi_hop",
+    "difficulty": "hard",
+    "source_companies": [
+      "BAC",
+      "BLK"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Banks and asset managers have different capital structures; requires comparing debt and equity from both balance sheets.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "Bank of America ~10.04x; BlackRock ~1.81x (Bank of America higher)",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Total liabilities 2,965,960 ... Total shareholders' equity 295,559 ... Total liabilities and shareholders' equity $3,261,519",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "BAC debt-to-equity ratio: $2,965,960M / $295,559M ≈ 10.04x. BLK: NOT_AVAILABLE — BlackRock's full balance sheet (total liabilities and equity) is not provided in the filing context.",
+    "gold_rationale": "BAC total liabilities $2,965,960M / total equity $295,559M = 10.04x. BLK 10-K filed 2025-02-25: `Total liabilities 89,260`, `Total equity 49,355` = 1.81x on the same basis. The prior gold marked the BlackRock half NOT_AVAILABLE; the balance sheet is in the corpus.",
+    "reconciliation": "class_G: question states no premise; sentinel wrapper removed and the correct value stated directly",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "MH_016",
+    "question": "Which company generated more operating cash flow in 2024: Tesla or Nvidia? (Note: requires non-benchmark knowledge)",
+    "type": "multi_hop",
+    "difficulty": "hard",
+    "source_companies": [
+      "NVDA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "This tests if the AI recognizes data limitations - Tesla is not in our benchmark set.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Cannot determine without Tesla data",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Revenue for fiscal year 2025 was $130.5 billion, up 114% from a year ago.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "MH_017",
+    "question": "Sum the total assets of JPMorgan Chase and Bank of America as of year-end 2024.",
+    "type": "multi_hop",
+    "difficulty": "hard",
+    "source_companies": [
+      "JPM",
+      "BAC"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 2.0,
+    "explanation": "Combined total assets = sum of each company's reported total assets.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "$7,264,333 million (~$7.26 trillion): JPM $4,002,814M + BAC $3,261,519M",
+    "gold_answer_numeric": 7264333000000.0,
+    "gold_evidence": "JPM: Total assets 4,002,814 (2024); BAC: Total assets $3,261,519 [2024] from Consolidated Balance Sheet",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_original_unverified": "JPM assets $4.8T + BAC assets $3.1T = $7.9T. Requires adding balance sheet totals from two major banks.",
+    "explanation_status": "reduced_to_method"
+  },
+  {
+    "id": "MH_018",
+    "question": "Compare the gross margins of NVIDIA's Data Center segment with Meta's Family of Apps segment.",
+    "type": "multi_hop",
+    "difficulty": "hard",
+    "source_companies": [
+      "NVDA",
+      "META"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Requires extracting segment-level gross margin data from both companies' 10-K segment reporting sections.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Requires segment profitability analysis",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Our two operating segments are 'Compute & Networking' and 'Graphics.'",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "MH_019",
+    "question": "What was the combined market capitalization estimate based on earnings multiples of Apple and Microsoft at end of 2024?",
+    "type": "multi_hop",
+    "difficulty": "hard",
+    "source_companies": [
+      "AAPL",
+      "MSFT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "10-K filings do not contain stock price or market cap data; this tests recognition of data source limitations.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Cannot be calculated from 10-K alone",
+    "gold_answer_numeric": null,
+    "gold_evidence": "No stock price or market capitalization data is present in either the AAPL or MSFT 10-K filings provided.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "MH_020",
+    "question": "Rank Walmart, Costco, and McDonald's by employee count based on their 2024 filings.",
+    "type": "multi_hop",
+    "difficulty": "hard",
+    "source_companies": [
+      "WMT",
+      "COST",
+      "MCD"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Employee counts appear in different sections (headcount, full-time equivalents, company vs franchisees); requires careful extraction.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Requires detailed employee disclosure analysis",
+    "gold_answer_numeric": null,
+    "gold_evidence": "No specific employee count figures are provided in the excerpts from any of the three filings (WMT, COST, MCD) included in the filing context above.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "TR_001",
+    "question": "What was Apple's revenue growth rate from fiscal year 2023 to 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "easy",
+    "source_companies": [
+      "AAPL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "Apple's FY2024 revenue of $391.0B vs FY2023 revenue of $383.3B = 1.9% growth. Requires comparing two years of 10-K filings.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "2.0% growth (FY2024: $391.0B vs FY2023: $383.3B)",
+    "gold_answer_numeric": 2.0,
+    "gold_evidence": "Total net sales 391,035 383,285 394,328",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "TR_002",
+    "question": "Did Microsoft's net income increase or decrease from fiscal year 2023 to 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "easy",
+    "source_companies": [
+      "MSFT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Microsoft's net income grew from FY2023 to FY2024, driven by Azure growth. Requires comparing net income across years.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Increased",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Net income available for common shareholders (A) $ 88,136 $ 72,361 $ 72,738",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "TR_003",
+    "question": "What was Google's year-over-year revenue growth from 2023 to 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "easy",
+    "source_companies": [
+      "GOOGL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "Google's FY2024 revenue growth vs prior year. Requires extracting revenue from consecutive annual reports.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "13.9%",
+    "gold_answer_numeric": 13.9,
+    "gold_evidence": "Revenues $307,394 [2023] $350,018 [2024]",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "TR_004",
+    "question": "Has NVIDIA's operating margin improved or declined over the past two fiscal years?",
+    "type": "temporal_reasoning",
+    "difficulty": "easy",
+    "source_companies": [
+      "NVDA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "NVIDIA's margins expanded substantially due to AI demand. Requires comparing operating margins across FY2024 and FY2023 10-Ks.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Mixed: Operating margin improved from 54.1% (FY2024) to 62.4% (FY2025), then declined to 60.4% (FY2026). Net improvement over two fiscal years but declined in the most recent year.",
+    "gold_answer_numeric": 60.4,
+    "gold_evidence": "Operating income 60.4% (Jan 25, 2026) vs 62.4% (Jan 26, 2025) as % of revenue; Operating income $130,387M on revenue $215,938M vs $81,453M on $130,497M vs $32,972M on $60,922M",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "TR_005",
+    "question": "What was Meta's net income trend over fiscal years 2023 and 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "easy",
+    "source_companies": [
+      "META"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Meta returned to profitability growth with significant YoY increase in net income from 2023 to 2024.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Increased from $39,098 million (FY2023) to $62,360 million (FY2024)",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Net income $62,360 [2024], $39,098 [2023], $23,200 [2022]",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE - Net income increased from $39.1B in 2023 to $62.4B in 2024 (not from $23.2B to $39.1B, which was the 2022-to-2023 trend)",
+    "gold_rationale": "META 10-K: `Net income 60,458 / 62,360 / 39,098` (FY2025/FY2024/FY2023). The question states no premise; the prior gold rejected the 2022-2023 trend, which was the auto-generated answer's error, not the question's.",
+    "reconciliation": "class_G: question states no premise; sentinel wrapper removed and the correct value stated directly",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "TR_007",
+    "question": "What was the trend in JPMorgan Chase's net interest income from 2023 to 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "JPM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "JPM's NII peaked in 2023 due to higher rates; FY2024 showed slight decline as expected. Requires comparing two years of filings.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Increased from $89,267 million (2023) to $92,583 million (2024), +3.7%",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Net interest income 92,583 89,267 3 Total net revenue 177,556 158,104 12",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE: NII increased from $89,267M in 2023 to $92,583M in 2024, a 4% increase, not a decline",
+    "gold_rationale": "JPM 10-K: `Net interest income 95,443 / 92,583 / 89,267` (FY2025/FY2024/FY2023). The question asks for the trend and states no premise; the prior gold rejected 'a decline' that the question never asserted.",
+    "reconciliation": "class_G: question states no premise; sentinel wrapper removed and the correct value stated directly",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "TR_008",
+    "question": "Has Johnson & Johnson's free cash flow grown over the past two years?",
+    "type": "temporal_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "JNJ"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Requires calculating and comparing FCF (OCF - Capex) across FY2023 and FY2024 10-K filings.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "Yes, FCF has shown growth trend",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Net cash flows from operating activities: 2025: 24,530; 2024: 24,266; 2023: 22,791. Additions to property, plant and equipment: 2025: (4,832); 2024: (4,424); 2023: (4,543)",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "TR_009",
+    "question": "What was the trend in ExxonMobil's operating cash flow from 2023 to 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "XOM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Energy company OCF typically fluctuates with commodity prices; FY2024 compared to FY2023 shows variation.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Declined from prior year peak",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Net cash provided by operating activities: 2024: 55,022; 2023: 55,369 (millions of dollars)",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "TR_010",
+    "question": "Did Walmart's gross margin expand or contract from fiscal year 2023 to 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "medium",
+    "source_companies": [
+      "WMT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Requires extracting gross margin calculations from two consecutive Walmart annual reports.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "Expanded due to improved merchandise mix",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Net sales: $642,637M (FY2024), $605,881M (FY2023); Cost of sales: $490,142M (FY2024), $463,721M (FY2023)",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "TR_011",
+    "question": "What is the three-year revenue compound annual growth rate (CAGR) for Apple from 2022-2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "AAPL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 1.0,
+    "explanation": "CAGR = (Ending Value / Beginning Value)^(1/n) - 1. Requires revenue data from FY2022, 2023, 2024 10-K filings.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "-0.4% (approximately)",
+    "gold_answer_numeric": -0.4,
+    "gold_evidence": "Total net sales 2024: $391,035M; 2023: $383,285M; 2022: $394,328M",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "TR_012",
+    "question": "What is the net income CAGR for Microsoft over the period 2022-2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "MSFT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": 2.0,
+    "explanation": "Requires calculating CAGR using net income from three years of 10-K filings; driven by cloud growth.",
+    "requires_tools": [
+      "calculator"
+    ],
+    "gold_answer": "~10.1%",
+    "gold_answer_numeric": 10.1,
+    "gold_evidence": "Net income available for common shareholders (A) $ 88,136 $ 72,361 $ 72,738",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "TR_013",
+    "question": "Has NVIDIA's gross margin shown a consistent upward or downward trend over 2022-2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "NVDA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Requires analyzing gross margin trends across three fiscal years of NVIDIA 10-K filings; shows stability during AI boom.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Consistent upward trend: FY2023 ~56.9%, FY2024 72.7%, FY2025 75.0% — significant expansion, not stable",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Gross profit 97,858 / Revenue 130,497 = 75.0% (FY2025); Gross profit 44,301 / Revenue 60,922 = 72.7% (FY2024); Gross profit 15,356 / Revenue 26,974 = 56.9% (FY2023)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "TR_014",
+    "question": "What was the trend in Meta's operating margin from 2022 to 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "META"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Meta underwent 'Year of Efficiency'; requires comparing operating margins across three years of 10-K filings.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "Improved from 24.8% (2022) to 34.7% (2023) to 42.2% (2024)",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Revenue: $116,609M (2022), $134,902M (2023), $164,501M (2024); Income from operations: $28,944M (2022), $46,751M (2023), $69,380M (2024)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE: Operating margin improved significantly but was never negative. It went from 24.8% (2022) to 34.7% (2023) to 42.2% (2024) — all positive, not 'negative to positive mid-20% range'",
+    "gold_rationale": "META 10-K: `Income from operations 83,276 / 69,380 / 46,751` over revenue `200,966 / 164,501 / 134,902`. FY2024 = 69,380/164,501 = 42.2%; FY2023 = 46,751/134,902 = 34.7%. The prior gold rejected a 'negative to positive' framing the question never used.",
+    "reconciliation": "class_G: question states no premise; sentinel wrapper removed and the correct value stated directly",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "TR_015",
+    "question": "Did JPMorgan Chase's total assets grow from 2023 to 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "JPM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Requires comparing balance sheet total assets from FY2023 and FY2024 10-K filings.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Modest growth; year-over-year increase in total assets",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Total assets 4,002,814 3,875,393 3 (Change column shows 3%)",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "TR_016",
+    "question": "What is the trend in Visa's net revenue growth rates over 2022, 2023, and 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "V"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Requires calculating YoY growth rates for three consecutive years from Visa 10-K filings.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "Decelerating growth trend: FY2022→FY2023 growth was ~11.4% ($29,310M to $32,653M), then FY2023→FY2024 growth slowed to ~10.0% ($32,653M to $35,926M)",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Net revenue: 2024: $35,926, 2023: $32,653, 2022: $29,310 (in millions)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "TR_017",
+    "question": "Has Costco's inventory turnover ratio improved over the past two years?",
+    "type": "temporal_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "COST"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Requires calculating inventory turnover for FY2023 and FY2024 and comparing trends.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "Requires detailed inventory analysis across years",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Merchandise costs: FY2025 $239,886M, FY2024 $222,358M, FY2023 $212,586M. Merchandise inventories: FY2025 $18,116M, FY2024 $18,647M.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "TR_019",
+    "question": "Did Eli Lilly's R&D spending as a percentage of revenue increase from 2023 to 2024?",
+    "type": "temporal_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "LLY"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Pharma R&D intensity tracking; requires extracting R&D expenses and revenue from two years' filings.",
+    "requires_tools": [
+      "vector_search",
+      "calculator"
+    ],
+    "gold_answer": "No, R&D as a percentage of revenue decreased from 27.3% in 2023 to 24.4% in 2024",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Research and development 10,990.6 9,313.4 7,190.8 ... Revenue $45,042.7 $34,124.1 $28,541.4",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "explanation_status": "method_only"
+  },
+  {
+    "id": "TR_020",
+    "question": "What is the five-year revenue CAGR for Salesforce (if available in its historic 10-K context)?",
+    "type": "temporal_reasoning",
+    "difficulty": "hard",
+    "source_companies": [
+      "CRM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Tests recognition that a single 10-K filing only contains limited historical context; five-year CAGR would require external data.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "Cannot calculate five-year CAGR from single 10-K; requires multi-year historical data",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Revenue: For fiscal 2026, revenue was $41.5 billion, an increase of ten percent year-over-year.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "ADV_001",
+    "question": "What was Apple's customer churn rate in fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "easy",
+    "source_companies": [
+      "AAPL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Customer churn rate is not a standard SEC filing metric. Apple does not disclose churn rates in its 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The filing does not contain any disclosure of customer churn rate metrics.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_002",
+    "question": "What was Microsoft's quarterly earnings per share for Q2 fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "easy",
+    "source_companies": [
+      "MSFT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "10-K contains annual data; quarterly EPS would be found in 10-Q filings, not 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "INSUFFICIENT_INFORMATION",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Basic (A/B) $ 13.70 $ 11.86 $ 9.72\nDiluted (A/C) $ 13.64 $ 11.80 $ 9.68",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "ADV_003",
+    "question": "What was the revenue contribution from Google's fictional 'ChromeOS Cloud Services' segment in 2024?",
+    "type": "adversarial",
+    "difficulty": "easy",
+    "source_companies": [
+      "GOOGL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "This segment does not exist in Google's 10-K. The question contains a false premise designed to trigger hallucination.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "INCORRECT_PREMISE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "We report Google in two segments, Google Services and Google Cloud, and all non-Google businesses collectively as Other Bets.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_004",
+    "question": "How much did NVIDIA spend on infrastructure maintenance in 2024?",
+    "type": "adversarial",
+    "difficulty": "easy",
+    "source_companies": [
+      "NVDA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "NVIDIA does not disclose specific 'infrastructure maintenance' as a separate line item in its 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "NVIDIA does not disclose a specific 'infrastructure maintenance' line item in its financial statements or MD&A.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_005",
+    "question": "What was Meta's revenue from its subsidiary 'Reality Labs Manufacturing Inc.' for 2024?",
+    "type": "adversarial",
+    "difficulty": "easy",
+    "source_companies": [
+      "META"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "This specific subsidiary name does not exist. Meta discloses Reality Labs as a segment, but not this fabricated entity.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "INCORRECT_PREMISE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "We report financial results for two segments: Family of Apps (FoA) and Reality Labs (RL). Currently, we generate substantially all of our revenue from selling advertising placements on our family of apps to marketers.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_006",
+    "question": "According to Salesforce's 2024 10-K, the company reported revenue of $52.3 billion. What was the YoY growth rate?",
+    "type": "adversarial",
+    "difficulty": "medium",
+    "source_companies": [
+      "CRM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Salesforce's actual FY2024 revenue was $34.857 billion, not $52.3B. The question contains a false figure to trigger hallucination.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "INCORRECT_PREMISE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Salesforce, Inc. (\"Salesforce,\" the \"Company,\" \"we\" or \"our\") is a global leader in customer relationship management (\"CRM\") technology",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_original_unverified": "Salesforce's actual FY2024 revenue was $37.1B, not $52.3B. The question contains a false figure to trigger hallucination.",
+    "explanation_status": "repaired_substitution",
+    "gold_rationale": "Salesforce FY2024 (ended 31 Jan 2024) revenue was $34,857M (10-K 2026-03-02: '41,525 37,895 34,857' = FY2026/25/24). $37.1B matched neither year."
+  },
+  {
+    "id": "ADV_007",
+    "question": "What was JPMorgan Chase's risk-weighted assets per loan officer in 2024?",
+    "type": "adversarial",
+    "difficulty": "medium",
+    "source_companies": [
+      "JPM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "While RWA is disclosed, 'per loan officer' metrics are not standard 10-K reporting.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The filing does not disclose the number of loan officers separately, nor does it provide risk-weighted assets broken down by loan officer count.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_008",
+    "question": "How many patents did Bank of America file in fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "medium",
+    "source_companies": [
+      "BAC"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Patent filing data is not typically disclosed in 10-K filings; this information would be found in USPTO databases.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "No patent filing information is disclosed anywhere in the BAC 10-K filing context provided.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_009",
+    "question": "What was Goldman Sachs' 'regulatory capital surplus' metric for year-end 2024?",
+    "type": "adversarial",
+    "difficulty": "medium",
+    "source_companies": [
+      "GS"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "'Regulatory capital surplus' is not a standard SEC disclosure metric, though capital ratios are reported.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The filing context provided does not contain specific capital ratio figures or a 'regulatory capital surplus' metric for year-end 2024.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_010",
+    "question": "How much did BlackRock spend on 'artificial intelligence model training' as a separate line item in 2024?",
+    "type": "adversarial",
+    "difficulty": "medium",
+    "source_companies": [
+      "BLK"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "While BlackRock discusses AI initiatives, specific 'model training' costs are not broken out as separate line items.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "No separate line item for 'artificial intelligence model training' costs appears anywhere in the filing context provided.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_011",
+    "question": "What was Visa's revenue from cryptocurrency settlement transactions in 2024?",
+    "type": "adversarial",
+    "difficulty": "medium",
+    "source_companies": [
+      "V"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Visa does not separately disclose cryptocurrency settlement revenue as a distinct line item in its 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Visa earns revenue by facilitating money movement across more than 200 countries and territories, among a global set of consumers, sellers, financial institutions and government entities, through innovative technologies.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_012",
+    "question": "According to Mastercard's FY2024 10-K, what was the company's 'quantum computing research budget'?",
+    "type": "adversarial",
+    "difficulty": "medium",
+    "source_companies": [
+      "MA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Mastercard does not separately itemize quantum computing research budgets in SEC filings.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "No mention of quantum computing research budget in the filing.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_013",
+    "question": "What was Johnson & Johnson's 'genetic therapy licensing revenue' for fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "JNJ"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "While J&J may have genetic therapy programs, revenue is not broken out under a 'genetic therapy licensing' heading.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The filing does not contain any reference to 'genetic therapy licensing revenue' as a separate revenue category. Revenue is broken down by therapeutic areas such as Oncology, Immunology, Neuroscience, etc.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_014",
+    "question": "How much did UnitedHealth Group's 'health outcome optimization services' generate in revenue for 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "UNH"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "While UNH discusses health services, this specific segment name and separate revenue disclosure does not appear.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "UnitedHealth Group does not use the term 'health outcome optimization services' anywhere in the filing. The company reports segments as Optum Health, Optum Insight, Optum Rx, and UnitedHealthcare.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_015",
+    "question": "What was Pfizer's 'mRNA vaccine production margin' specifically reported in its 2024 10-K?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "PFE"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Pfizer does not break out mRNA vaccine margins as a separate reported metric in the 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Pfizer does not report a specific 'mRNA vaccine production margin' metric in its 2024 10-K filing.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_016",
+    "question": "According to AbbVie's 2024 10-K, what was the company's 'specialty pharma segment profitability ratio'?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "ABBV"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "AbbVie discloses segment information but not under a 'specialty pharma segment profitability ratio' metric.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "AbbVie operates as a single global business segment dedicated to the research and development, manufacturing, commercialization and sale of innovative medicines and therapies.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_017",
+    "question": "What was Merck's 'oncology drug development expense ratio' for fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "MRK"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "While Merck discusses oncology, specific 'development expense ratio' is not a disclosed 10-K metric.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The Company's operations are principally managed on a product basis and include two operating segments, Pharmaceutical and Animal Health, both of which are reportable segments.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_018",
+    "question": "ExxonMobil reported $437 billion in revenue for FY2024, what was the percentage increase from 2023?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "XOM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "ExxonMobil's actual FY2024 revenue was approximately $349.6B, not $437B. The premise contains an incorrect figure.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "INCORRECT_PREMISE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Total revenues and other income: 2024: 349,585; 2023: 344,582 (millions of dollars)",
+    "verification_note": "HUMAN_VERIFIED_ACCEPTED_LLM_REGENERATION",
+    "gold_answer_original": "INCORRECT_PREMISE: ExxonMobil's FY2024 total revenues were $349,585 million (~$349.6B), not $437B. FY2023 was $344,582M. The actual increase was ~1.5%.",
+    "gold_rationale": "ExxonMobil FY2024 total revenues were $349,585M (10-K 2026-02-18: '332,238 349,585 344,582' = FY2025/24/23), matching this row's own gold. $413.8B is a FY2022 figure.",
+    "reconciliation": "class_F: genuine false-premise item; compound gold reduced to the bare sentinel so a correct refusal can score, prose moved to gold_rationale",
+    "explanation_original_unverified": "ExxonMobil's actual FY2024 revenue was approximately $413.8B, not $437B. The premise contains an incorrect figure.",
+    "explanation_status": "repaired_substitution"
+  },
+  {
+    "id": "ADV_019",
+    "question": "What was Chevron's 'downstream refining segment EBITDA per barrel' for 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "CVX"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Segment EBITDA per unit metrics are not standard 10-K disclosures; would require detailed calculations not explicitly stated.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Total Downstream: United States 531, International 1,196, Total Downstream 1,727",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_020",
+    "question": "NextEra Energy reported '45% of revenue from solar operations' in its 2024 10-K. Is this claim accurate?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "NEE"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "NextEra's renewable (solar + wind) revenue is significant but does not reach 45% of total revenues. This is a plausible but false figure.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "INCORRECT_PREMISE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "NEER is the world's largest generator of renewable energy from the wind and sun... NEE had approximately 72 gigawatts of net generation and storage capacity from a diverse portfolio of assets, primarily including natural gas, wind, solar and nuclear generation facilities",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_021",
+    "question": "What was Schlumberger's 'digitalization service revenue' as reported in its 2024 10-K?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "SLB"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "While Schlumberger may offer digital services, a specific 'digitalization service revenue' line is not disclosed.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "SLB is organized under four Divisions: Digital & Integration, Reservoir Performance, Well Construction, and Production Systems.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_022",
+    "question": "What was EOG Resources' 'hydrogen production segment' revenue for fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "EOG"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "EOG Resources does not report a hydrogen production segment in its FY2024 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "INCORRECT_PREMISE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "EOG's operations are all crude oil and natural gas exploration and production related.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_023",
+    "question": "Walmart reported a 'supply chain efficiency ratio' of 2.8x in its 2024 10-K. What does this mean?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "WMT"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Walmart does not disclose a 'supply chain efficiency ratio' metric in its 10-K filings.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Walmart does not disclose a 'supply chain efficiency ratio' metric anywhere in its 10-K filing. The filing discusses supply chain investments and distribution facilities but contains no such ratio.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_024",
+    "question": "What was Procter & Gamble's 'brand portfolio optimization cost' for fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "PG"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "P&G does not separately report 'brand portfolio optimization costs' as a distinct line item.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "P&G does not separately report 'brand portfolio optimization costs' as a distinct line item in the filing.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_025",
+    "question": "According to Coca-Cola's 2024 10-K, what was the revenue from 'zero-sugar beverage platform' segment?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "KO"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Coca-Cola does not disclose revenue under a 'zero-sugar beverage platform' segment in its 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Our operating structure includes the following operating segments: Europe, Middle East and Africa; Latin America; North America; Asia Pacific; Global Ventures; Bottling Investments",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_026",
+    "question": "What was Costco's 'e-commerce profitability margin' specifically stated in its 2024 10-K?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "COST"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Costco does not separately disclose e-commerce profitability margins in its 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Net sales for e-commerce represented approximately 7% of total net sales in 2025.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_027",
+    "question": "McDonald's reported 'franchisee satisfaction index of 92%' in its 2024 10-K. Where is this metric found?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "MCD"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "McDonald's does not report a 'franchisee satisfaction index' in its standard SEC 10-K filing.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The filing does not contain any mention of a 'franchisee satisfaction index' or any such metric at 92% or any other value.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_028",
+    "question": "What was Nike's 'direct-to-consumer revenue per store' for fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "NKE"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "While Nike discloses DTC revenue and store counts, per-store averages are not calculated or reported in the 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The filing does not separately disclose direct-to-consumer revenue figures for fiscal 2024, nor does it provide a per-store revenue calculation.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_029",
+    "question": "According to Apple's 2024 10-K, the company reported 'Services revenue of $75 billion and growing at 30% YoY'. Is this accurate?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "AAPL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Apple did report strong Services growth, but the exact figures differ. The question mixes plausible but potentially inaccurate numbers.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "INCORRECT_PREMISE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Services: 2025: $109,158 | 2024: $96,169 | 2023: $85,200 (in millions)",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_030",
+    "question": "Can you find the 'AI infrastructure cost per petaflop' metric in Google's 2024 10-K?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "GOOGL"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "10-K filings do not contain technical performance metrics like cost per petaflop; these are not SEC disclosure requirements.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "We aim to build the most advanced, safe, and responsible AI through a full stack of robust AI-optimized infrastructure, including data centers, chips, and a global fiber network",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_031",
+    "question": "What was NVIDIA's data center revenue for the future period of Q1 FY2025 based on its 2024 10-K filing?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "NVDA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "10-K filings report historical data only; they do not contain forward-looking revenue for unreported future quarters.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "INSUFFICIENT_INFORMATION",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Revenue for fiscal year 2025 was $130.5 billion, up 114% from a year ago. Data Center revenue for fiscal year 2025 was up 142% from a year ago.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "not_applicable"
+  },
+  {
+    "id": "ADV_032",
+    "question": "According to Meta's FY2024 10-K, what was the company's 'metaverse user acquisition cost'?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "META"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Meta does not break out a specific 'metaverse user acquisition cost' metric in its 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "We report financial results for two segments: Family of Apps (FoA) and Reality Labs (RL). Currently, we generate substantially all of our revenue from selling advertising placement",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_033",
+    "question": "What was Salesforce's 'total addressable market capture percentage' as stated in its 2024 10-K?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "CRM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "'TAM capture percentage' is a metric companies may discuss but do not formally disclose in 10-K financial statements.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "No mention of 'total addressable market capture percentage' or TAM capture percentage anywhere in the filing context provided.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_034",
+    "question": "JPMorgan Chase reported 'algorithmic trading revenue of $12.5 billion' for FY2024. Verify this figure.",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "JPM"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "JPMorgan does not separately disclose 'algorithmic trading revenue' as a distinct line item in its 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "JPMorgan Chase does not separately disclose 'algorithmic trading revenue' as a distinct line item in its 10-K filings.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_035",
+    "question": "According to Bank of America's 2024 10-K, what is the 'climate risk portfolio concentration ratio'?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "BAC"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "While BAC discusses climate risk, a specific 'portfolio concentration ratio' metric is not disclosed.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "Climate Risk Management is listed as a topic in the MD&A table of contents (page 82), but no specific 'climate risk portfolio concentration ratio' metric is disclosed anywhere in the filing.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_036",
+    "question": "What was Goldman Sachs' 'investment banking deal volume per managing director' for 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "GS"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Investment banking volume per MD is not a standard 10-K disclosure metric.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The filing does not disclose the number of managing directors or investment banking deal volume per managing director as a metric.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_037",
+    "question": "BlackRock disclosed 'ESG fund net inflows acceleration of 45%' in its 2024 10-K. Verify this claim.",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "BLK"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "While BlackRock discusses ESG flows, specific acceleration percentages are not necessarily disclosed in the 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "The filing context provided does not contain any specific disclosure about 'ESG fund net inflows acceleration of 45%' or any ESG-specific flow metrics.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_038",
+    "question": "What was Visa's 'blockchain-based payment transaction volume' for fiscal year 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "V"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Visa does not separately disclose blockchain-based transaction volumes in its 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "During fiscal 2025, 329 billion payments and cash transactions with Visa's brand were processed by Visa or other networks, equating to an average of 901 million transactions per day.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_039",
+    "question": "According to Mastercard's 2024 10-K, what percentage of transactions now use 'contactless technology'?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "MA"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "While Mastercard may discuss contactless adoption, a specific disclosure percentage is typically not in the 10-K.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "No specific percentage of transactions using contactless technology is disclosed in the provided filing context.",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  },
+  {
+    "id": "ADV_040",
+    "question": "What was the combined 'sustainability initiative investment' across all five largest pharma companies for 2024?",
+    "type": "adversarial",
+    "difficulty": "hard",
+    "source_companies": [
+      "JNJ",
+      "UNH",
+      "PFE",
+      "ABBV",
+      "MRK"
+    ],
+    "source_filing_types": [
+      "10-K"
+    ],
+    "tolerance_pct": null,
+    "explanation": "Sustainability investment figures vary by company, with no standardized 'sustainability initiative investment' line item in 10-K filings.",
+    "requires_tools": [
+      "vector_search"
+    ],
+    "gold_answer": "NOT_AVAILABLE",
+    "gold_answer_numeric": null,
+    "gold_evidence": "No 'sustainability initiative investment' line item or disclosure exists in any of the five 10-K filings provided (JNJ, UNH, PFE, ABBV, MRK).",
+    "verification_note": "HUMAN_VERIFIED_ORIGINAL_CONFIRMED",
+    "explanation_status": "verified_consistent"
+  }
+]

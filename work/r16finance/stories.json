@@ -1,0 +1,134 @@
+[
+  {
+    "id": "f1",
+    "lane": "AI 与金融",
+    "date": "2026-10-30",
+    "title": "拿掉亚马逊，负数变正数",
+    "hook": "四家公司的账加起来，去掉一家，连正负号都变了。",
+    "body": "2026 年第三季度，把微软、Meta、谷歌母公司和亚马逊的经营现金流加起来，再减掉购建设备和物业花的现金，合计负 264.26 亿美元。拿掉亚马逊，剩下三家合计正 84.11 亿。可再拆开看，三家里也只有微软是正的。下回看到一句“科技巨头都怎样”，我想先看看那四行明细。",
+    "thought": "同一组财报，合计看资金缺口，拆开看压力落在谁身上。两种问题，得翻两次表。",
+    "caveat": "按自然季度统一口径。Meta 和 Alphabet 用九个月累计减半年累计。含非 AI 支出，无法据此判断各公司融资能力。",
+    "sources": [
+      {
+        "title": "亚马逊 2026 Q3 10-Q · 单季现金流",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+      },
+      {
+        "title": "微软 FY2027 Q1 10-Q · 单季现金流",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+      },
+      {
+        "title": "Meta 2026 Q3 10-Q · 九个月累计",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+      },
+      {
+        "title": "Meta 2026 Q2 10-Q · 半年累计",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm"
+      },
+      {
+        "title": "Alphabet 2026 Q3 10-Q · 九个月累计",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+      },
+      {
+        "title": "Alphabet 2026 Q2 10-Q · 半年累计",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm"
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "lane": "AI 与金融",
+    "date": "2026-12-14",
+    "title": "甲骨文的四舍五入，值四亿多",
+    "hook": "你会让 AI 把一个约数填进财务模型吗？",
+    "body": "甲骨文 2027 财年第二季度，经营现金流 64.07 亿美元，资本开支 308.25 亿。两项相减，自由现金流是负 244.18 亿。聊天时说“负 240 亿左右”，没什么毛病。可要是 AI 把这句话抄进表格，后面每一步都算到小数点后两位，最初丢掉的 4.18 亿，哪一步能算回来？",
+    "thought": "数字从原表变成一句话，很容易丢掉精度。再把那句话变回一张表，精度不会跟着回来。",
+    "caveat": "负 240 亿为示例约数。公告摘要为负 244 亿，精确到百万美元的附表为负 244.18 亿。舍入差异不代表漏报。",
+    "sources": [
+      {
+        "title": "甲骨文 FY2027 Q2 · Free Cash Flow 附表",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "lane": "AI 与金融",
+    "date": "2026-10-21",
+    "title": "Meta 的账，差在一笔租赁本金",
+    "hook": "同一张财报，两个人拿计算器，怎么差了快十亿美元？",
+    "body": "Meta 在 2026 年第三季度，经营现金流减去购建设备和物业的现金，还差 11.56 亿美元。翻到公告末尾，公司写的自由现金流却是负 21.20 亿。中间这 9.64 亿，是当季偿还的融资租赁本金。要是两家公司用着一样的机器，一家买，一家租，你会拿哪几行数字来比较？",
+    "thought": "买来的设备和租来的设备都能跑模型。比较两家公司的算力成本，要先弄明白它们怎么付钱。",
+    "caveat": "按公告单季直报值计算。与累计相减得到的经营现金流相差 100 万美元。融资租赁本金不等于全部租金，也不能归为 AI 专项。",
+    "sources": [
+      {
+        "title": "Meta 2026 Q3 · 自由现金流调节表",
+        "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+      },
+      {
+        "title": "Meta 2026 Q3 · 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+      },
+      {
+        "title": "Meta 2026 Q2 · 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm"
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "lane": "AI 与金融",
+    "date": "2026-10-29",
+    "title": "同一天结束的两本亚马逊账",
+    "hook": "这两列都写着九月三十号，能直接相减吗？",
+    "body": "亚马逊 2026 年第三季度，经营现金流减去现金购建支出，得出负 348.37 亿美元。公告里还有个负 423.57 亿。差了 75.2 亿，能说情况变差了吗？仔细看表头，后一个数往前算了整整十二个月，还加回了卖设备等回款。读财报时，最容易看漏的日期，恰好是起点。",
+    "thought": "看见两列数据都写着九月三十日，我会往上多看一行。起点差九个月，结论就可能走样。",
+    "caveat": "前者为单季经营现金流减购建总支出。后者为公司披露的滚动十二个月自由现金流，计入资产出售与激励回款。两者差额不表示趋势。",
+    "sources": [
+      {
+        "title": "亚马逊 2026 Q3 · 现金流量表及 TTM 调节脚注",
+        "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "lane": "AI 与金融",
+    "date": "2026-12-17",
+    "title": "美光的六成五，算的是什么",
+    "hook": "美光的收入，有六成多来自高带宽存储器？",
+    "body": "美光 2027 财年第一季度，云存储器和核心数据中心两个部门，收入合计 418.01 亿美元，占总收入约 65.7%。能把标题写成“高带宽存储器撑起六成五营收”吗？翻回年报，第二个部门还卖固态硬盘。一个部门能卖好几种东西。你看，除法没错，标题却能写错。",
+    "thought": "把公司按部门披露的收入换成某款产品的收入，只改了几个字，整道研究题就变了。",
+    "caveat": "65.7% 来自两个业务部门合计除以总收入，不能推出 AI 专项或高带宽存储器收入占比。",
+    "sources": [
+      {
+        "title": "美光 FY2027 Q1 · 分部收入与合并营收",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
+      },
+      {
+        "title": "美光 FY2026 年报 · 业务部门定义",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/R26.htm"
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "lane": "AI 与金融",
+    "date": "2026-11-17",
+    "title": "英伟达收入翻倍，我租卡也得涨价吗",
+    "hook": "我只想租一周显卡，为什么大家都给我看英伟达财报？",
+    "body": "截至 2026 年十月，英伟达这个财季的数据中心收入同比增长 110%。可我要租一张卡，还得问清型号、在哪个机房、哪天交付，租一周还是签三年。把这些条件写进同一封询价邮件，发给三家云厂商，拿回来的报价，可能比读十遍财报更接近我的问题。",
+    "thought": "好资料也会答非所问。看芯片商的收入能了解生意规模，想知道租卡成本，还得拿到同条件的报价。",
+    "caveat": "数据中心收入包含多类产品。询价为建议方法，未实测报价。单次询价只能比较当时条件，判断涨跌需要跨时间匹配样本。",
+    "sources": [
+      {
+        "title": "英伟达 FY2027 Q3 · 数据中心收入",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+      },
+      {
+        "title": "SemiAnalysis · 算力租约期限与融资安排",
+        "url": "https://newsletter.semianalysis.com/p/nvidia-gpu-debt-backstop-unleashes"
+      }
+    ]
+  }
+]

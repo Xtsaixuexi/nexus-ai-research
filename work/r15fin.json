@@ -1,0 +1,210 @@
+[
+  {
+    "id": "f01",
+    "title": "甲骨文自由现金流，热帖少写了多少",
+    "date": "2026-12-14",
+    "entity": "Oracle",
+    "topic": "财报取数",
+    "summary": "Fiscal.ai 将季度自由现金流写成负 240 亿美元。甲骨文公告摘要为负 244 亿，附表为负 244.18 亿。热帖与附表相差 4.18 亿美元，差异来自数字精度。",
+    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+    "locator": "公告末尾 FREE CASH FLOW 表，Fiscal 2027 的 Q2 列，按经营现金流、资本开支、自由现金流三行读取。",
+    "check": "6,407 − 30,825 = −24,418 百万美元。另表资本开支净现金支出为 25,493，融资调整后口径不能替换公式中的 30,825。下季用同一表核对上季列有无修订。",
+    "due": "2027-03-31",
+    "links": [
+      "2132593729819287687"
+    ],
+    "metrics": [
+      {
+        "name": "经营现金流",
+        "value": 6407,
+        "unit": "百万美元",
+        "period": "FY2027 Q2（截至 2026-11-30）"
+      },
+      {
+        "name": "资本开支",
+        "value": 30825,
+        "unit": "百万美元",
+        "period": "FY2027 Q2（截至 2026-11-30）"
+      },
+      {
+        "name": "自由现金流",
+        "value": -24418,
+        "unit": "百万美元",
+        "period": "FY2027 Q2（截至 2026-11-30）"
+      }
+    ]
+  },
+  {
+    "id": "f02",
+    "title": "美光的两项数据中心相关业务贡献多少收入",
+    "date": "2026-12-17",
+    "entity": "Micron",
+    "topic": "算力供应链",
+    "summary": "美光云存储器业务和核心数据中心业务合计收入 418.01 亿美元，约占公司当季营收 65.71%。这两项包含多种存储器产品，不能直接当成高带宽存储器收入。",
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+    "locator": "公告分部表 FQ1-27 列，取 Cloud Memory 和 Core Data Center 两个业务单元的 Revenue。分母取顶部 GAAP 表同季 Revenue。",
+    "check": "(20,909 + 20,892) ÷ 63,613 = 65.71%。下季先核查分部定义是否变化，再比较占比。上季对应数为 16,283、18,002 和 54,229。",
+    "due": "2027-04-15",
+    "links": [],
+    "metrics": [
+      {
+        "name": "云存储器业务收入",
+        "value": 20909,
+        "unit": "百万美元",
+        "period": "FY2027 Q1（截至 2026-12-03）"
+      },
+      {
+        "name": "核心数据中心业务收入",
+        "value": 20892,
+        "unit": "百万美元",
+        "period": "FY2027 Q1（截至 2026-12-03）"
+      },
+      {
+        "name": "公司总收入",
+        "value": 63613,
+        "unit": "百万美元",
+        "period": "FY2027 Q1（截至 2026-12-03）"
+      }
+    ]
+  },
+  {
+    "id": "f03",
+    "title": "芯片销售增长和算力租金回落能同时出现吗",
+    "date": "2026-11-17",
+    "entity": "NVIDIA",
+    "topic": "算力租赁",
+    "summary": "英伟达本季数据中心收入同比增长 110%，约占总营收 92.9%。财季在 10 月结束，SemiAnalysis 讨论的是 11 月部分 GPU 的合约租价。两项观察的时间、产品范围和交易环节均不同。",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+    "locator": "公告开头两条业绩摘要，Revenue 与 Data Center revenue，均按公告十亿美元精度换算。财季截止日见正文首段。",
+    "check": "107.6 ÷ 115.8 ≈ 92.9%。下一季仍应把厂商收入与租价分列。租价只比较同型号、交付月、租期、集群规模和互联要求的报价，无可比样本就保留未知。",
+    "due": "2027-03-15",
+    "links": [
+      "2128883383258239007",
+      "2129238004443009475"
+    ],
+    "metrics": [
+      {
+        "name": "数据中心收入（约）",
+        "value": 107600,
+        "unit": "百万美元",
+        "period": "FY2027 Q3（截至 2026-10-25）"
+      },
+      {
+        "name": "公司总收入（约）",
+        "value": 115800,
+        "unit": "百万美元",
+        "period": "FY2027 Q3（截至 2026-10-25）"
+      },
+      {
+        "name": "数据中心收入同比增幅",
+        "value": 110,
+        "unit": "%",
+        "period": "FY2027 Q3（截至 2026-10-25）"
+      }
+    ]
+  },
+  {
+    "id": "f04",
+    "title": "亚马逊的两笔负现金流为何差了 75 亿多",
+    "date": "2026-10-29",
+    "entity": "Amazon",
+    "topic": "现金流口径",
+    "summary": "四家公司表的单季经营现金流减现金购建支出为负 348.37 亿美元。亚马逊公告的负 423.57 亿覆盖过去十二个月，还把资产出售及激励回款计入。两者相差 75.20 亿，不能解读成单季恶化。",
+    "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+    "locator": "现金流量表 2026 年三个月与十二个月两列。再看 Cash Flows and Shares 中的 TTM 三行及脚注 1。",
+    "check": "单季用 42,422 − 77,259 = −34,837。滚动十二个月用 168,300 − (215,192 − 4,535) = −42,357，单位均为百万美元。年报发布后按同一期间及净购建口径复算。",
+    "due": "2027-02-28",
+    "links": [],
+    "metrics": [
+      {
+        "name": "经营现金流",
+        "value": 168300,
+        "unit": "百万美元",
+        "period": "截至 2026-09-30 的十二个月"
+      },
+      {
+        "name": "购建设备及物业支出",
+        "value": 215192,
+        "unit": "百万美元",
+        "period": "截至 2026-09-30 的十二个月"
+      },
+      {
+        "name": "资产出售及激励回款",
+        "value": 4535,
+        "unit": "百万美元",
+        "period": "截至 2026-09-30 的十二个月"
+      }
+    ]
+  },
+  {
+    "id": "f05",
+    "title": "微软现金购建支出占收入的比例增加了多少",
+    "date": "2026-10-28",
+    "entity": "Microsoft",
+    "topic": "资本开支",
+    "summary": "微软同季现金购建支出占收入约 42.66%，上年同期为 24.97%，提高约 17.69 个百分点。公司整体支出覆盖多种用途，无法单独归因于人工智能。",
+    "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+    "locator": "损益表 Total revenue 和现金流量表 Net cash from operations、Additions to property and equipment。使用截至 9 月 30 日三个月的 2026 与 2025 列，支出取绝对值。",
+    "check": "39,367 ÷ 92,279 对比 19,394 ÷ 77,673。58,000 − 39,367 = 18,633 百万美元，与四家公司表自然季度 2026Q3 对齐。下次复核排除新签非现金融资租赁。",
+    "due": "2027-02-15",
+    "links": [
+      "2130824663706275888"
+    ],
+    "metrics": [
+      {
+        "name": "公司总收入",
+        "value": 92279,
+        "unit": "百万美元",
+        "period": "FY2027 Q1（截至 2026-09-30）"
+      },
+      {
+        "name": "现金购建支出",
+        "value": 39367,
+        "unit": "百万美元",
+        "period": "FY2027 Q1（截至 2026-09-30）"
+      },
+      {
+        "name": "经营现金流",
+        "value": 58000,
+        "unit": "百万美元",
+        "period": "FY2027 Q1（截至 2026-09-30）"
+      }
+    ]
+  },
+  {
+    "id": "f06",
+    "title": "Meta 的自由现金流还扣了哪笔钱",
+    "date": "2026-10-21",
+    "entity": "Meta",
+    "topic": "现金流口径",
+    "summary": "公告单季经营现金流减购建支出为负 11.56 亿美元，再减融资租赁本金 9.64 亿，得到公司披露的自由现金流负 21.20 亿美元。单季现金流不能判断能否融资。",
+    "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+    "locator": "公告末尾 Reconciliation of GAAP to Non-GAAP Results 的自由现金流调节表，读 2026 年第三季度三个月列。另参照本地财报取数明细中 META 的两条 2026Q3 经营现金流记录。",
+    "check": "公告用 32,786 − 33,942 − 964 = −2,120 百万美元。本地表用累计数 96,873 − 64,088 = 32,785，较公告单季少 1，且未扣租赁本金，结果为 −1,157。下期继续保留两种口径。",
+    "due": "2027-02-15",
+    "links": [
+      "2130942529243926816",
+      "2133647353638977875"
+    ],
+    "metrics": [
+      {
+        "name": "经营现金流（直报）",
+        "value": 32786,
+        "unit": "百万美元",
+        "period": "2026 Q3（截至 2026-09-30）"
+      },
+      {
+        "name": "现金购建支出",
+        "value": 33942,
+        "unit": "百万美元",
+        "period": "2026 Q3（截至 2026-09-30）"
+      },
+      {
+        "name": "融资租赁本金支付",
+        "value": 964,
+        "unit": "百万美元",
+        "period": "2026 Q3（截至 2026-09-30）"
+      }
+    ]
+  }
+]

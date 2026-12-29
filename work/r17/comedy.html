@@ -1,0 +1,99 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>下班版 · 再想一步</title><style>
+*{box-sizing:border-box}body{--ink:#191919;--dim:#696860;--line:#dfdfd8;--ora:#bc410e;--paper:#fff; margin:0;background:#f6f5f1;color:var(--ink);font:15px/1.65 "Microsoft YaHei",sans-serif}button,input,a{font:inherit;color:inherit}a{text-decoration:none}button,a.btn{cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:9px;display:inline-flex;align-items:center;justify-content:center;padding:7px 13px;font-size:13px;transition:background .15s}button:hover,a.btn:hover{background:#ffe4cf;color:#883307}a:hover{color:var(--ora)}button.on,.primary{color:white;background:#1e1e1e;border-color:#1e1e1e}button:focus-visible,a:focus-visible{outline:3px solid #ff9d53}h1,h2,p{margin:0}header{background:var(--paper);border-bottom:1px solid var(--line)}.wrap{width:min(1480px,95%);margin:auto}.bar,nav,.row,.spread,.author,.tagline{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.bar,.spread{justify-content:space-between}.bar{padding:16px 0}.brand{font-size:20px;display:flex;align-items:center;gap:10px;font-weight:750}.brand span{color:var(--ora);font-size:14px;border-left:1px solid var(--line);padding-left:12px;margin-left:3px}.cat{width:40px;height:40px;border-radius:50%;background:#ff8952;display:block}nav{font-size:13px;color:#55534c;gap:22px}small,.muted{color:var(--dim);font-size:13px}#tabs{gap:6px;margin:20px 0}#tabs button{border-radius:100px;padding:7px 16px;font-weight:600}#tabs .src{margin-left:auto;border:1px solid #bd845e;color:#8d330e}#tabs .src.on{color:white;border-color:#9e401a;background:#9e401a}.grid{display:grid;grid-template-columns: minmax(238px,22%) minmax(360px,1fr) minmax(285px,26%);gap:18px;align-items:start}.box{border:1px solid var(--line);border-radius:16px;background:white;padding:20px;min-width:0;overflow-wrap:anywhere}.left,.right{position:sticky;top:14px}.left{padding:18px 12px 12px}.left>.spread{margin:0 6px}input{background:#faf9f5;border:1px solid var(--line);border-radius:8px;width:100%;padding:7px 12px;font-size:14px;color:#222}input[type=search]{margin:13px 0 10px}#list{max-height:calc(100vh - 288px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#ccc9bf transparent}.item{width:100%;display:block;text-align:left;padding:12px;border:1px solid transparent;border-bottom-color:#f0efeb;background:transparent}.item.active{background:#fff0e4;border-color:#ffcfac}.item.active small,.item.active b,.accent{color:var(--ora)}.item b{display:block;line-height:1.5;font-size:15px;margin-top:3px}.item small{font-size:12px}#main{padding:28px 32px}.top{font:700 13px/1.7 "Microsoft YaHei";color:var(--ora);letter-spacing:1.2px}h1{font-size:clamp(22px,2vw,30px);letter-spacing:-.5px;margin-top:6px}h2{font-size:17px}#short{display:block;font-size:clamp(18px,1.56vw,24px);padding:22px 0;white-space:pre-line;line-height:1.72;letter-spacing:.2px}#short strong{display:block;margin-top:20px;color:#a83606;font-weight:bold;font-size:1.14em;line-height:1.56}.turn{border-top:1px solid var(--line);padding-top:21px;margin-top:23px}.beats{margin-top:13px}.beat{display:grid;grid-template-columns:50px 1fr;gap:3px;margin-top:10px;font-size:16px;line-height:1.78}.beat span{margin-top:5px;font:13px/1.6 Consolas;color:var(--dim)}.beat:last-child{font-weight:700}.beat:last-child span{color:var(--ora)}.hint{padding:12px 16px;font-size:14px;background:#f6f5ef;border-radius:10px;margin-top:16px}.hint b{color:#8b451f}details{margin-top:18px}summary{cursor:pointer;color:#5e5a52;font-size:14px}details p{padding:9px 0}details a{font-size:13px;display:block;color:#984515;padding-top:6px}canvas{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #d8d7d3;margin:10px auto 14px}.right .row{gap:5px;flex-wrap:nowrap}.right button,.right a.btn{padding:6px 9px;flex:1;white-space:nowrap}.right p{margin:9px 0 5px}.author{display:grid;grid-template-columns:auto 1fr;margin:10px 0}.right input{padding:5px 10px}#toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);border-radius:16px;color:white;background:#171717;padding:12px 22px;box-shadow:0 6px 20px #18181828;z-index:5}footer{padding:26px 0 35px;text-align:center;font-size:13px;color:var(--dim)}.refs{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.refs .box{padding:26px}.refs h2{font-size:21px}.refs p{margin:14px 0}.quote{border-left:3px solid #ee6e29;padding-left:18px}.quote p{font-size:19px;font-weight:700;margin:10px 0 6px}.quote em{font:16px/1.4 Georgia;color:#53606b}.refs .hint p{font-size:17px;font-weight:600;margin:8px 0}.refs .hint{padding:16px 18px}.refs>.spread{grid-column:1/-1} [hidden]{display:none!important}
+@media(max-width:1130px){.grid{grid-template-columns:223px minmax(0,1fr) 258px;gap:12px}.right{padding:12px}#main{padding:20px}.wrap{width:96%}nav{gap:12px}.right button,.right a.btn{padding:6px 4px}.right h2{font-size:15px}.beat{grid-template-columns:42px 1fr}}
+@media(max-width:950px){.grid{grid-template-columns:1fr minmax(245px,32%)}.left{grid-column:1/-1;position:static;padding:11px 12px;display:grid;grid-template-columns:1fr 48%;align-items:center}.left>.spread{justify-content:start;gap:13px}input[type=search]{margin:0}#list{display:flex;overflow:auto;margin-top:9px;gap:4px;grid-column:1/-1;max-height:none}.item{min-width:184px;padding:7px 10px;border:1px solid var(--line)}.item b{font-size:13px;line-height:1.4}.item small{font-size:11px}#tabs .src{margin:0}#tabs{margin:12px 0}#tabs button{padding:5px 11px}.right{top:9px}.refs{grid-template-columns:1fr}.bar{padding:12px 0;gap:4px}}
+@media(max-width:670px){.wrap{width:94%}.grid{grid-template-columns:100%}.right{padding:17px}.brand{font-size:19px}nav{font-size:12px;gap:10px}#tabs{gap:5px}#tabs button{padding:5px 9px;font-size:12px}.left h2{font-size:15px}#main{padding:19px 16px}#short{font-size:18px;line-height:1.7}.beat{font-size:15px}nav a:nth-child(3){display:none}.top{font-size:12px;letter-spacing:0}.box{border-radius:13px}.refs .box{padding:19px}button,a.btn{padding:6px 9px}.beat{grid-template-columns:37px 1fr}.buttonrow{gap:6px}.item{min-width:161px}.refs{gap:12px}}
+</style>
+<header><div class="wrap bar"><div class="brand"><svg class="cat" viewBox="0 0 60 60" aria-hidden="true"><path fill="#151515" d="M8 35L11 11 24 20 Q30 18 36 20 L49 11 52 35 C56 58 4 58 8 35"/><g fill="ivory"><circle cx="22" cy="33" r="6"/><circle cx="38" cy="33" r="6"/></g><circle cx="24" cy="32" r="3"/><circle cx="40" cy="32" r="3"/></svg>再想一步<span>下班版</span></div><nav><a href="短帖速选.txt">短帖速选</a><a href="48条短帖与口播.md">整本台词</a><a href="原话与仿写.md">原话出处</a><a class="back" href="../热点选题台.html">返回研究版 ↗</a></nav></div></header>
+<div class="wrap"><div id="tabs" class="row"></div>
+<section class="grid" id="desk"><div class="box left"><div class="spread"><h2>挑段子</h2><small id="amount"></small></div><input type="search" id="search" placeholder="搜香菜、相亲、导师…" aria-label="搜索短帖和口播"><div id="list"></div></div>
+<main id="main" class="box"></main>
+<div class="right box"><div class="spread"><h2>发图预览</h2><small>1080 × 1440</small></div><canvas id="canvas" width="1080" height="1440" role="img" aria-label="短帖排版预览"></canvas><div class="row" id="page"></div><p class="muted">配色</p><div class="row" id="style"></div><div class="author"><label class="muted" for="name">署名</label><input id="name" value="再想一步" maxlength="14" placeholder="留空不署名"></div><div class="row"><button class="primary" id="png">保存这张图</button><button id="both">两页分开存</button></div></div>
+</section>
+<section class="refs" id="refs" hidden></section><footer id="note"></footer></div>
+<div id="toast" role="status" hidden></div><script>
+'use strict'
+const A=@@DATA@@,Q=@@QUOTES@@,portable=@@PORTABLE@@
+const $=s=>document.querySelector(s),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const canvas=$('#canvas'),ctx=canvas.getContext('2d',{alpha:false})
+const palette=[['#fff','#141719','#59646e','#f67639','#bc390b','#e5e7ea'],['#15181d','#faf8f1','#a8afb6','#ff9562','#ff9b72','#383e46'],['#fff5d9','#211b16','#73604c','#ff8548','#ac3513','#e9d9b1']]
+function avatar(x,y,size,look,ink='#141719',paper='#fffdf7'){
+ let c=ctx;c.save();c.translate(x,y);c.scale(size/60,size/60)
+ c.fillStyle=ink;c.fill(new Path2D('M8 35L11 11 24 20 Q30 18 36 20 L49 11 52 35 C56 58 4 58 8 35'))
+ for(let i of [22,38]){
+ c.fillStyle=paper;c.beginPath();c.arc(i,33,6,0,7);c.fill()
+ c.fillStyle=ink;c.beginPath();c.arc(i+[-2,2,0][look%3],look%3===2?31:32,3,0,7);c.fill()}
+ c.restore()
+}
+function font(sz,wt=400){ctx.font=wt+' '+sz+'px "Microsoft YaHei",sans-serif'}
+function measure(t){return ctx.measureText(t).width}
+function wrapParagraph(para,w){
+ let a=Array.from(para.trim()),n=a.length,dp=Array(n+1).fill(Infinity),ix=[];dp[n]=0
+ for(let i=n-1;i>=0;i--){
+  for(let j=i+1;j<=n;j++){
+   let t=a.slice(i,j).join('').trim();if(!t)continue
+   let m=measure(t);if(m>w+1)break
+   if(j<n&&(/\d[.:]\d/.test(a.slice(j-1,j+2).join(""))||/\d[.:]\d/.test(a.slice(j-2,j+1).join(""))||/[，。？！、；：）”’」』…％%.,?!》]/.test(a[j])||/[「‘《（“『]/.test(a[j-1])||(/[A-Za-z0-9]/.test(a[j-1])&&/[A-Za-z0-9]/.test(a[j]))))continue
+   let loss=(w-m)**2*(j===n?.68:1)+dp[j]+(j<n&&!/[，。！？、…：」” ]$/.test(t)?w*w*.19:0)
+   if(j<n&&/两人|一般|手指|老板|声「|周岁|两袋|口袋|那个|最后|一个|我的|儿子|前任|练习|今年|明年|去年|信息|客户|那声|家里|摁住|桌子|代聊|问我|三年|时候|这周|再说|两个|个人|翻回|毛病|周会|研究|项目|教授|正常|那个|草皮|但是|原型|今年|老吴|笔记|五环|三百|压线|三千|识别|门禁|上班|精装|厘米|额度|学者|试试|我们|本来|现在|时候|代码|出来|这里|电脑|工资|一头|今天|那个|老师|第[一二三]/.test(a[j-1]+a[j]))loss+=w*w*.6
+   if(j===n&&m<w*.26&&i>0)loss+=w*w
+   if(loss<dp[i]){dp[i]=loss;ix[i]=j}
+  }
+ }
+ let r=[];for(let i=0;i<n;){let j=ix[i]||i+1;r.push(a.slice(i,j).join('').trim());i=j}
+ return r
+}
+const manual={
+'像两个人钻进被套里找被角。':'像两个人钻进被套里\n找被角。',
+'我把自己的招聘信息打了码，':'我把自己的招聘信息\n打了码，',
+'它在里面小声练习「滚」。':'它在里面小声练习\n「滚」。',
+'跟小时候的压岁钱一模一样。':'跟小时候的压岁钱\n一模一样。',
+'花了三年，把几万份资料做成了能用人话搜的知识库。':'花了三年，把几万份资料\n做成了能用人话搜的知识库。',
+'第一次搜「毕业论文」，排第一的是我三年前的备忘录。':'第一次搜「毕业论文」，\n排第一的是我\n三年前的备忘录。',
+'我读博第一年，导师儿子拿着高考志愿表问我，哪个专业好找工作。':'我读博第一年，导师儿子\n拿着高考志愿表问我，\n哪个专业好找工作。',
+'我妈低头翻了翻家里的账本。':'我妈低头翻了翻\n家里的账本。',
+'这种零头你们一般怎么处理？':'这种零头，|你们一般怎么处理？'.replace('，|','\n'),
+'回来预测他们家明年要办周岁宴。':'回来预测他们家\n明年要办周岁宴。',
+'前两小时放在「我的待办」。':'前两小时放在\n「我的待办」。',
+'我跟点外卖的 AI 说了半年，别放香菜。':'我跟点外卖的 AI 说了半年，\n别放香菜。',
+'「现在知道我为啥不生二胎了吧？」':'「现在知道我为啥\n不生二胎了吧？」',
+'还回答了最后一个问题？」':'还回答了\n最后一个问题？」',
+'我和相亲对象都让 AI 代聊，感觉像两家大人给孩子订了娃娃亲。':'我和相亲对象都让 AI 代聊，\n感觉像两家大人\n给孩子订了娃娃亲。',
+'别人拍「我跟老板拍桌子了」，我连看三遍。':'别人拍「我跟老板拍桌子了」，\n我连看三遍。',
+'合伙人问，代码是 AI 写的，测试是 AI 跑的，文档也是 AI 出的。':'合伙人问，代码是 AI 写的，\n测试是 AI 跑的，\n文档也是 AI 出的。'
+}
+function rows(t,size,wt){font(size,wt);t=t.split('\n').map(x=>manual[x]||x).join('\n');return t?t.split('\n').flatMap(x=>wrapParagraph(x,910)):[]}
+function draw(v,theme=0,page=0,name='再想一步',alt=false){
+ let c=ctx,[paper,ink,dim,accent,bold,line]=palette[theme],r=alt&&v.remix?v.remix:v
+ c.textBaseline='alphabetic';c.textAlign='left';c.fillStyle=paper;c.fillRect(0,0,1080,1440)
+ function txt(s,x,y,sz,clr=ink,wt=400){font(sz,wt);c.fillStyle=clr;c.fillText(s,x,y)}
+ function rule(y){c.fillStyle=line;c.fillRect(80,y,920,2)}
+ function dot(x,y,r,col){c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,7);c.fill()}
+ dot(145,154,65,accent);avatar(80,89,130,Number(v.no)+page)
+ let n=name.trim()||'原创短帖',size=49;font(size,700);while(measure(n)>620)font(--size,700)
+ txt(n,241,145,size,ink,700);txt((name.trim()?'原创段子':'情景喜剧')+'   ·   '+v.lane,242,199,34,dim)
+ for(let i=0;i<3;i++)dot(932+i*25,145,6,dim)
+ rule(270);let f=page===0?74:page===1?84:89,a,b,g,lh,ph,h,k
+ for(;f>35;f--){
+  k=page===2?f+10:f+6;lh=Math.round(f*1.52);ph=Math.round(k*1.47)
+  a=rows(page===2?'':r.setup,f,400);b=rows(page===1?'':r.punch,k,700)
+  g=page?0:Math.round(f*1.12);h=a.length*lh+b.length*ph+g
+  if(h<=901 && (!page || page!==2 || f<=71 || b.length<=r.punch.split("\n").length))break
+ }
+ let y=298+(914-h)*(page===2?.46:.42),start=y,over=false,textLines=[]
+ function put(lines,fontSize,dy,weight,clr){
+  for(let s of lines){
+   txt(s,80,y+fontSize*1.1,fontSize,clr,weight)
+   let m=measure(s);if(m>917||y+fontSize*1.25>1236)over=true
+   textLines.push(s);y+=dy
+  }
+ }
+ put(a,f,lh,400,ink);y+=g;put(b,k,ph,700,bold)
+ rule(1251)
+ txt(page?'0'+page+'  /  02':'No. '+v.no,80,1347,37,dim,700)
+ if(page===1)txt('往左划  →',814,1347,37,dim)
+ else{c.save();c.beginPath();c.rect(798,1260,265,180);c.clip();avatar(799,1257,215,0,theme===1?'#e6e9ec':'#171a1c',theme===1?'#15181d':'#fff');c.restore()}
+ return {over,f,h:Math.round(h),start:Math.round(start),lines:textLines}
+}
+

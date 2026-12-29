@@ -1,0 +1,459 @@
+{
+ "names": {
+  "anima": "Anima Anandkumar",
+  "ness": "Robert Osazuwa Ness",
+  "ashley": "Ashley Llorens",
+  "samalt": "Sam Altman",
+  "ilya": "Ilya Sutskever",
+  "yangxuan": "杨轩",
+  "dengyi": "邓咏仪",
+  "wangyt": "王与桐",
+  "wxchuan": "王小川",
+  "luisa": "Luisa Rodriguez",
+  "tomdav": "Tom Davidson",
+  "jerryliu": "Jerry Liu",
+  "bansal": "Mohit Bansal",
+  "dario": "Dario Amodei",
+  "zhouxy": "周鑫雨",
+  "zhangpeng": "张鹏",
+  "alessio": "Alessio Fanelli",
+  "chase": "Harrison Chase",
+  "shane": "Shane Legg",
+  "craig": "Craig Smith",
+  "kearns": "Michael Kearns"
+ },
+ "entries": [
+  {
+   "id": "y23kearns",
+   "date": "2023-12-21",
+   "show": "TWIML",
+   "hosts": [
+    "samc"
+   ],
+   "guests": [
+    "kearns"
+   ],
+   "topic": "推理与评估",
+   "q": "产品披露的模型指标能否解释实际使用中的错误？",
+   "what": "Kearns 从学术和企业实践出发，讨论服务说明中的指标、模型幻觉、人工反馈和语言模型基准。",
+   "ask": "选两份公开服务说明，先写下可以从披露指标判断的故障类别，再拿一批已知错例检查覆盖率。",
+   "cue": "第 662 期 · 节目说明检索 service card metrics",
+   "url": "https://twimlai.com/podcast/twimlai/responsible-ai-in-the-generative-era/",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23yann",
+   "date": "2023-11-02",
+   "show": "Eye on AI",
+   "hosts": [
+    "craig"
+   ],
+   "guests": [
+    "yann"
+   ],
+   "topic": "世界模型",
+   "q": "预测世界下一步时，哪些视觉细节可以忽略？",
+   "what": "LeCun 与 Craig Smith 讨论用世界模型预测未来状态以辅助决策、视频与文字处理的差异，以及 JEPA 面临的学习问题。",
+   "ask": "在二维小环境中分别改变背景纹理和障碍位置，观察状态预测的变化能否区分无关扰动和会改变路线的因素。",
+   "cue": "第 150 期 · 02:42 世界模型 · 08:06 视频与文本 · 33:33 JEPA",
+   "url": "https://podcasts.apple.com/us/podcast/150-yann-lecun-on-world-models-ai-threats-and-open-sourcing/id1438378439?i=1000633470932",
+   "alt": "https://www.youtube.com/watch?v=vjrU4MWjd6Y&t=2013s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23legg",
+   "date": "2023-10-26",
+   "show": "Dwarkesh Podcast",
+   "hosts": [
+    "dwark"
+   ],
+   "guests": [
+    "shane"
+   ],
+   "topic": "智能体",
+   "q": "上下文窗口变长，能说明模型记住了亲历事件吗？",
+   "what": "Legg 在讨论如何衡量通用能力时，指出传统语言测试可能漏掉连续视频理解与情景记忆，也区分工作记忆和情景记忆。",
+   "ask": "对同一条虚构经历分别保留完整对话、仅保留摘要、切换到新会话并提供外部记忆，比较事件顺序错误。",
+   "cue": "开场 Measuring AGI · 逐字稿检索 episodic memory",
+   "url": "https://www.dwarkesh.com/p/shane-legg",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23rag",
+   "date": "2023-10-05",
+   "show": "Latent Space",
+   "hosts": [
+    "swyx",
+    "alessio"
+   ],
+   "guests": [
+    "jerryliu"
+   ],
+   "topic": "推理与评估",
+   "q": "怎样给检索增强系统构造能定位问题的评测集？",
+   "what": "Jerry Liu 与两位主持人讨论分别评估检索增强系统的不同环节、构建检索测试集，以及智能体循环增加的评价难度。",
+   "ask": "为每个问题标注最小支持段落，改变分块长度，比较前五条命中、回答准确率和引文支持率是否同时改善。",
+   "cue": "40:16 分组件评估 · 46:02 检索基准 · 1:03:24 智能体循环 · 视频于 10 月 12 日另发",
+   "url": "https://www.latent.space/p/llamaindex",
+   "alt": "https://www.youtube.com/watch?v=ZJM-MfUijkU",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23chase",
+   "date": "2023-09-06",
+   "show": "Latent Space",
+   "hosts": [
+    "swyx",
+    "alessio"
+   ],
+   "guests": [
+    "chase"
+   ],
+   "topic": "智能体",
+   "q": "智能体回答错误时，哪一步应该先修？",
+   "what": "Chase 讨论固定调用链和智能体的区别，介绍自定义评估器，并把检索失误和生成失误分开排查。",
+   "ask": "抽取二十次错误回答，保留原始问题并替换成正确文档。统计被修正的比例，再核对原始检索日志。",
+   "cue": "24:09 调用链与智能体 · 30:50 评估器 · 33:19 检索与生成",
+   "url": "https://latent.space/p/langchain/",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23zhang",
+   "date": "2023-09-05",
+   "show": "36氪",
+   "hosts": [
+    "yangxuan",
+    "zhouxy"
+   ],
+   "guests": [
+    "zhangpeng"
+   ],
+   "topic": "模型成本",
+   "q": "通用底座加少量行业数据，能否在客户预算内交付？",
+   "what": "张鹏谈到通用模型的行业适配、按客户预算提供 API 服务，以及面向个人用户的产品如何获得反馈。",
+   "ask": "对同一批行业问答比较通用模型、带示例提示和已有专用模型。将标注、人工复核及失败重试折算到每个通过的答案。",
+   "cue": "署名专访 · 通用大模型，做行业生意一节 · 检索 Model Instance",
+   "url": "https://www.36kr.com/p/2417368812643329",
+   "alt": "",
+   "kind": "文字专访"
+  },
+  {
+   "id": "y23dario",
+   "date": "2023-08-08",
+   "show": "Dwarkesh Podcast",
+   "hosts": [
+    "dwark"
+   ],
+   "guests": [
+    "dario"
+   ],
+   "topic": "工作与产业",
+   "q": "做对高价值任务、提高普遍生产率和接手研究是一条线吗？",
+   "what": "Amodei 区分部分经济任务领先、达到一般人的生产率和接手研究等门槛，强调这些问题的答案可能不同。",
+   "ask": "固定一组公开任务，分别用答题通过率、人工复核时间和能独立交付的比例排序，检查模型名次是否对调。",
+   "cue": "22:58 经济用途 · 逐字稿检索 economic productivity",
+   "url": "https://www.dwarkesh.com/p/dario-amodei",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23bansal",
+   "date": "2023-07-03",
+   "show": "TWIML",
+   "hosts": [
+    "samc"
+   ],
+   "guests": [
+    "bansal"
+   ],
+   "topic": "推理与评估",
+   "q": "多模态模型答对时，依据是图像还是问题里的暗示？",
+   "what": "Bansal 介绍统一视觉和语言任务的模型，讨论生成式评测的偏差与伪相关，以及 VL-T5 和 UDOP 等方法。",
+   "ask": "固定问题，轮换原图、无关图和空图。比较不同提问模板下答对率下降多少，并统计无需看图就能答对的题。",
+   "cue": "第 636 期 · 节目介绍检索 spurious correlations",
+   "url": "https://twimlai.com/podcast/twimlai/unifying-vision-and-language-models",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23mark",
+   "date": "2023-06-08",
+   "show": "Lex Fridman",
+   "hosts": [
+    "lex"
+   ],
+   "guests": [
+    "mark"
+   ],
+   "topic": "工作与产业",
+   "q": "如何核对 Meta 当年谈及的开放模型路线？",
+   "what": "Zuckerberg 与 Fridman 谈模型开放、后续模型发布和 Meta 的产品方向，后段还涉及裁员与招聘。",
+   "ask": "按时间列出后续模型发布，逐次记录能否取得权重、商用限制和实际接入的产品，区分计划与交付。",
+   "cue": "第 383 期 · 23:01 开放模型 · 35:32 下一次发布 · 47:48 产品方向",
+   "url": "https://lexfridman.com/mark-zuckerberg-2/",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23liu",
+   "date": "2023-05-08",
+   "show": "TWIML",
+   "hosts": [
+    "samc"
+   ],
+   "guests": [
+    "jerryliu"
+   ],
+   "topic": "智能体",
+   "q": "给助手接入私有资料，什么时候要同时用摘要和检索？",
+   "what": "Jerry Liu 介绍 LlamaIndex 如何接入外部数据，谈到结合文档摘要与语义搜索、利用数据节点关系回答复杂问题。",
+   "ask": "用公开文档模拟知识库，分别准备单段事实题和跨文档归纳题。对比只检索、只用摘要与混合方案的命中率和调用次数。",
+   "cue": "第 628 期 · 节目介绍检索 summarization",
+   "url": "https://twimlai.com/podcast/twimlai/ai-agents-and-data-integration-with-gpt-and-llama",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23tom",
+   "date": "2023-05-05",
+   "show": "80,000 Hours",
+   "hosts": [
+    "luisa"
+   ],
+   "guests": [
+    "tomdav"
+   ],
+   "topic": "自动科研",
+   "q": "研究想法大幅增加之后，实验排队会抵消多少收益？",
+   "what": "Rodriguez 追问物理试验的耗时。Davidson 讨论实验资源受限时，自动研究者能否优化排程并提高单次试验的信息量。",
+   "ask": "固定实验台数量和试验时长，模拟提高提案生成速度和调整排程两种干预，比较每周完成验证的数量。",
+   "cue": "第 150 期 · 33:17 研究限制 · Rodriguez 为本期访谈者，Wiblin 作开场介绍 · 视频晚于原节目",
+   "url": "https://80000hours.org/podcast/episodes/tom-davidson-how-quickly-ai-could-transform-the-world/",
+   "alt": "https://www.youtube.com/watch?v=oTT8U3XR1Nw",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23wang",
+   "date": "2023-04-12",
+   "show": "36氪",
+   "hosts": [
+    "yangxuan",
+    "dengyi",
+    "wangyt"
+   ],
+   "guests": [
+    "wxchuan"
+   ],
+   "topic": "智能体",
+   "q": "搜索团队转做大模型，检索能力究竟能补上哪类错误？",
+   "what": "王小川介绍当时的搜索增强计划，也讨论语言团队、数据经验与算力组织如何影响创业。计划的实现情况需要另查。",
+   "ask": "选有原文可核验的问题，对照关闭检索、检索首条和提供正确证据三种设置，分别统计答错和引用错误。",
+   "cue": "署名专访 · 查找搜索增强、基础能力",
+   "url": "https://www.36kr.com/p/2211146831868547",
+   "alt": "",
+   "kind": "文字专访"
+  },
+  {
+   "id": "y23ilya",
+   "date": "2023-03-27",
+   "show": "Dwarkesh Podcast",
+   "hosts": [
+    "dwark"
+   ],
+   "guests": [
+    "ilya"
+   ],
+   "topic": "世界模型",
+   "q": "预测下一个词元能否学到生成文字的过程？",
+   "what": "Patel 追问预测文本是否只能模仿人。Sutskever 提出，预测做得足够好可能需要理解文字背后的现实，并能外推未见过的特征组合。",
+   "ask": "给出同一套虚构世界的事件轨迹，保持语言模板相似，只改变行动规则。比较续写流畅度和下一状态正确率。",
+   "cue": "逐字稿检索 underlying reality · 05:57 之后的生成模型讨论",
+   "url": "https://www.dwarkesh.com/p/ilya-sutskever",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23sam",
+   "date": "2023-03-25",
+   "show": "Lex Fridman",
+   "hosts": [
+    "lex"
+   ],
+   "guests": [
+    "samalt"
+   ],
+   "topic": "工作与产业",
+   "q": "模型规模、产品用途和新人选择应怎样放在一起看？",
+   "what": "Fridman 与 Altman 在 GPT-4 发布后谈网络规模、后续应用和给年轻人的建议。",
+   "ask": "选一个当年讨论的应用，比较随后一年招聘启事里的任务和工具要求，控制岗位与资历层级。",
+   "cue": "第 367 期 · 47:47 模型规模 · 2:18:07 应用 · 2:21:59 青年建议",
+   "url": "https://lexfridman.com/sam-altman/",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23bubec",
+   "date": "2023-03-23",
+   "show": "Microsoft Research",
+   "hosts": [
+    "ashley"
+   ],
+   "guests": [
+    "bubec"
+   ],
+   "topic": "推理与评估",
+   "q": "公开考题可能见过，怎样另测模型的组合能力？",
+   "what": "Bubeck 向 Llorens 回顾用绘图代码让早期 GPT-4 画独角兽的经历，也提出公开基准可能混入训练资料。",
+   "ask": "固定绘图语言，随机替换动物、部件和方位。用预先写好的几何条件判分，再同人工盲评核对。",
+   "cue": "文字稿检索 unicorn 和 benchmarks",
+   "url": "https://www.microsoft.com/en-us/research/podcast/ai-frontiers-the-physics-of-ai-with-sebastien-bubeck/",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23ness",
+   "date": "2023-02-14",
+   "show": "TWIML",
+   "hosts": [
+    "samc"
+   ],
+   "guests": [
+    "ness"
+   ],
+   "topic": "推理与评估",
+   "q": "模型能把共现线索和干预结果分开吗？",
+   "what": "Ness 谈到因果发现、因果表示和因果判断，讨论这些研究与大语言模型的联系。",
+   "ask": "用同一组人造表格，分别问观察到某条件和主动改变条件的结果。保留数据生成规则作为答案。",
+   "cue": "第 616 期 · 节目介绍检索 causal judgements",
+   "url": "https://twimlai.com/podcast/twimlai/ai-trends-2023-causality-and-the-impact-on-large-language-models",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y23anima",
+   "date": "2023-01-30",
+   "show": "TWIML",
+   "hosts": [
+    "samc"
+   ],
+   "guests": [
+    "anima"
+   ],
+   "topic": "自动科研",
+   "q": "天气模型跑得快，科研验证也会加速吗？",
+   "what": "Anandkumar 和 Charrington 讨论神经算子、天气预测与基础模型在科学研究中的用途。",
+   "ask": "取同一地区的历史预报与观测，分平常天和极端天比较误差，检查快模型是否漏掉少数关键事件。",
+   "cue": "第 614 期 · 节目介绍检索 weather models",
+   "url": "https://twimlai.com/podcast/twimlai/how-llms-and-generative-ai-are-revolutionizing-ai-for-science",
+   "alt": "",
+   "kind": "访谈"
+  }
+ ],
+ "ratings": {
+  "y23kearns": [
+   "search",
+   "12122",
+   "产品责任评估需要把披露的指标对应到用户遇到的具体错误。",
+   "节目简介提供主题，本地可审查说明和错例。真实错误发生率需生产数据。"
+  ],
+  "y23yann": [
+   "world",
+   "21211",
+   "预测表示需要保留与后续决策有关的变化。",
+   "章节和节目说明可复核。简化环境可检验思路，不能据此推出真实视频模型的规划能力。"
+  ],
+  "y23legg": [
+   "tool",
+   "22211",
+   "长文本读取与跨会话追溯特定经历应分别评测。",
+   "有具体问答，本地可测记忆接口。行为测试无法证明模型拥有人的记忆结构。"
+  ],
+  "y23rag": [
+   "search",
+   "22221",
+   "检索命中、回答正确和引文支持应分开记录。",
+   "逐字稿可查，普通电脑能用少量文档和缓存输出完成对照。结果可能依赖语料类型。"
+  ],
+  "y23chase": [
+   "tool",
+   "22221",
+   "把正确证据直接交给模型，有助于判断错误出在检索还是生成。",
+   "逐字稿与章节齐全，可用本地日志逐项回放。框架维护者的案例还需跨工具验证。"
+  ],
+  "y23zhang": [
+   "cost",
+   "21222",
+   "模型适配方案的单位成本要计入标注和复核。",
+   "采访有原文依据，能做公开数据代理测试。商业定价和真实客户验收情况仍需另查。"
+  ],
+  "y23dario": [
+   "jobs",
+   "21212",
+   "单项任务表现不一定代表整个工作流程的生产率。",
+   "可定位原始问答。小任务可比较不同指标，真实组织生产率还需更长跟踪。"
+  ],
+  "y23bansal": [
+   "search",
+   "12211",
+   "评估视觉理解时应检查文字模板是否泄露答案。",
+   "节目简介可查，替换图像的对照可小规模完成。公开样本未必代表实际文档。"
+  ],
+  "y23mark": [
+   "jobs",
+   "21112",
+   "评估模型开放程度需要逐版比对使用条款和实际可得性。",
+   "章节清楚，官方发布可复查。外部信息不足以识别开放路线对收入或用人的净影响。"
+  ],
+  "y23liu": [
+   "tool",
+   "12221",
+   "局部查证和跨文档归纳可能需要不同的信息入口。",
+   "节目简介可核对方法范围，公开文档足以实现小型对照，未覆盖私有部署。"
+  ],
+  "y23tom": [
+   "auto",
+   "22211",
+   "实验吞吐量可能给自动研究的提速设定上限。",
+   "有分章与完整问答，本地队列模拟可检验瓶颈。现实科研效率仍取决于试验质量。"
+  ],
+  "y23wang": [
+   "tool",
+   "21222",
+   "搜索增强的收益取决于检索质量及模型使用证据的能力。",
+   "有署名问答，能测检索对照。创业公司的内部数据和实际产品表现没有披露。"
+  ],
+  "y23ilya": [
+   "world",
+   "21210",
+   "预测文本与掌握其背后的规则可以分开检验。",
+   "可核原话，玩具环境可复测。行为对照无法单独证明模型内部采用哪种表示。"
+  ],
+  "y23sam": [
+   "jobs",
+   "21112",
+   "判断职业机会时，可以把模型进步与实际岗位要求逐项核对。",
+   "节目章节清楚。历史职位文本可以抽样，无法独立识别模型变化的就业效应。"
+  ],
+  "y23bubec": [
+   "search",
+   "22210",
+   "新组合和可检查的约束有助于区分记住原题与迁移解法。",
+   "有完整问答，图形约束可本地检查。即使新题做对也无法排除所有训练重叠。"
+  ],
+  "y23ness": [
+   "search",
+   "12210",
+   "用已知因果结构的任务，可以检验模型是否混淆观察和干预。",
+   "本机即可生成对照题。节目页概述议题，缺少逐句问答。"
+  ],
+  "y23anima": [
+   "auto",
+   "11211",
+   "科学模型的价值还取决于能否可靠预测少数关键事件。",
+   "节目简介能定位主题，公开预报可供小试，无法据此还原训练成本。"
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "person": "Michael Nielsen",
+ "show": "Dwarkesh Podcast",
+ "date": "2026-04-07",
+ "url": "https://www.youtube.com/watch?v=myP8UjAM1pk",
+ "source": "https://www.dwarkesh.com/p/michael-nielsen",
+ "start": 6989,
+ "end": 6997,
+ "en": "Funnily enough, spending time stuck is incredibly important. That used to just be annoying.",
+ "zh": "说来也怪，卡在难题上的那段时间，竟然至关重要。以前我只觉得烦。",
+ "theme": "允许自己卡住",
+ "anchor": "谈写作如何让人真正消化知识。原句跨过视频字幕 01:56:32 的分段点，断在 stuck 之前。",
+ "focus": 6993,
+ "key": "E02",
+ "keep": true,
+ "source_start": 6987,
+ "source_end": 7000,
+ "frames": [
+  {
+   "jpg": "E02_0.jpg",
+   "at": 6990.6,
+   "stop": 6990.77,
+   "width": 854
+  },
+  {
+   "jpg": "E02_1.jpg",
+   "at": 6991.9,
+   "stop": 6991.97,
+   "width": 854
+  },
+  {
+   "jpg": "E02_2.jpg",
+   "at": 6993.21,
+   "stop": 6993.28,
+   "width": 854
+  },
+  {
+   "jpg": "E02_3.jpg",
+   "at": 6994.53,
+   "stop": 6994.6,
+   "width": 854
+  },
+  {
+   "jpg": "E02_4.jpg",
+   "at": 6995.86,
+   "stop": 6995.95,
+   "width": 854
+  },
+  {
+   "jpg": "E02_5.jpg",
+   "at": 6997.17,
+   "stop": 6997.23,
+   "width": 854
+  },
+  {
+   "jpg": "E02_6.jpg",
+   "at": 6998.54,
+   "stop": 6998.68,
+   "width": 854
+  }
+ ],
+ "title": "Michael Nielsen – Why aliens will have a different tech stack than us - YouTube",
+ "duration": 7383.021,
+ "cues": 900,
+ "align": {
+  "cost": 0,
+  "total": 14,
+  "cue": 6987,
+  "begin": 6990,
+  "end": 6999,
+  "match": "funnily enough spending time stuck is incredibly important that used to just be annoying"
+ }
+}

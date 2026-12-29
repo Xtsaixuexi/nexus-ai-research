@@ -1,0 +1,413 @@
+{
+ "names": {
+  "ramsh": "Ram Sriharsha",
+  "demis": "Demis Hassabis",
+  "samalt": "Sam Altman",
+  "aditya": "Aditya Ramesh",
+  "tbrooks": "Tim Brooks",
+  "bpeebles": "Bill Peebles",
+  "manning": "Christopher Manning",
+  "chollet": "François Chollet",
+  "knoop": "Mike Knoop",
+  "aravind": "Aravind Srinivas",
+  "emchang": "Emily Chang",
+  "oriol": "Oriol Vinyals",
+  "feifei": "Fei-Fei Li",
+  "jjustin": "Justin Johnson",
+  "martinc": "Martin Casado",
+  "arvind": "Arvind Narayanan",
+  "dario": "Dario Amodei",
+  "sartran": "Laurent Sartran",
+  "rmehta": "Rishi Mehta",
+  "thubert": "Thomas Hubert"
+ },
+ "entries": [
+  {
+   "id": "y24rag",
+   "date": "2024-01-29",
+   "show": "TWIML",
+   "hosts": [
+    "samc"
+   ],
+   "guests": [
+    "ramsh"
+   ],
+   "topic": "检索增强",
+   "q": "哪些查询值得增加一次向量检索？",
+   "what": "Pinecone 的 Sriharsha 比较了仅依靠语言模型回答与增加向量数据库检索的方案，并讲到按需加载与部署成本。",
+   "ask": "准备各 20 条必须查询新资料和不依赖新资料的问题。比较加检索前后的正确率、延迟与每次答对的费用。",
+   "cue": "第 669 期 · 节目简介检索 serverless",
+   "url": "https://twimlai.com/podcast/twimlai/building-and-deploying-real-world-rag-applications",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24demis",
+   "date": "2024-02-28",
+   "show": "Dwarkesh Podcast",
+   "hosts": [
+    "dwark"
+   ],
+   "guests": [
+    "demis"
+   ],
+   "topic": "规划与反馈",
+   "q": "模型预测得更准，规划时能少搜索多少条路径？",
+   "what": "Hassabis 讨论如何把类似 AlphaZero 的规划方法与语言模型结合。他将模型质量与搜索效率联系起来，并说明真实问题中定义好奖励比游戏里困难。",
+   "ask": "在同一组格子迷宫给路径预测注入不同比例的误差。达到相同通关率时，各组需要扩展多少个节点？",
+   "cue": "06:15 模型与规划 · 07:18 搜索成本 · 09:19 目标定义",
+   "url": "https://www.dwarkesh.com/p/demis-hassabis",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24sam",
+   "date": "2024-03-18",
+   "show": "Lex Fridman",
+   "hosts": [
+    "lex"
+   ],
+   "guests": [
+    "samalt"
+   ],
+   "topic": "视频生成",
+   "q": "物体遮挡后还能正确出现，足以证明模型掌握了三维结构吗？",
+   "what": "Fridman 问起 Sora 对遮挡的处理。Altman 肯定了一些视频中的表现，同时对据此断言存在良好的三维表示保持谨慎。",
+   "ask": "将公开样片按遮挡时间分组，盲评重现物体的身份、数量和位置是否连续，另记镜头是否移动。",
+   "cue": "第 419 期 · 逐字稿 36:24 遮挡 · 36:52 失败案例",
+   "url": "https://lexfridman.com/sam-altman-2-transcript/",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24sora",
+   "date": "2024-04-25",
+   "show": "No Priors",
+   "hosts": [
+    "sarah",
+    "elad"
+   ],
+   "guests": [
+    "aditya",
+    "tbrooks",
+    "bpeebles"
+   ],
+   "topic": "视频生成",
+   "q": "演示片能看一分钟，用户能稳定得到多少可用镜头？",
+   "what": "Ramesh、Brooks 和 Peebles 谈到 Sora 的扩散 Transformer 架构、模型扩展与模拟能力。当时仍在逐步安排开放，演示片段是经过选择的材料。",
+   "ask": "用今天可获得的同版本生成记录，按目标长度分组。把废片和重试都计入，比较每秒可用画面的费用。",
+   "cue": "08:41 扩散 Transformer · 10:15 视频模型的规模规律",
+   "url": "https://podcasts.apple.com/us/podcast/openais-sora-team-thinks-weve-only-seen-the-gpt-1/id1668002688?i=1000653562932",
+   "alt": "https://www.youtube.com/watch?v=reMnn6bV_fI&t=521s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24manning",
+   "date": "2024-05-27",
+   "show": "TWIML",
+   "hosts": [
+    "samc"
+   ],
+   "guests": [
+    "manning"
+   ],
+   "topic": "语言理解",
+   "q": "怎样区分学会句法结构和记住常见词序？",
+   "what": "Manning 从词向量与注意力讲到语言模型能学习哪些语言结构，以及这些能力与推理、语言习得研究的关系。",
+   "ask": "造 30 对只交换主语和宾语的句子，再把名词替换成生造词。比较小模型回答施事者问题时的准确率变化。",
+   "cue": "第 686 期 · 节目简介检索 language structures",
+   "url": "https://twimlai.com/podcast/twimlai/language-understanding-and-llms/",
+   "alt": "https://www.youtube.com/watch?v=VIZwxufxg28",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24arc",
+   "date": "2024-06-11",
+   "show": "Dwarkesh Podcast",
+   "hosts": [
+    "dwark"
+   ],
+   "guests": [
+    "chollet",
+    "knoop"
+   ],
+   "topic": "泛化评测",
+   "q": "同一种题越做越熟，怎样测出对新规则的适应能力？",
+   "what": "Chollet 与 Patel 讨论熟练程度和学习新规则的差别。Knoop 也参与本期，节目后段谈到 ARC 竞赛及如何避免测试集很快失去区分度。",
+   "ask": "把图形题按生成规则划分训练集和留出集，再按题目随机切分一次。比较同一求解器在两种切分下的分差。",
+   "cue": "19:00 技能与智能 · 1:00:40 Knoop · 1:10:33 测试饱和",
+   "url": "https://www.dwarkesh.com/p/francois-chollet",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24perp",
+   "date": "2024-06-19",
+   "show": "Lex Fridman",
+   "hosts": [
+    "lex"
+   ],
+   "guests": [
+    "aravind"
+   ],
+   "topic": "证据检索",
+   "q": "带引用的回答，有多少句真能从原文中找到依据？",
+   "what": "Perplexity 的 Srinivas 解释先找文档、筛选段落再组织答案的过程。他也承认模型可能补进原文没有的信息。",
+   "ask": "将 30 条带引用的回答拆成独立断言。只给复核者看所引段落，统计完全支持、支持不足和相互矛盾各占多少。",
+   "cue": "第 434 期 · 逐字稿 1:56:44 检索步骤 · 1:57:50 引用边界",
+   "url": "https://lexfridman.com/aravind-srinivas-transcript/",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24meta",
+   "date": "2024-07-23",
+   "show": "The Circuit",
+   "hosts": [
+    "emchang"
+   ],
+   "guests": [
+    "mark"
+   ],
+   "topic": "开放模型与产业",
+   "q": "Llama 3.1 发布后，哪些开发者能把开放权重转为实际交付？",
+   "what": "Emily Chang 采访 Zuckerberg，讨论 Meta 推出 Llama 3.1 的开放策略、商业用途与长期投入。嘉宾在这里说明的是发布方的预期。",
+   "ask": "抽取同一批开发工具的版本日志，记录从模型发布到首次适配、首次稳定版支持和后续维护各隔多少天。",
+   "cue": "节目说明检索 Llama 3.1 · Bloomberg Originals",
+   "url": "https://podcasts.apple.com/us/podcast/the-ai-era-of-mark-zuckerberg/id1691301856?i=1000663100726",
+   "alt": "https://www.youtube.com/watch?v=YuIc4mq7zMU",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24oriol",
+   "date": "2024-08-01",
+   "show": "No Priors",
+   "hosts": [
+    "sarah",
+    "elad"
+   ],
+   "guests": [
+    "oriol"
+   ],
+   "topic": "长上下文",
+   "q": "上下文窗口扩大后，模型更会选证据了吗？",
+   "what": "Vinyals 与两位主持讨论 Gemini、搜索产品、长上下文的用途和奖励函数设计，后段还谈到通用模型与专业研究的分工。",
+   "ask": "固定答案段落，逐步添加相似但过期的材料，轮换正确段落的位置。记录答对率、引用错版本的比例和总耗时。",
+   "cue": "08:29 长上下文 · 14:42 奖励函数 · 31:55 通用与专用",
+   "url": "https://podcasts.apple.com/us/podcast/google-deepminds-vision-for-ai-search-and-gemini/id1668002688?i=1000664020195",
+   "alt": "https://www.youtube.com/watch?v=NHN1bdtFKKA&t=509s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24kp",
+   "date": "2024-09-05",
+   "show": "No Priors",
+   "hosts": [
+    "sarah",
+    "elad"
+   ],
+   "guests": [
+    "kp"
+   ],
+   "topic": "小模型与教育",
+   "q": "只教一门课时，怎样判断小模型是否已经够用？",
+   "what": "Karpathy 谈到高性能小模型、Eureka Labs 的教育方向，以及 AI 教育对同伴网络和学习选择的影响。小模型教学对照是本条据此提出的实验。",
+   "ask": "固定一道编程课的题库，比较小模型加课程资料与通用模型的既有作答。盲评提示是否有效，再用新题检验学习迁移。",
+   "cue": "27:10 小模型 · 30:33 教育 · 42:25 学习建议",
+   "url": "https://podcasts.apple.com/us/podcast/the-road-to-autonomous-intelligence-with-andrej-karpathy/id1668002688?i=1000668455289",
+   "alt": "https://www.youtube.com/watch?v=hM_h0UA7upI&t=1630s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24fei",
+   "date": "2024-09-19",
+   "show": "The a16z Show",
+   "hosts": [
+    "martinc"
+   ],
+   "guests": [
+    "feifei",
+    "jjustin"
+   ],
+   "topic": "空间智能",
+   "q": "单张画面看似合理，换个视角后还能还原同一场景吗？",
+   "what": "李飞飞和 Justin Johnson 与 Martin Casado 回顾 ImageNet 到多模态模型的发展，讨论 World Labs 关注的空间智能和三维场景生成。",
+   "ask": "选择十段有往返镜头的公开演示，标注回到起点后物体位置和遮挡关系是否变化。将真实拍摄的同类镜头作为参照。",
+   "cue": "节目页检索 ImageNet 和 World Labs · 李飞飞与 Johnson 同场",
+   "url": "https://a16z.com/podcast/the-frontier-of-spatial-intelligence-with-fei-fei-li/",
+   "alt": "https://www.youtube.com/watch?v=vIXfYFB7aBI",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24arvind",
+   "date": "2024-10-07",
+   "show": "TWIML",
+   "hosts": [
+    "samc"
+   ],
+   "guests": [
+    "arvind"
+   ],
+   "topic": "智能体评测",
+   "q": "偶尔能完成任务的智能体，重复运行时有多稳定？",
+   "what": "Narayanan 与 Charrington 讨论智能体能力与可靠性的落差、验证器的作用，以及用 CORE-Bench 测试科研结果复现。",
+   "ask": "对每项任务保存五次运行结果，同时报告至少一次成功、五次全成功和首轮通过率。再统计验证器误放行与误拒绝的次数。",
+   "cue": "第 704 期 · 简介检索 verifiers 和 CORE-Bench",
+   "url": "https://twimlai.com/podcast/twimlai/ai-agents-substance-or-snake-oil",
+   "alt": "https://www.youtube.com/watch?v=HScABWB98Kw",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24dario",
+   "date": "2024-11-11",
+   "show": "Lex Fridman",
+   "hosts": [
+    "lex"
+   ],
+   "guests": [
+    "dario"
+   ],
+   "topic": "屏幕智能体",
+   "q": "用截屏操纵界面时，多步任务最容易在哪一步失效？",
+   "what": "Amodei 解释 Claude 如何依据屏幕截图选择点击位置或按键，再读取新截图继续操作。本条只计他的受访段落。Askell 和 Olah 在同一期中分别接受采访。",
+   "ask": "回放模拟表格的操作日志，分别插入窗口缩放、延迟刷新和弹窗。比较首个错误步骤、最终完成率及恢复所需操作数。",
+   "cue": "第 452 期 · 逐字稿 1:10:10 截图与操作 · 2:42:53 起更换嘉宾",
+   "url": "https://lexfridman.com/dario-amodei-transcript/",
+   "alt": "",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24proof",
+   "date": "2024-11-14",
+   "show": "No Priors",
+   "hosts": [
+    "sarah",
+    "elad"
+   ],
+   "guests": [
+    "sartran",
+    "rmehta",
+    "thubert"
+   ],
+   "topic": "自动科研",
+   "q": "数学证明能自动检查后，哪些研究工作仍由人承担？",
+   "what": "AlphaProof 团队讨论用强化学习处理形式数学问题、扩大训练的难点，以及如何验证解答和引入人的判断。",
+   "ask": "抽取 20 个有公开形式化版本的竞赛题。分别记录题意转写、候选证明、机器检查和人工纠错的工时，检查瓶颈落在哪里。",
+   "cue": "03:52 AlphaProof 工作方式 · 08:56 扩展难点 · 21:30 正确性验证",
+   "url": "https://podcasts.apple.com/us/podcast/ai-and-the-future-of-math-with-deepminds-alphaproof-team/id1668002688?i=1000676938383",
+   "alt": "https://www.youtube.com/watch?v=uX6ceY1vcUg&t=1290s",
+   "kind": "访谈"
+  },
+  {
+   "id": "y24gemini",
+   "date": "2024-12-12",
+   "show": "Google DeepMind",
+   "hosts": [
+    "hannah"
+   ],
+   "guests": [
+    "oriol"
+   ],
+   "topic": "智能体规划",
+   "q": "智能体从单一任务走向多类任务，规划能力怎样单独测？",
+   "what": "Vinyals 与 Fry 讨论从专用智能体到 Gemini 的变化，讲解模仿学习、强化学习和后训练的困难，后续专门谈到规划。",
+   "ask": "把同一个目标分成一步、三步和五步三组，控制工具与输入信息一致。记录选错下一步和执行正确步骤失败的比例。",
+   "cue": "10:24 智能体行为 · 25:14 后训练 · 33:11 规划",
+   "url": "https://podcasts.apple.com/gb/podcast/gemini-2-0-and-the-evolution-of-agentic-ai-with-oriol-vinyals/id1476316441?i=1000680164363",
+   "alt": "https://www.youtube.com/watch?v=78mEYaztGaw&t=1991s",
+   "kind": "访谈"
+  }
+ ],
+ "ratings": {
+  "y24rag": [
+   "search",
+   "12221",
+   "检索的净收益可能取决于问题对外部资料的依赖程度。",
+   "官方简介可查，缓存问答和检索结果能在本地重算。嘉宾来自服务提供方，成本须独立核验。"
+  ],
+  "y24demis": [
+   "world",
+   "21211",
+   "更准确的环境预测可能减少搜索量，实际收益还取决于目标能否被准确评分。",
+   "原文可定位三个假设。小型环境能检验机制，无法复现前沿模型的实际训练成本。"
+  ],
+  "y24sam": [
+   "video",
+   "22211",
+   "检验视频连续性应单列遮挡后的身份和位置变化。",
+   "原文明确限定推断。人工逐帧能标注失败，精选演示无法估算随机生成的总体错误率。"
+  ],
+  "y24sora": [
+   "video",
+   "21121",
+   "评估视频生成成本时，分母可以用最终保留的可用秒数。",
+   "节目提供技术章节。其他模型的日志可以检验成本口径，无法反推当年的 Sora 生成成本。"
+  ],
+  "y24manning": [
+   "search",
+   "12201",
+   "换词与换语序可以分别检验模型对词汇熟悉度和结构线索的依赖。",
+   "有节目概述，小规模对照无需大显卡。行为差异难以直接揭示模型内部表征。"
+  ],
+  "y24arc": [
+   "search",
+   "22211",
+   "以生成规则划分测试集，有机会发现随机切分掩盖的泛化缺口。",
+   "有逐字稿和章节点。公开图形题与简单求解器适合低算力实验，单项成绩不能代表通用智能。"
+  ],
+  "y24perp": [
+   "search",
+   "22221",
+   "引文出现率与断言得到来源支持的比例，应分别报告。",
+   "逐字稿直接说明误差来源。可以离线核查现有回答，样本量小且支持程度仍需人工判断。"
+  ],
+  "y24meta": [
+   "jobs",
+   "12112",
+   "开放权重进入产品的速度可以用稳定版本支持和持续维护来跟踪。",
+   "有主办方节目说明，版本日志能本地整理。支持记录不说明真实使用量或商业回报。"
+  ],
+  "y24oriol": [
+   "search",
+   "21212",
+   "长上下文的价值需要结合干扰段落增多时的证据选择表现。",
+   "节目有章节，能够在本地模型上做缩小版对照。真实搜索系统的上下文与排序策略未公开。"
+  ],
+  "y24kp": [
+   "cost",
+   "21112",
+   "比较教学助手的成本时，可同时跟踪学生在新题上的独立完成率。",
+   "章节便于分辨技术与职业讨论。离线答案可先做盲评，学习迁移仍需真人试验。"
+  ],
+  "y24fei": [
+   "world",
+   "12211",
+   "视角往返后的场景一致性可以补充单帧质量评价。",
+   "有官方节目说明，人工可核对公开片段。演示经过筛选，无法估计一般场景下的成功率。"
+  ],
+  "y24arvind": [
+   "tool",
+   "12221",
+   "重复达标与偶尔成功可能对应完全不同的部署风险。",
+   "节目简介列出验证器与复现任务。已有日志足以重算指标，但离线重算不能测量真实用户错误成本。"
+  ],
+  "y24dario": [
+   "tool",
+   "21222",
+   "屏幕操作能否完成多步任务，与界面变化后的重新定位和恢复能力有关。",
+   "原文能区分受访者。模拟器可检验步骤与恢复策略，无法还原模型的真实视觉判断或生产成功率。"
+  ],
+  "y24proof": [
+   "auto",
+   "21211",
+   "机器能验证候选证明时，题意形式化与人工修订仍可能限制吞吐量。",
+   "技术和验证章节明确。公开样例能拆解流程，但无法直接观测研究团队未公布的工时。"
+  ],
+  "y24gemini": [
+   "tool",
+   "21211",
+   "把规划错误与工具执行错误分开，更容易解释为什么长任务性能下降。",
+   "官方视频有章节，可用模拟环境标注步骤。节目里的演示无法分离各阶段训练的贡献。"
+  ]
+ }
+}

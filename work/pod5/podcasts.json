@@ -1,0 +1,53 @@
+[
+  {
+    "source": "TWIML · 播客",
+    "url": "https://twimlai.com/podcast/twimlai/",
+    "feed": "https://feeds.megaphone.fm/MLN2155636147",
+    "topic": "自动科研",
+    "match": "The TWIML AI Podcast"
+  },
+  {
+    "source": "Lex Fridman · 播客",
+    "mixed": true,
+    "url": "https://lexfridman.com/category/ai/",
+    "feed": "https://lexfridman.com/feed/podcast/",
+    "topic": "前沿访谈",
+    "match": "Lex Fridman Podcast"
+  },
+  {
+    "source": "No Priors · 播客",
+    "url": "https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688",
+    "feed": "https://feeds.megaphone.fm/nopriors",
+    "topic": "自动科研",
+    "match": "No Priors:"
+  },
+  {
+    "source": "Dwarkesh Patel · 播客",
+    "url": "https://www.dwarkesh.com/podcast",
+    "feed": "https://apple.dwarkesh-podcast.workers.dev/feed.rss",
+    "topic": "前沿访谈",
+    "match": "Dwarkesh Podcast"
+  },
+  {
+    "source": "Google DeepMind · 播客",
+    "url": "https://deepmind.google/the-podcast/",
+    "feed": "https://feeds.simplecast.com/JT6pbPkg",
+    "topic": "前沿访谈",
+    "match": "Google DeepMind: The Podcast"
+  },
+  {
+    "source": "Latent Space · 播客",
+    "url": "https://latent.space/pods/",
+    "feed": "https://podcast.latent.space/feed.xml",
+    "topic": "工具与智能体",
+    "match": "Latent Space: The AI Engineer Podcast"
+  },
+  {
+    "source": "Cheeky Pint · 播客",
+    "mixed": true,
+    "url": "https://cheekypint.transistor.fm/episodes",
+    "feed": "https://feeds.transistor.fm/cheeky-pint-with-john-collison",
+    "topic": "前沿访谈",
+    "match": "Cheeky Pint"
+  }
+]

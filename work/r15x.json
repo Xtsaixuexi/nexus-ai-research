@@ -1,0 +1,82 @@
+[
+ {
+  "id": "2134916389551132815",
+  "title": "Astra 的一周增量，分母是什么",
+  "summary": "Tibo 称一周新增的每分钟令牌处理量，约等于七月整个 ChatGPT 的每分钟处理量。发布页证实产品上线，无法复核流量数字。",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "check": "等作者公布原图，先确认比较的是峰值还是均值、两期是否包含相同端点，再谈需求增长。",
+  "handle": "thsottiaux",
+  "date": "2026-12-21T07:38:26+00:00",
+  "post": "https://x.com/thsottiaux/status/2134916389551132815"
+ },
+ {
+  "id": "2134686491343569189",
+  "title": "电脑合盖后，谁还在写代码",
+  "summary": "Varun Mohan 称免费、Plus 和 Pro 试用用户也能用远程代理。官方文档确认任务可在谷歌云端继续执行，未证明各档额度相同。",
+  "url": "https://antigravity.google/docs/remote-agents/",
+  "check": "用不含私密数据的样例仓库提交一次测试，合上电脑再重开，记录云端完成时间与实际扣减额度。",
+  "handle": "_mohansolo",
+  "date": "2026-12-20T16:24:54+00:00",
+  "post": "https://x.com/_mohansolo/status/2134686491343569189"
+ },
+ {
+  "id": "2135110060615356871",
+  "title": "多语种转写，直播和录播差在哪",
+  "summary": "Mistral 发布 Voxtral 3.1。公开预览文档列明，离线转写覆盖 54 种语言，实时转写覆盖 46 种语言和方言，两者不能共用一个覆盖数字。",
+  "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+  "check": "取同一段中英混杂的公开访谈，分别走实时和离线转写，手工标出姓名错字、数字错误及首次出字延迟。",
+  "handle": "MistralAI",
+  "date": "2026-12-21T20:28:01+00:00",
+  "post": "https://x.com/MistralAI/status/2135110060615356871"
+ },
+ {
+  "id": "2135111451014565979",
+  "title": "手机能指挥代理，任务在哪执行",
+  "summary": "谷歌宣布推出原生移动应用。文档确认 Android、iOS 和 iPadOS 可新建、跟踪和审批任务，不能据此推断模型在手机上运行。",
+  "url": "https://antigravity.google/docs/mobile/overview/",
+  "check": "从手机发起一个只读任务，核对工作区位置和执行日志，区分远程控制本机与云端代理。",
+  "handle": "Google",
+  "date": "2026-12-21T20:33:33+00:00",
+  "post": "https://x.com/Google/status/2135111451014565979"
+ },
+ {
+  "id": "2135022576888123876",
+  "title": "英伟达拟收购模型平台，谁在要求审查",
+  "summary": "沃伦在帖中担心英伟达控制模型分发入口。参议员联合声明确认已要求司法部审查，是否违法、是否阻止交易仍待监管结论。",
+  "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+  "check": "分别追踪参议员函件、司法部正式文件与双方交割公告，只有后两类材料可据实更新审查或交割状态。",
+  "handle": "SenWarren",
+  "date": "2026-12-21T14:40:23+00:00",
+  "post": "https://x.com/SenWarren/status/2135022576888123876"
+ },
+ {
+  "id": "2134741051776565532",
+  "title": "同一句需求，分两条代码路径做",
+  "summary": "Antigravity 官方帖介绍五项界面更新。文档确认可从已完成的对话轮次分叉，在独立 Git 工作树里尝试另一种实现。",
+  "url": "https://antigravity.google/docs/fork/",
+  "check": "从同一轮需求分叉两次，分别改同一个测试文件，再检查两份差异是否互不覆盖。",
+  "handle": "antigravity",
+  "date": "2026-12-20T20:01:42+00:00",
+  "post": "https://x.com/antigravity/status/2134741051776565532"
+ },
+ {
+  "id": "2133925491115704425",
+  "title": "推理快 2.6 倍，用的是什么机器",
+  "summary": "QVAC 称推理最高快 2.6 倍。团队原测用 8 张 B300、单并发、16K 输入，Grid 与 SGLang 分别为每秒 509 和 195 个令牌。",
+  "url": "https://qvac.tether.io/blog/introducing-qvac-grid",
+  "check": "对照原表把并发改为 64，分别记录每用户速度和整机吞吐倍率，勿将单流结果套到个人电脑上。",
+  "handle": "qvac",
+  "date": "2026-12-18T14:00:58+00:00",
+  "post": "https://x.com/qvac/status/2133925491115704425"
+ },
+ {
+  "id": "2134079869914902606",
+  "title": "视频连贯，等于理解了因果吗",
+  "summary": "DailyPapers 转述视频榜单。原论文另建 API World Bench，含 38 类、1,064 个场景，专测物理一致性、因果响应和反事实行为。",
+  "url": "https://arxiv.org/abs/2612.22396",
+  "check": "从项目样例选同一初始画面、只改变一次干预的两段视频，盲评物体变化是否符合预定因果关系。",
+  "handle": "HuggingPapers",
+  "date": "2026-12-19T00:14:24+00:00",
+  "post": "https://x.com/HuggingPapers/status/2134079869914902606"
+ }
+]
