@@ -29,6 +29,18 @@ for f in sorted((w/'fx').glob('*.json')):
  obj=dict(id=k,key=s,a=a,author=t['author']['name'],url=u,fx=u.replace('x.com/','api.fxtwitter.com/'),embed='https://publish.twitter.com/oembed?url=https://twitter.com/'+a+'/status/'+k+'&omit_script=true',date=date,bj=beijing.strftime('%Y-%m-%d %H:%M'),utc=ts.isoformat(),at=dt,hot=val,rel=rel,parent=parent,ratio=round(t['bookmarks']*1000/t['views'],2) if t['views'] else None,**info)
  assert s not in snap
  snap[s]=obj
+# Rebuild from the versioned, verified snapshot in a clean checkout.
+# Do not replace observation timestamps with the checkout time.
+if not snap:
+ with Path('outputs/X热帖Benchmark/02_互动快照72.csv').open(encoding='utf-8-sig',newline='') as f:
+  rows=list(csv.DictReader(f))
+ for row in sorted(rows,key=lambda x:x['原帖'].rsplit('/',1)[-1]):
+  u=row['原帖'];k=u.rsplit('/',1)[-1];key=k[-6:];ts=datetime.fromisoformat(row['发帖 UTC'])
+  assert key not in snap and k in cand and cand[k]['date']==ts.date().isoformat()
+  assert row['账号'].lower()==u.split('/')[3].lower()
+  info={a:int(row[b])for a,b in zip(['views','likes','bookmarks','retweets','replies','quotes'],['浏览','点赞','收藏','转帖','回复','引用'])}
+  snap[key]=dict(id=k,key=key,a=row['账号'],author=row['显示名'],url=u,fx=row['指标接口'],embed=row['X 嵌入信息'],date=ts.date().isoformat(),bj=row['发帖 北京时间'],utc=ts.isoformat(),at=row['指标读取 UTC'],hot=row['热度层'],rel=row['帖子类型'],parent=row['关联原帖'].rsplit('/',1)[-1],ratio=float(row['每千浏览收藏']) if row['每千浏览收藏'] else None,**info)
+assert len(snap)==72, 'Expected all 72 verified observations'
 for i,(k,x)in enumerate(notes.items()):
  o={**snap[k],**x,'index':i+1}
  if k=='683001':o['warning']='该帖快照带有社区注释，提示作者与部分举例公司有投资关联。评估预测时要考虑作者立场。';o['warnurl']='https://x.com/eladgil/status/2128623188938838496'
